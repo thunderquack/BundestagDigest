@@ -1,0 +1,174 @@
+Deutscher Bundestag Drucksache 21/9469
+21. Wahlperiode 27.11.2026
+Kleine Anfrage
+der Abgeordneten Ruben Rupp, Robin Jünger, Alexander Arpaschi, Sebastian 
+Maack, Tobias Ebenberger, Lars Haise, Edgar Naujok, Steffen Janich, Dr. Michael 
+Kaufmann, Micha Fehre, Beatrix von Storch, Ronald Gläser, Peter Bohnhof, 
+Carina Schießl, Martin Hess, Sascha Lensing und der Fraktion der AfD
+Nutzung von Google-Technologie für die Nachrichtendienste des Bundes – 
+Technische Umsetzung, geopolitische Abhängigkeiten und strategische Risiken
+Auf dem Digital-Gipfel der Bundesregierung am 2. November 2026 in Berlin 
+hat Bundeskanzler Friedrich Merz einem Streben nach digitaler Autarkie eine 
+Absage erteilt (www.golem.de/news/digitalgipfel-geheimdienste-bauen-auf-go
+ogle-merz-nennt-das-europaeisch-2611-214779.html). In der anschließenden 
+Pressekonferenz verteidigte er das Vorhaben, für die deutschen
+Nachrichtendienste eine gemeinsame Cloud-Infrastruktur auf Basis von Technologie des 
+US-Konzerns Google aufzubauen. Er erklärte, europäische Souveränität sei 
+auch mit einem amerikanischen Anbieter möglich (www.bundesregierung.de/br
+eg-de/aktuelles/digital-gipfel-pk-merz-2459634). Es handle sich nicht um eine 
+voll integrierte, sondern um eine europäische Infrastruktur. Zur Begründung 
+verwies Merz auf Googles Investitionen in Deutschland und Europa. Zugleich 
+äußerte er großes Vertrauen darin, dass die Daten der Nachrichtendienste bei 
+einer von einem amerikanischen Anbieter errichteten Cloud-Infrastruktur sicher 
+und geschützt seien (www.bundesregierung.de/breg-de/aktuelles/digital-
+gipfelpk-merz-2459634).
+Der Bundesnachrichtendienst (BND), das Bundesamt für Verfassungsschutz 
+(BfV) und der Militärische Abschirmdienst (MAD) sollen diese „ND-Cloud“ 
+gemeinsam nutzen (www.tagesschau.de/investigativ/ndr-wdr/nachrichtendiens
+t-google-100.html). Technische Grundlage soll die Google Distributed Cloud in 
+einer Air-Gapped-Version sein, die ohne direkte Verbindung zum Internet oder 
+zu Google betrieben wird (www.tagesschau.de/investigativ/ndr-wdr/nachrichte
+ndienst-google-100.html). Die Daten sollen in Deutschland verbleiben, ohne 
+dass Google Zugriff erhält. Das Investitionsvolumen wird auf mindestens 
+500 Mio. Euro geschätzt (www.golem.de/news/digitalgipfel-geheimdienste-bau
+en-auf-google-merz-nennt-das-europaeisch-2611-214779.html). Mehrere
+Komponenten befinden sich laut Berichten noch im Zulassungsverfahren des
+Bundesamtes für Sicherheit in der Informationstechnik (BSI), weshalb sich der
+ursprünglich für Anfang 2027 avisierte Betriebsbeginn verzögert (www.tagesscha
+u.de/investigativ/ndr-wdr/nachrichtendienst-google-100.html).
+Nach Auffassung der Fragesteller steht diese Haltung im Widerspruch zu den 
+Bekenntnissen der Bundesregierung zu strategischer Unabhängigkeit und
+digitaler Souveränität. Der Bundeskanzler erklärte in der Pressekonferenz, Europa 
+dürfe die technologische Gestaltungsmacht nicht anderen überlassen, zudem 
+setze die Bundesregierung auf eine souveräne digitale Verwaltung. Kritiker
+bezeichnen diesen Kurs als Umdeutung des Souveränitätsbegriffs, bei dem tat-
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+sächliche technologische Kontrolle auf den bloßen physischen Standort der 
+Server verengt werde (www.heise.de/meinung/Kommentar-Merz-hohles-Souve
+raenitaetsversprechen-11510653.html).
+Aus Sicht der Fragesteller birgt der Einsatz proprietärer US-Technologie in
+derart sicherheitsrelevanten Bereichen erhebliche Risiken. Auch bei einem
+physisch getrennten Betrieb auf deutschem Boden verbleibt die maßgebliche 
+Software- und Architekturhoheit bei einem US-Konzern. Eine Air-Gapped-
+Cloud eines US-Hyperscalers kann nicht dauerhaft autark ohne Software- und 
+Sicherheitsupdates des Herstellers betrieben werden (www.golem.de/news/digit
+algipfel-geheimdienste-bauen-auf-google-merz-nennt-das-europaeisch-2611-21
+4779.html). Sollten infolge veränderter US-Sicherheitsinteressen oder
+Sanktionen notwendige Software-Aktualisierungen ausbleiben, entstünde ein hohes
+Sicherheitsrisiko, das die Unabhängigkeit und Handlungsfähigkeit der deutschen 
+Sicherheitsbehörden gefährdet. Zudem droht der Bund durch solche
+Beschaffungsentscheidungen heimischen und europäischen IT-Anbietern die
+notwendige Nachfrage zu entziehen und verfestigt so den Rückstand gegenüber
+außereuropäischen Technologiekonzernen.
+Vor diesem Hintergrund besteht aus Sicht der Fragesteller ein erhebliches
+parlamentarisches Informationsbedürfnis zur Sicherheitsarchitektur des Projekts, 
+den vertraglichen Vorkehrungen gegen einseitige Abhängigkeiten sowie den 
+strategischen Konsequenzen für die digitale Souveränität der Bundesrepublik 
+Deutschland.
+Wir fragen die Bundesregierung:
+ 1. Welche konkreten Bundesbehörden und Nachrichtendienste des Bundes 
+sollen nach den aktuellen Planungen der Bundesregierung die sogenannte 
+„ND-Cloud“ nutzen, und welche Stelle innerhalb der Bundesregierung 
+trägt die Gesamtverantwortung und Federführung für dieses
+Beschaffungsvorhaben?
+ 2. Zu welchem konkreten Zeitpunkt fiel die grundsätzliche Entscheidung, für 
+die gemeinsame Cloud-Infrastruktur der Nachrichtendienste auf die
+Technologie „Google Distributed Cloud“ zurückzugreifen, und welche
+Ressorts sowie nachgeordneten Behörden waren an dieser Entscheidung
+beteiligt?
+ 3. Wurde im Vorfeld der Entscheidung eine förmliche Markterkundung oder 
+Wirtschaftlichkeitsuntersuchung zur Prüfung alternativer Cloud-Lösungen 
+durchgeführt?
+a) Wenn ja, welche europäischen oder deutschen Anbieter bzw. Open-
+Source-basierten Architekturen wurden dabei konkret geprüft?
+b) Aus welchen technischen, sicherheitsbezogenen oder wirtschaftlichen 
+Gründen wurden diese Alternativen jeweils verworfen?
+c) Wenn nein, warum wurde auf eine solche vergleichende Prüfung
+verzichtet?
+ 4. Über welches Vergabeverfahren und auf welcher vergaberechtlichen 
+Grundlage wurde bzw. wird die Beschaffung der Google-Cloud-
+Infrastruktur abgewickelt?
+ 5. Auf welche Gesamtkosten belaufen sich die veranschlagten
+Haushaltsmittel für das Projekt „ND‑Cloud“ über die geplante Gesamtlaufzeit?
+ 6. Wie wird das Konzept der physischen Netztrennung („Air-Gapped“) bei 
+der ND-Cloud technisch realisiert, und wie stellt die Bundesregierung 
+sicher, dass zu keinem Zeitpunkt eine direkte oder verdeckte Datenverbin-
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+dung zu Servern von Google oder ins öffentliche Internet aufgebaut
+werden kann?
+ 7. Aus welchen Herstellerländern stammt die für die ND-Cloud vorgesehene 
+Server-Hardware, und welche Vorkehrungen trifft die Bundesregierung, 
+um hardware- und firmwareseitige Sicherheitslücken, Manipulationen 
+oder verdeckte Hintertüren (Backdoors) vor Inbetriebnahme
+auszuschließen?
+ 8. Über welchen konkreten technischen und organisatorischen Prozess sollen 
+Software-Updates, Sicherheits-Patches und Versionsaktualisierungen von 
+Google in die vom Internet getrennte Air-Gapped-Cloud der
+Nachrichtendienste eingespielt werden?
+ 9. Wie stellt sich der aktuelle Stand des Zulassungsverfahrens durch das 
+Bundesamt für Sicherheit in der Informationstechnik (BSI) für die
+eingesetzten Komponenten der Google Distributed Cloud dar?
+a) Welche spezifischen Komponenten verfügen bereits über eine
+Zulassung, und welche befinden sich noch in der Prüfung?
+b) Aus welchen Gründen verzögert sich der ursprünglich für Anfang 
+2027 avisierte Betriebsbeginn der Cloud-Infrastruktur?
+10. Werden sämtliche von Google bereitgestellten Updates vor der
+Einspielung in die Produktivumgebung einer vollständigen Quellcode- und
+Sicherheitsanalyse durch das BSI oder eine andere deutsche
+Sicherheitsbehörde unterzogen, wenn ja, mit welchen personellen sowie technischen 
+Kapazitäten wird diese Prüfung sichergestellt und wenn nein, auf welcher 
+methodischen Grundlage erfolgt die Risikobewertung eingespielter
+Aktualisierungen?
+11. Wie lange kann die geplante ND-Cloud nach Einschätzung der
+Bundesregierung im Fall einer vollständigen Einstellung von Updates,
+technischer Unterstützung oder Lizenzverlängerungen durch Google (etwa
+infolge geopolitischer Krisen oder US-Sanktionen) sicher und stabil
+weiterbetrieben werden, bevor signifikante Funktions- oder Sicherheitsverluste 
+eintreten?
+12. Verfügt die Bundesregierung für das Vorhaben ND-Cloud über eine
+verbindliche Ausstiegsstrategie, um die nachrichtendienstlichen Daten und 
+Anwendungen im Bedarfsfall kurzfristig auf eine alternative,
+herstellerunabhängige Infrastruktur zu überführen?
+a) Wenn ja, wie stellt sich diese Strategie im Detail dar, und innerhalb 
+welcher Frist wäre eine vollständige Migration technisch realisierbar?
+b) Mit welchen zusätzlichen Kosten rechnet die Bundesregierung für eine 
+solche Notfallmigration?
+c) Wenn nein, warum wurde auf die Erstellung einer Ausstiegsstrategie 
+verzichtet?
+13. Wie bewertet die Bundesregierung das Risiko, dass der Hersteller Google 
+als US-amerikanisches Unternehmen den extraterritorialen Vorgaben des 
+US-amerikanischen CLOUD Act sowie weiteren US-Sicherheitsgesetzen 
+unterliegt, und welche völkerrechtlichen oder vertraglichen Klauseln 
+schließen einen Zugriff US-amerikanischer Behörden auf Metadaten,
+Telemetriedaten oder Konfigurationen rechtssicher aus?
+14. Auf welche konkreten Kriterien stützte Bundeskanzler Friedrich Merz 
+seine Aussage, bei der auf Google-Technologie basierenden ND-Cloud 
+handle es sich um eine „europäische Infrastruktur“, und inwiefern unter-
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+scheidet sich diese Begriffsdefinition von bisherigen Standards der
+Bundesverwaltung zur digitalen Souveränität?
+15. Welche konkreten Unternehmen und Vorhaben meinte Bundeskanzler 
+Friedrich Merz mit seiner Aussage, dass parallel deutsche Unternehmen 
+entsprechende Cloud-Infrastrukturen für den Bund errichten (www.bunde
+sregierung.de/breg-de/aktuelles/digital-gipfel-pk-merz-2459634) (bitte 
+unter Nennung der beauftragten Unternehmen, der jeweiligen
+Bundesbehörden, der Projektlaufzeiten und der veranschlagten Budgets)?
+16. Inwieweit ist der Einsatz der Google Distributed Cloud nach Kenntnis der 
+Bundesregierung auch für weitere Bundesministerien, Bundesbehörden 
+oder Einrichtungen der kritischen Infrastruktur außerhalb der
+Nachrichtendienste geplant oder bereits im Einsatz?
+17. Wie bewertet die Bundesregierung die strukturpolitischen Folgen der
+Vergabe eines IT-Großprojekts dieser Größenordnung an einen
+außereuropäischen Hyperscaler im Hinblick auf das Ziel, eine wettbewerbsfähige
+heimische und europäische Cloud-Wirtschaft als Alternative zu
+marktbeherrschenden US-Konzernen aufzubauen?
+Berlin, den 25. November 2026
+Dr. Alice Weidel, Tino Chrupalla und Fraktion
+Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
+Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
+ISSN 0722-8333
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
