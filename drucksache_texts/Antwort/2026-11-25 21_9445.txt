@@ -1,0 +1,305 @@
+Deutscher Bundestag Drucksache 21/9445
+21. Wahlperiode 25.11.2026
+Antwort 
+der Bundesregierung 
+auf die Kleine Anfrage der Abgeordneten Ruben Rupp, Robin Jünger, Alexander 
+Arpaschi, weiterer Abgeordneter und der Fraktion der AfD 
+– Drucksache 21/9090 –
+Rückzug des Bundes aus der KI-Partnerschaft mit Mistral AI und SAP SE 
+– Konsequenzen für die digitale Souveränität und die IT-Beschaffung der 
+Bundesverwaltung
+V o r b e m e r k u n g  d e r  F r a g e s t e l l e r
+Im November 2025 haben Deutschland und Frankreich gemeinsam mit dem 
+französischen KI-Unternehmen (KI = Künstliche Intelligenz) Mistral AI und 
+dem deutschen Softwarekonzern SAP SE eine strategische öffentlich-private 
+Partnerschaft für eine souveräne KI in der öffentlichen Verwaltung
+angekündigt (https://bmds.bund.de/aktuelles/pressemitteilungen/detail/france-and-ger
+many-join-forces-with-mistral-ai-and-sap-se-to-launch-a-sovereign-ai-for-publ
+ic-administration). Die Kooperation sollte sich auf vier zentrale Säulen
+stützen, darunter die Bereitstellung einer souveränen ERP-Plattform (ERP =
+Enterprise-Resource-Planning) mit integrierter KI, ein KI-gestütztes
+Finanzmanagement zur Automatisierung von Rechnungs- und Haushaltsabläufen, der 
+Einsatz digitaler Agenten für Beschäftigte und Bürger sowie die Einrichtung 
+gemeinsamer KI-Innovationslabore (https://bmds.bund.de/aktuelles/pressemitt
+eilungen/detail/france-and-germany-join-forces-with-mistral-ai-and-sap-se-
+tolaunch-a-sovereign-ai-for-public-administration). Zur verbindlichen
+Absicherung des Vorhabens war vorgesehen, bis Mitte 2026 einen rechtsverbindlichen 
+Rahmenvertrag zu unterzeichnen, der die Finanzierungsmechanismen und den 
+Kooperationsumfang regeln sollte, gefolgt von einer schrittweisen Einführung 
+konkreter Anwendungsfälle in den Verwaltungen zwischen 2026 und 2030 
+(https://bmds.bund.de/aktuelles/pressemitteilungen/detail/france-and-german
+y-join-forces-with-mistral-ai-and-sap-se-to-launch-a-sovereign-ai-for-public-a
+dministration). Ziel der Initiative sollte es sein, die europäische
+Handlungsfähigkeit zu stärken und eine souveräne digitale Verwaltung aufzubauen.
+Nach Medienberichten vom 9. Oktober 2026 hat sich der Bund jedoch aus
+dieser Initiative zurückgezogen (www.welt.de/wirtschaft/article6ac8d35d61b3d4
+c01d3e11da/digitale-souveraenitaet-bund-zieht-sich-aus-ki-partnerschaft-mit-
+mistral-und-sap-zurueck.html). Ein Sprecher des Bundesministeriums für
+Digitales und Staatsmodernisierung bestätigte demnach auf Medienanfrage, dass 
+die Zusammenarbeit künftig eigenständig von den beteiligten Unternehmen 
+weiterentwickelt werde und seitens des Bundes derzeit keine
+Beschaffungsvorhaben bei Mistral vorgesehen seien (www.welt.de/wirtschaft/article6ac8d3
+5d61b3d4c01d3e11da/digitale-souveraenitaet-bund-zieht-sich-aus-ki-partnersc
+Die Antwort wurde namens der Bundesregierung mit Schreiben des Bundesministeriums für Digitales und
+Staatsmodernisierung vom 25. November 2026 übermittelt.
+Die Drucksache enthält zusätzlich – in kleinerer Schrifttype – den Fragetext.
+haft-mit-mistral-und-sap-zurueck.html). Auch der ursprünglich angestrebte 
+Rahmenvertrag werde vorerst nicht weiterverfolgt. Zu den konkreten Gründen 
+für diese Entscheidung sowie zu den bisher aufgelaufenen Kosten machten 
+weder die Bundesregierung noch die beteiligten Unternehmen nähere
+Angaben.
+Nach Auffassung der Fragesteller verdeutlicht dieser Schritt die anhaltenden 
+Fehlentwicklungen einer Digitalpolitik, die digitale Souveränität vorrangig 
+durch öffentlichkeitswirksame Absichtserklärungen herbeiführen will, statt 
+gezielt den Aufbau einer leistungsfähigen heimischen IT- und KI-Infrastruktur 
+voranzutreiben. Um die tiefgreifende Abhängigkeit von ausländischen
+Technologieanbietern in der Bundesverwaltung wirksam und dauerhaft abzubauen, 
+bedarf es verlässlicher Rahmenbedingungen für nationale Entwickler,
+transparenter Beschaffungsverfahren sowie des Aufbaus eigener, sicher
+beherrschbarer Rechen- und Modellkapazitäten in Deutschland. Der abrupte Rückzug des 
+Bundes aus der Kooperation mit Mistral und SAP lässt befürchten, dass die 
+Bundesregierung bei strategischen Schlüsseltechnologien weiterhin zwischen 
+kurzlebigen Symbolprojekten und der verfestigten Abhängigkeit von
+marktbeherrschenden US-Konzernen verharrt.
+Vor diesem Hintergrund besteht ein erhebliches parlamentarisches
+Informationsbedürfnis darüber, welche tatsächlichen Gründe und fachlichen
+Prüfergebnisse zum Rückzug des Bundes aus der Partnerschaft geführt haben, in
+welcher Höhe dafür bislang Haushaltsmittel aufgewendet wurden, und mit
+welcher konkreten Beschaffungs- und Förderstrategie die Bundesregierung
+künftig den nationalen Aufbau souveräner KI-Kapazitäten für die
+Bundesverwaltung sicherstellen will.
+ 1. Trifft es zu, dass die Bundesregierung derzeit keine
+Beschaffungsvorhaben bei Mistral AI und SAP SE vorsieht und den ursprünglich bis Mitte 
+2026 geplanten Rahmenvertrag nicht weiterverfolgt, und wenn ja, wann, 
+durch wen, und auf welcher Entscheidungsebene innerhalb der
+Bundesregierung wurde dies beschlossen?
+Die Bundesregierung weist darauf hin, dass mit dem am 18. November 2025 
+unterzeichneten Letter of Intent (LoI) keine konkreten Beschaffungszusagen 
+verbunden waren. Der darin genannte Zeitpunkt für den Abschluss einer
+Rahmenvereinbarung Mitte des Jahres 2026 war Bestandteil eines indikativen
+Zeitplans und stellte keine verbindliche Abschlussfrist dar. Eine
+Rahmenvereinbarung wurde somit nicht geschlossen. Gleichzeitig stehen die Produkte aus der 
+Zusammenarbeit zwischen SAP und Mistral der Bundesverwaltung bereits über 
+den SAP-Rahmenvertrag des Bundes zum vereinfachten Abruf zur Verfügung.
+Das Bundesministerium für Digitales und Staatsmodernisierung (BMDS) hat 
+im Jahr 2026 ein europaweites Vergabeverfahren für den Aufbau und Betrieb 
+einer souveränen KI-Cloud als Platform-as-a-Service (PaaS) für Bund, Länder 
+und Kommunen abgeschlossen. Den Zuschlag als erstplatzierter Bieter erhielt 
+Mitte des Jahres ein Konsortium unter Führung der T-Systems
+International GmbH (Deutsche Telekom) gemeinsam mit der SAP SE. Mit der neuen 
+„KI-Cloud“ bietet das BMDS der öffentlichen Verwaltung eine einheitliche
+Basis für die Entwicklung, den Betrieb und die Weiterverwendung von KI-
+Anwendungen.
+Die KI-Plattform KIPITZ ist die zentrale KI-Basisplattform für Large
+Language Models (LLM) und für die verwaltungsspezifischen KI-Anwendungen der 
+Bundesverwaltung. In KIPITZ sind verschiedene offene KI-Modelle von
+Mistral integriert: Mistral Large 4 1T A52B, Mistral Small 3.2 24B, Mistral Small 4 
+119B, Voxtral Mini 4B Realtime und Voxtral Small 24B.
+ 2. Welche konkreten fachlichen, technischen, wirtschaftlichen, rechtlichen 
+oder sicherheitsbezogenen Gründe haben zum Rückzug des Bundes aus 
+der geplanten Kooperation mit Mistral AI und SAP SE geführt?
+Die Bundesregierung weist darauf hin, dass zu keinem Zeitpunkt eine
+verbindliche Vereinbarung über die gemeinsame Entwicklung oder Beschaffung
+konkreter Produkte bestand.
+Die im LoI vorgesehenen Gespräche fanden statt. Dabei wurden verschiedene 
+Möglichkeiten der Zusammenarbeit, insbesondere auch die Rolle des Digital 
+Commons EDIC, erörtert. In diesem Zusammenhang wurden mit Frankreich 
+auch offene Kooperationsformate diskutiert, an denen sich weitere europäische 
+Unternehmen beteiligen können. Da die Zusammenarbeit zwischen SAP und 
+Mistral zu verfügbaren Produkten im SAP-Rahmenvertrag des Bundes geführt 
+haben, hat insofern kein „Rückzug des Bundes“ stattgefunden.
+ 3. Welche internen oder externen Prüfungen der Modelle und
+Softwarelösungen von Mistral AI und SAP SE wurden im Vorfeld oder nach der 
+Ankündigung vom November 2025 durchgeführt, und zu welchen
+maßgeblichen Ergebnissen gelangten diese Bewertungen?
+Die Bundesregierung versteht die Frage so, dass sie sich auf Prüfungen
+hinsichtlich einer etwaigen Nutzung von KI-Lösungen der genannten
+Unternehmen bezieht. Solche etwaigen Prüfungen würden nicht im Kontext der
+genannten Ankündigung stehen.
+ 4. Welche Vereinbarungen, Absichtserklärungen oder Vorverträge wurden 
+im Rahmen der Partnerschaft zwischen der Bundesregierung, der
+französischen Regierung, Mistral AI und SAP SE geschlossen, und welche
+gegenseitigen Rechte oder Pflichten verbleiben dem Bund nach dem
+faktischen Rückzug?
+Am 18. November 2025 haben Deutschland, Frankreich, SAP SE und Mistral 
+AI einen LoI unterzeichnet, um Möglichkeiten einer engeren Zusammenarbeit 
+bei der Entwicklung souveräner europäischer IT- und KI-Lösungen für die
+öffentliche Verwaltung auszuloten.
+Der LoI ist mit Ausnahme der Verpflichtung zu ernsthaften Verhandlungen 
+rechtlich unverbindlich. Eine Verpflichtung zum Abschluss einer
+Rahmenvereinbarung ergibt sich daraus nicht. Konkrete Projekt- oder
+Beschaffungszusagen sowie finanzielle Verpflichtungen der Bundesregierung waren damit nicht 
+verbunden.
+ 5. Inwieweit ist die Bundesregierung nach der Übergabe der weiteren
+Entwicklung an die beteiligten Unternehmen noch an der Konzeption,
+Erprobung, strategischen Ausrichtung oder dem Testen von Lösungen 
+durch Mistral AI und SAP SE beteiligt?
+Die Bundesregierung weist darauf hin, dass die Entwicklung und Vermarktung 
+der Produkte in der Verantwortung der Unternehmen liegen. Eine verbindliche 
+Vereinbarung über eine gemeinsame Produktentwicklung mit der
+Bundesregierung bestand nicht.
+SAP SE und Mistral AI haben ihre Zusammenarbeit weiterentwickelt und im 
+Juni 2026 auf der VivaTech in Paris erste gemeinsame Lösungen für den
+öffentlichen Sektor vorgestellt. Die Bundesregierung begrüßt diese Entwicklung.
+ 6. Welche Haushaltsmittel wurden bislang für die Vorbereitung,
+Verhandlung, Begleitung sowie für etwaige Vorstudien im Rahmen dieser
+Partnerschaft mit Mistral AI und SAP SE aufgewendet (bitte nach
+Einzelplänen, Titeln, Haushaltsjahren sowie Personal- und Sachkosten
+aufschlüsseln)?
+Es wurden keine Haushaltsmittel aufgewendet.
+Mit der Unterzeichnung des LoI und den darauf aufbauenden Gesprächen hat 
+die Bundesregierung jedoch Impulse für die gemeinsame Produktentwicklung 
+von SAP SE und Mistral AI gesetzt. Die im Juni 2026 auf der VivaTech in
+Paris vorgestellten gemeinsamen Lösungen für den öffentlichen Sektor stehen der 
+Bundesverwaltung bereits über den bestehenden SAP-Rahmenvertrag des
+Bundes zum vereinfachten Abruf zur Verfügung.
+Auch mit der Beschaffung einer souveränen KI-Cloud für Bund, Länder und 
+Kommunen unter Beteiligung der SAP SE sowie der Integration verschiedener 
+KI-Modelle von Mistral AI in die KI-Plattform KIPITZ stärkt die
+Bundesregierung den Einsatz europäischer Technologien in der öffentlichen Verwaltung.
+Die Bundesregierung begrüßt die weitere Zusammenarbeit der beiden
+Unternehmen und erwartet, dass sich aus deren gemeinsamer Produktentwicklung 
+weitere Beschaffungsmöglichkeiten für die öffentliche Verwaltung auf
+Bundes-, Landes- und kommunaler Ebene ergeben.
+ 7. Wurden im Vorgriff auf den geplanten Rahmenvertrag mit Mistral AI 
+und SAP SE bereits finanzielle Mittel gebunden,
+Verpflichtungsermächtigungen ausgebracht oder externe Beratungs- sowie
+Unterstützungsleistungen beauftragt, wenn ja, in welcher Höhe, und wie sollen diese Mittel 
+nunmehr verwendet werden?
+Nein.
+ 8. Welches finanzielle Gesamtvolumen und welche Laufzeit waren für den 
+ursprünglich bis Mitte 2026 angestrebten Rahmenvertrag mit Mistral AI 
+und SAP SE veranschlagt?
+Ein Rahmenvertrag war weder der Höhe nach, noch einer Zeitleiste nach
+festgelegt worden.
+ 9. Anhand welcher Kriterien und Prüfstandards definiert und bewertet die 
+Bundesregierung, ob eine IT- oder KI-Lösung für die Bundesverwaltung 
+als „souverän“ einzustufen ist, und wurden diese Kriterien vor der
+öffentlichen Ankündigung der Partnerschaft mit Mistral AI und SAP SE im 
+November 2025 formal angewendet?
+Die Bundesregierung versteht digitale Souveränität als die Fähigkeit, digitale 
+Technologien unter Berücksichtigung des jeweiligen anwendungsspezifischen 
+Risikoprofils eigenständig und sicher zu entwickeln, bereitzustellen, zu nutzen 
+und erforderlichenfalls außer Betrieb zu nehmen.
+Dieses Verständnis liegt auch dem deutsch-französischen Papier zur Digitalen 
+Souveränität zugrunde, das fünf zentrale Dimensionen zur Konkretisierung und 
+Bewertung digitaler Souveränität vorsieht:
+– die wirtschaftliche Wertschöpfungsfähigkeit,
+– die Wechselfähigkeit von Systemen,
+– die Einflussmöglichkeiten auf Anbieter,
+– die technologische Gestaltungsfähigkeit sowie
+– die Resilienz digitaler Infrastrukturen.
+Diese Dimensionen werden durch eine Reihe von Kriterien konkretisiert.
+Hierzu zählen insbesondere der Beitrag zur europäischen Wertschöpfung, die
+Modularität und Interoperabilität von Systemen, die Nutzung offener Standards 
+und Schnittstellen, die Verfügbarkeit geeigneter Migrations- und Exit-
+Strategien, die rechtliche und tatsächliche Durchsetzbarkeit von Anforderungen
+gegenüber Anbietern, die Transparenz technologischer Abhängigkeiten und
+Lieferketten sowie die Kontrolle über die Datenverarbeitung und den Betrieb
+sicherheitsrelevanter digitaler Infrastrukturen.
+Dem liegt dabei ausdrücklich kein binäres Verständnis digitaler Souveränität 
+zugrunde. Vielmehr sind die einzelnen Kriterien entsprechend der Kritikalität 
+und dem Risikoprofil des jeweiligen Anwendungsfalls differenziert zu
+gewichten. Defizite in einzelnen Dimensionen können dabei in Abhängigkeit vom
+Anwendungskontext durch Stärken in anderen Dimensionen kompensiert werden.
+Dieser Ansatz ermöglicht es, auch bei der Beschaffung von IT- und KI-
+Lösungen für die Bundesverwaltung Anforderungen an die digitale Souveränität
+verhältnismäßig und anwendungsspezifisch auszugestalten. Ziel ist es, kritische 
+Abhängigkeiten zu reduzieren und zugleich die europäische Innovations- und 
+Wettbewerbsfähigkeit zu stärken sowie die Zusammenarbeit mit
+vertrauenswürdigen internationalen Partnern zu erhalten.
+Es ist abhängig vom jeweiligen individuellen Einzelfall und den
+Gesamtumständen der geforderten Leistung, welche Kriterien und Prüfstandards in
+konkreten Beschaffungen jeweils zu verwenden sind.
+Im Rahmen der Beschaffung der souveränen KI-PaaS durch das BMDS wurde 
+den Kriterien Souveränität, Sicherheit und Leistungsfähigkeit sowie technische 
+Konzeption im Rahmen der Zuschlagskriterien eine hohe Gewichtung
+zugemessen.
+10. Was geschieht mit den vier im November 2025 angekündigten Säulen 
+der Partnerschaft mit Mistral AI und SAP SE, namentlich der ERP-
+Plattform mit integrierter KI, dem automatisierten Finanzmanagement, den 
+digitalen Agenten sowie den gemeinsamen KI-Innovationslaboren, und 
+welche konkreten Verzögerungen ergeben sich daraus für die
+Modernisierung der Bundesverwaltung?
+Die Bundesregierung weist darauf hin, dass es sich bei den vier im LoI
+genannten Kooperationsfeldern um mögliche Bereiche einer engeren Zusammenarbeit 
+und nicht um verbindlich vereinbarte Umsetzungsvorhaben handelte.
+Die Bundesregierung beabsichtigt, die deutsch-französische Zusammenarbeit 
+weiter zu intensivieren. Hierzu wurden gemeinsame offene
+Entwicklungsformate im Bereich KI und ERP für die öffentliche Verwaltung im Rahmen des 
+Digital Commons EDIC erörtert, an denen sich auch weitere europäische
+Unternehmen beteiligen können. Eine Entscheidung über die Umsetzung eines 
+solchen Formats wurde bislang nicht getroffen. Etwaige Verzögerungen für die 
+Modernisierung der Bundesverwaltung im Zusammenhang mit dem in der 
+Frage gestellten Vorgang bestehen nicht.
+11. Welche alternativen Lösungen und Beschaffungswege prüft oder verfolgt 
+die Bundesregierung derzeit abseits der Kooperation mit Mistral AI und 
+SAP SE, um den Einsatz von Künstlicher Intelligenz und digitalen
+Assistenten in den Bundesministerien und nachgeordneten Behörden
+voranzutreiben?
+Die Bundesregierung treibt mit einer Vielzahl an Maßnahmen den Einsatz von 
+Künstlicher Intelligenz in der Bundesverwaltung voran.
+Der Einsatz von agentischer KI in der Verwaltung wird aktiv gefördert und
+begleitet, um Verwaltungsvorgänge zu beschleunigen. Der „Agentic AI Hub“ 
+wird dabei als Ökosystem aufgebaut, welches Marktakteure (insbesondere 
+Start-Ups) und kommunale Verwaltungen zur Entwicklung und zum Einsatz 
+agentischer KI-Lösungen zusammenbringt. Darüber hinaus werden im Rahmen 
+des Agentic AI Hubs Möglichkeiten für eine schnelle Skalierung von
+agentischer KI in der Verwaltung erarbeitet. Dabei wird derzeit erarbeitet, wie KI-
+Leistungen des Agentic AI Hub mittels eines dynamischen
+Beschaffungssystems schnell in die Verwaltung überführt werden können.
+Die KI-Plattform KIPITZ stellt die zentrale KI-Suite der Bundesverwaltung für 
+KI-Anwendungen auf Basis großer Sprachmodelle im Sinne der
+Modernisierungsagenda dar. KIPITZ bietet der Bundesverwaltung Zugang zu großen 
+Sprachmodelle und darauf aufbauenden Funktionen und Applikationen. 
+KIPITZ ist zudem VS-NfD-fähig, modular aufgebaut und nicht an einzelne 
+Modellanbieter gebunden. Zusätzlich wird eine föderale Bereitstellung von 
+KIPITZ auf der souveränen KI-Cloud vorbereitet.
+Der „Marktplatz der KI-Möglichkeiten“ (MaKI) wurde im Januar 2025
+veröffentlicht und wird kontinuierlich weiterentwickelt. Der MaKI dient als
+zentrales KI-Transparenzregister und Matching-Plattform für KI-Systeme der
+deutschen Verwaltung. Er ermöglicht einen umfassenden und transparenten
+Überblick über den KI-Einsatz im öffentlichen Dienst, fördert Kooperationen und 
+erschließt Nachnutzungspotenziale.
+Das im November durch das BMDS veröffentlichte Agentic Agency
+Framework gibt Behörden Orientierung zum Einsatz von KI-Agenten und zur
+Transformation hin zu einer KI-nativen Verwaltung. Es beinhaltet ein Zielbild und 
+diesbezügliches Betriebsmodell (Target Operating Model). Das Zielbild
+beschreibt, wie die Verwaltung arbeitet, wenn sie KI-Agenten in der ganzen
+Organisation erfolgreich einsetzt. Das Target Operating Model beschreibt, wo KI-
+Agenten bei den Aufgaben der Verwaltung helfen können und was eine
+Behörde für den Einsatz von KI-Agenten braucht. Eine Roudmap zeigt dabei den 
+Weg hin zu einer KI-nativen Verwaltung. Das Framework ist abrufbar unter 
+https://agentische-verwaltung.gov.de/ und befindet sich aktuell in einem
+Konsultationsprozess.
+Die Vernetzungsplattform „KI-Space“ des BMDS und Austauschformate wie 
+eine KI-Community of Practice sowie ein behördenübergreifendes
+Schulungsangebot unterstützen Behörden bei der Einführung sowie Nutzung von KI und 
+unterstützen neben dem Marktplatz der KI-Möglichkeiten dabei,
+Mehrfachentwicklungen und Parallelarbeiten zunehmend einzudämmen.
+12. Welche konkrete Strategie verfolgt die Bundesregierung, um die
+bestehende Abhängigkeit der Bundesverwaltung von ausländischen Anbietern 
+bei Basistechnologien sowie Cloud-Diensten gezielt abzubauen und
+stattdessen den Aufbau sowie die Beschaffung von in Deutschland
+entwickelter KI- und IT-Infrastruktur prioritär zu fördern?
+Die Bundesregierung setzt verschiedene Maßnahmen um, um die Ziele der 
+2021 gemeinsam mit den Bundesländern im IT-Planungsrat beschlossenen 
+„Strategie zur Stärkung der Digitalen Souveränität für die IT der Öffentlichen 
+Verwaltung“ zu erreichen. Eine herausgehobene Stellung nimmt hierbei die 
+Umsetzung des Deutschland-Stacks als nationale, souveräne interoperable 
+Technologieplattform ein.
+13. Wurde der Deutsche Bundestag oder wurden dessen zuständige
+Ausschüsse über den Rückzug aus dem Vorhaben mit Mistral AI und 
+SAP SE, die zugrunde liegenden Gründe sowie die finanziellen
+Auswirkungen unterrichtet, und wenn nein, aus welchen Gründen ist dies bisher 
+unterblieben?
+Die Bundesregierung hat zu Bestrebungen im Bereich europäischer digitaler 
+Souveränität, auch im Kontext der Nutzung von Mistral, in der
+Regierungsbefragung am 14. Oktober 2026 umfänglich Stellung bezogen (https://dserver.bun
+destag.de/btp/21/21101.pdf). Mit dem im November 2025 unterzeichneten LoI 
+und den damit initiierten Gesprächen hat die Bundesregierung den Wettbewerb 
+um innovative europäische Lösungen gestärkt. Konkrete Finanzierungs- oder 
+Abnahmezusagen an Mistral oder SAP wurden nicht gegeben.
+Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
+Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
+ISSN 0722-8333

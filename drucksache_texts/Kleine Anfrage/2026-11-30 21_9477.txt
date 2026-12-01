@@ -1,0 +1,225 @@
+Deutscher Bundestag Drucksache 21/9477
+21. Wahlperiode 30.11.2026
+Kleine Anfrage
+der Abgeordneten Robin Jünger, Ruben Rupp, Alexander Arpaschi, Sebastian 
+Maack, Tobias Ebenberger, Lars Haise, Edgar Naujok, Steffen Janich, Dr. Michael 
+Kaufmann, Micha Fehre, Beatrix von Storch, Ronald Gläser, Peter Bohnhof, 
+Carina Schießl, Martin Hess, Sascha Lensing und der Fraktion der AfD
+Mutmaßliche Spionageangriffe auf mobile Endgeräte von Mitgliedern des 
+Deutschen Bundestages und der Bundesregierung sowie Erkenntnisse und 
+Schutzmaßnahmen der zuständigen Bundesbehörden
+Nach Recherchen des ARD-Hauptstadtstudios vom 1. November 2026 sind 
+möglicherweise Mitglieder des Deutschen Bundestages und der
+Bundesregierung Ziel gezielter Spionageangriffe auf ihre mobilen Endgeräte geworden.
+Betroffene iPhones sollen seit dem 29. Oktober 2026
+Bedrohungsbenachrichtigungen des US-amerikanischen Technologieunternehmens Apple erhalten haben. 
+Darin informierte Apple über Hinweise auf einen gezielten Angriff mit
+sogenannter „Mercenary Spyware“, einer kommerziell entwickelten
+Spionagesoftware, die darauf ausgerichtet ist, mobile Endgeräte zu kompromittieren (www.t
+agesschau.de/inland/innenpolitik/wildberger-hackerangriff-bundestagsabgeordn
+ete-100.html).
+Der Bundesminister für Digitales und Staatsmodernisierung Dr. Karsten
+Wildberger bestätigte am 1. November 2026 in der ARD-Sendung „Bericht aus
+Berlin“, dass entsprechende Hinweise des Unternehmens Apple vorlägen, wonach 
+bestimmte Geräte möglicherweise durch Spionagesoftware kompromittiert 
+worden seien. Nach seinen Angaben habe das Bundesamt für Sicherheit in der 
+Informationstechnik (BSI) daraufhin schnell reagiert und die Betroffenen 
+schriftlich informiert. Welche Regierungsmitglieder oder
+Bundestagsabgeordneten betroffen sind und ob tatsächlich erfolgreiche Angriffe stattgefunden
+haben, blieb zunächst offen (ebd.).
+In der Regierungspressekonferenz vom 2. November 2026 bestätigte eine
+Sprecherin des Bundesministeriums des Innern (BMI), dass verschiedene Personen 
+des öffentlichen Lebens, darunter Mitglieder des Deutschen Bundestages und 
+Privatpersonen, entsprechende Bedrohungsbenachrichtigungen erhalten hätten. 
+Nach den damaligen Annahmen des BMI könnten die Angriffe ohne aktive 
+Handlung der Betroffenen erfolgt sein. Als möglichen Angriffsweg bezeichnete 
+die Sprecherin sogenannte Zero-Click-Angriffe, bei denen beispielsweise
+bereits eine präparierte Nachricht ausreichen könne, ohne dass diese geöffnet
+werden müsse (www.bundesregierung.de/breg-de/aktuelles/regierungspressekonfer
+enz-vom-2-november-2026-2459530). Nach den Erläuterungen des BMI
+können Angreifer bei einer erfolgreichen Kompromittierung unter anderem auf 
+Nachrichten innerhalb verschlüsselter Messenger-Dienste, Kontakte,
+Anrufinformationen, Kalender- und Standortdaten zugreifen sowie unter bestimmten 
+technischen Voraussetzungen Kamera und Mikrofon eines Gerätes aktivieren. 
+Ob entsprechende Zugriffe bei den aktuell gemeldeten Vorfällen tatsächlich 
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+stattgefunden haben, wurde in der Regierungspressekonferenz nicht bestätigt 
+(ebd.).
+Apple erklärt in seinen veröffentlichten Informationen zu
+Bedrohungsbenachrichtigungen, dass diese auf unternehmensinternen Bedrohungsinformationen 
+und Untersuchungen beruhen. Das Unternehmen bezeichnet die
+Warnmeldungen als sehr zuverlässige Hinweise auf gezielte Angriffsversuche, weist jedoch 
+darauf hin, dass auch seine Untersuchungen keine absolute Gewissheit
+gewährleisten. Apple nennt grundsätzlich weder die konkreten Auslöser einzelner 
+Warnmeldungen noch bestimmte Angreifer oder geografische
+Herkunftsregionen. Eine Bedrohungsbenachrichtigung allein belegt daher nicht, dass ein
+Angriff tatsächlich erfolgreich war (https://support.apple.com/de-de/102174).
+In der Regierungspressekonferenz vom 2. November 2026 erklärte die
+Vertreterin des BMI zunächst, dass Empfänger einer entsprechenden Warnmeldung
+davon ausgehen müssten, dass ihr Gerät kompromittiert sei. Auf ausdrückliche 
+journalistische Nachfrage präzisierte sie ihre Aussage dahingehend, dass von 
+einer möglicherweise erfolgten Kompromittierung auszugehen sei. Ein
+Sprecher des Bundesministeriums für Digitales und Staatsmodernisierung (BMDS) 
+hatte zuvor darauf hingewiesen, dass eine Apple-Warnmeldung allein keine
+abschließende Feststellung einer tatsächlich erfolgten Kompromittierung
+ermögliche (www.bundesregierung.de/breg-de/aktuelles/regierungspressekonferenz-vo
+m-2-november-2026-2459530). Die Fragesteller sehen daher Klärungsbedarf 
+hinsichtlich der technischen Erkenntnisgrundlagen, die den jeweiligen
+Aussagen der beteiligten Bundesministerien zugrunde lagen, sowie hinsichtlich der 
+Frage, ob die Bundesbehörden bereits über eigene forensische
+Untersuchungsergebnisse verfügen, die über die Bedrohungsbenachrichtigungen des
+Herstellers hinausgehen. Nach Angaben des BMI hat das BSI bereits am 30. Oktober 
+2026 über die Gefährdung informiert, Mitglieder des Deutschen Bundestages 
+entsprechend sensibilisiert und auf notwendige Schutzmaßnahmen
+hingewiesen. Zugleich erklärte die Vertreterin des BMI auf die Frage, auf welcher 
+Grundlage dem BSI Informationen über möglicherweise betroffene Geräte
+beziehungsweise Personen vorgelegen hätten, dass eine entsprechende Antwort 
+nachgereicht werden müsse. Auch der Chef des Presse- und Informationsamtes 
+der Bundesregierung, Staatssekretär Stefan Kornelius, konnte zu diesem
+Zeitpunkt keine Angaben zum Umfang des betroffenen Personenkreises machen 
+und verwies auf laufende Ermittlungen und interne Klärungen (ebd.).
+Bereits in der 20. Wahlperiode hatte sich die Bundesregierung mit gezielten 
+Spionageangriffen auf dienstliche mobile Endgeräte von Bundesbediensteten 
+befasst. Auf die Schriftliche Frage der Abgeordneten Martina Renner erklärte 
+der damalige Staatssekretär Dr. Markus Richter am 21. Dezember 2021, dass 
+dienstliche Mobilfunkgeräte von Angehörigen und Beschäftigten der
+Bundesregierung sowie weiterer Bundesstellen nach den damaligen Berichten über 
+Pegasus-Angriffe im Einzelfall und auf Grundlage individueller
+Risikoabschätzungen der jeweiligen Nutzerbehörden auf entsprechende Angriffe untersucht 
+worden seien (Antwort der Bundesregierung zu der Schriftlichen Frage 41 auf 
+Bundestagsdrucksache 20/311, S. 30).
+Aus Sicht der Fragesteller ist daher zu klären, ob und in welchem Umfang die 
+seitdem gewonnenen Erfahrungen in die bestehenden Sicherheitsstandards und 
+Verfahren zur Erkennung, Untersuchung und Behandlung gezielter Angriffe auf 
+mobile Endgeräte der Bundesverwaltung eingeflossen sind. Darüber hinaus 
+stellt sich die Frage, ob die gegenwärtigen Informations- und Meldeverfahren 
+zwischen den Bundesministerien, dem BSI, weiteren Sicherheitsbehörden,
+betroffenen Verfassungsorganen und privaten Technologieunternehmen geeignet 
+sind, gezielte Spionageangriffe frühzeitig zu erkennen, die Betroffenen
+unverzüglich zu informieren und eine koordinierte technische Untersuchung
+sicherzustellen.
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+Wir fragen die Bundesregierung:
+ 1. Wann und auf welchem Übermittlungsweg erhielten das Bundesamt für 
+Sicherheit in der Informationstechnik (BSI), das Bundesministerium des 
+Innern (BMI), das Bundesministerium für Digitales und
+Staatsmodernisierung (BMDS) und das Bundeskanzleramt jeweils erstmals Kenntnis von 
+den seit dem 29. Oktober 2026 bekannt gewordenen
+Bedrohungsbenachrichtigungen des Unternehmens Apple, und welche konkreten 
+Informations- und Abstimmungsschritte erfolgten anschließend zwischen 
+den genannten Behörden beziehungsweise Ressorts (bitte jeweils nach 
+Datum, beteiligter Stelle und Art der Information aufschlüsseln)?
+ 2. Wie viele Personen beziehungsweise mobile Endgeräte sind nach
+Kenntnis der Bundesregierung von den seit dem 29. Oktober 2026 bekannt
+gewordenen Bedrohungsbenachrichtigungen betroffen (bitte nach
+Mitgliedern der Bundesregierung, Beschäftigten der Bundesministerien und ihrer 
+Geschäftsbereiche, Mitgliedern des Deutschen Bundestages sowie
+sonstigen Personen unterscheiden, soweit hierzu Erkenntnisse der
+Bundesregierung vorliegen), und welche Maßnahmen wurden gegebenenfalls
+ergriffen, um den Umfang der Betroffenheit innerhalb der Bundesverwaltung 
+festzustellen?
+ 3. Welche eigenen technischen Erkenntnisse liegen dem BSI oder anderen 
+zuständigen Bundesbehörden zu den gemeldeten Angriffen vor,
+insbesondere hinsichtlich möglicher Angriffsvektoren, ausgenutzter
+Sicherheitslücken, eingesetzter Schadsoftware und technischer Indikatoren einer
+Kompromittierung, und welche dieser Erkenntnisse beruhen auf eigenen
+Untersuchungen beziehungsweise auf Informationen von Apple oder weiteren 
+externen Stellen?
+ 4. In wie vielen der Bundesregierung bekannt gewordenen Fällen wurde eine 
+erfolgreiche Kompromittierung eines mobilen Endgerätes technisch
+nachgewiesen, in wie vielen Fällen konnte eine solche nach Abschluss einer 
+Untersuchung ausgeschlossen werden, und in wie vielen Fällen stehen 
+entsprechende Untersuchungen noch aus beziehungsweise sind noch nicht 
+abgeschlossen (bitte jeweils nach Erkenntnisstand und den verwendeten 
+technischen Nachweiskriterien unterscheiden)?
+ 5. Welche konkreten technischen Erkenntnisse lagen dem BMI und dem 
+BMDS am 2. November 2026 jeweils vor, als die Vertreterin des BMI
+zunächst von einer Kompromittierung der Geräte sprach und diese Aussage 
+anschließend auf eine mögliche Kompromittierung präzisierte, während 
+der Sprecher des BMDS ausdrücklich zwischen einer
+Bedrohungsbenachrichtigung und einer nachgewiesenen Kompromittierung unterschied, und 
+welche fachlichen Abstimmungen zwischen beiden Ressorts
+beziehungsweise dem BSI waren den jeweiligen Aussagen vorausgegangen?
+ 6. Welche Erkenntnisse liegen der Bundesregierung zu den möglichen
+Urhebern oder Auftraggebern der Angriffe vor, und welche tatsächlichen
+Anhaltspunkte bestehen gegebenenfalls für eine Beteiligung staatlicher
+Stellen, staatlich beauftragter Unternehmen oder kommerzieller Anbieter von 
+Spionagesoftware (bitte zwischen gesicherten Erkenntnissen,
+Verdachtsmomenten und bislang nicht verifizierten Hinweisen unterscheiden)?
+ 7. Welche konkreten Informations-, Warn- und Unterstützungsmaßnahmen 
+haben das BSI und weitere zuständige Bundesbehörden seit dem 
+29. Oktober 2026 gegenüber möglicherweise betroffenen
+Regierungsmitgliedern, Bundesbediensteten und Mitgliedern des Deutschen Bundestages 
+ergriffen, welche dieser Maßnahmen wurden bereits abgeschlossen, und
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+anhand welcher Kriterien wurden die jeweiligen Adressaten und
+Kommunikationswege bestimmt?
+ 8. Auf welcher Datengrundlage und über welche
+Informationsbeziehungsweise Meldewege erlangte das BSI Kenntnis von Personen 
+oder Geräten, die möglicherweise von den Apple-
+Bedrohungsbenachrichtigungen betroffen waren, und welche bestehenden 
+Vereinbarungen, Verfahren oder rechtlichen Grundlagen regeln den
+entsprechenden Informationsaustausch zwischen dem BSI, Apple, den
+Bundesministerien sowie gegebenenfalls den zuständigen Stellen des
+Deutschen Bundestages unter Berücksichtigung der verfassungsrechtlichen
+Eigenständigkeit des Parlaments?
+ 9. Welche konkreten Untersuchungs- und Schutzmaßnahmen wurden
+gegenüber möglicherweise kompromittierten mobilen Endgeräten von
+Mitgliedern der Bundesregierung und Beschäftigten der Bundesverwaltung seit 
+dem 29. Oktober 2026 empfohlen, angeordnet oder durchgeführt,
+insbesondere hinsichtlich forensischer Untersuchungen, Einschränkungen der 
+Gerätenutzung, eines Geräteaustauschs, der Sicherung betroffener
+Kommunikationskonten und der Prüfung weiterer verbundener IT-Systeme, 
+und in welchem Umfang wurden diese Maßnahmen nach Kenntnis der 
+Bundesregierung bereits umgesetzt?
+10. Welche Erkenntnisse liegen der Bundesregierung darüber vor, ob im
+Zusammenhang mit den gemeldeten Angriffen tatsächlich dienstliche
+Kommunikation, personenbezogene Daten, vertrauliche
+Regierungsinformationen oder sonstige schutzbedürftige Informationen abgeflossen sind, und 
+welche Untersuchungen beziehungsweise technischen Prüfverfahren
+wurden zur Feststellung möglicher Datenabflüsse bereits durchgeführt oder 
+eingeleitet (bitte nach Art der betroffenen Informationen,
+Untersuchungsergebnis und noch offenen Prüfschritten unterscheiden)?
+11. Welche verbindlichen Sicherheitsanforderungen gelten derzeit für
+dienstlich genutzte mobile Endgeräte von Mitgliedern der Bundesregierung und 
+Beschäftigten der Bundesministerien, insbesondere hinsichtlich der
+Zulassung und Verwaltung von Endgeräten, der Installation
+sicherheitsrelevanter Updates, der Trennung dienstlicher und privater Kommunikation sowie 
+der Erkennung und Behandlung gezielter Spionageangriffe, und welche 
+zusätzlichen Anforderungen wurden infolge der aktuellen Vorfälle
+beschlossen oder zur Prüfung gestellt?
+12. Inwieweit wurden die Erkenntnisse und Erfahrungen aus den bereits im 
+Dezember 2021 von der Bundesregierung bestätigten Untersuchungen 
+dienstlicher Mobilfunkgeräte auf mögliche Pegasus-Angriffe in die
+heutigen Sicherheitsverfahren der Bundesverwaltung übernommen, welche 
+seitdem vorgenommenen Änderungen der Untersuchungs- und
+Schutzverfahren sind dokumentiert, und anhand welcher Kriterien überprüft die 
+Bundesregierung deren Eignung zur Erkennung gezielter Angriffe?
+13. Welche konkreten Aufgaben übernehmen das BMI, das BMDS, das BSI, 
+das Bundeskanzleramt und gegebenenfalls weitere zuständige
+Bundesbehörden bei der Untersuchung und Bearbeitung der seit dem 29. Oktober 
+2026 bekannt gewordenen Vorfälle, welche Stelle koordiniert die
+ressortübergreifenden Maßnahmen, und welche bereits beschlossenen oder in 
+Vorbereitung befindlichen Konsequenzen zieht die Bundesregierung
+daraus für die Sicherheit mobiler Kommunikation innerhalb der
+Bundesverwaltung (bitte die jeweiligen Maßnahmen, verantwortlichen Stellen, vor-
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+gesehenen Umsetzungstermine und Kriterien zur Überprüfung ihrer
+Wirksamkeit angeben)?
+Berlin, den 25. November 2026
+Dr. Alice Weidel, Tino Chrupalla und Fraktion
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
+Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
+ISSN 0722-8333
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.

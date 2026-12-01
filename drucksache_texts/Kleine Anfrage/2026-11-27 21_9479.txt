@@ -1,0 +1,130 @@
+Deutscher Bundestag Drucksache 21/9479
+21. Wahlperiode 30.11.2026
+Kleine Anfrage
+der Abgeordneten Robin Jünger, Ruben Rupp, Alexander Arpaschi, Sebastian 
+Maack, Tobias Ebenberger, Lars Haise, Edgar Naujok, Steffen Janich, Dr. Michael 
+Kaufmann, Micha Fehre, Beatrix von Storch, Ronald Gläser, Peter Bohnhof, 
+Carina Schießl, Martin Hess, Sascha Lensing und der Fraktion der AfD
+Reaktionsfähigkeit und forensische Nachvollziehbarkeit bei Cyberangriffen auf 
+die Bundesverwaltung
+Selbst bei einer umfassenden Prävention kann ein erfolgreicher Cyberangriff 
+nicht vollständig ausgeschlossen werden. Für die Widerstandsfähigkeit
+staatlicher Informationssysteme ist deshalb maßgeblich, wie schnell ein Angriff
+erkannt, fachlich eingeordnet, eingegrenzt und vollständig aufgearbeitet werden 
+kann. Zwischen einer ersten technischen Auffälligkeit und der Isolation eines 
+kompromittierten Systems können organisatorische Entscheidungswege einen 
+ebenso erheblichen Einfluss auf den Schadensumfang haben wie die
+eingesetzte Technik.
+Der Cyberangriff auf die Berliner Landesverwaltung verdeutlicht die
+Bedeutung dieses Zeitfaktors. Nach Angaben des Landes Berlin fand der wesentliche 
+Teil des bekannten Datenabflusses zwischen dem 7. und 12. August 2026 statt. 
+Die betroffenen Senatsverwaltungen wurden am 14. August vom Landesnetz 
+getrennt. Am 26. August teilte das Land mit, im Zuge der laufenden
+forensischen Untersuchungen seien weitere Datenabflüsse festgestellt worden. Inhalt 
+und Umfang der betroffenen Daten wurden zu diesem Zeitpunkt noch geprüft 
+(www.berlin.de/rbmskzl/aktuelles/pressemitteilungen/2026/pressemitteilung.17
+07289.php).
+Diese Feststellungen erlauben keine Schlussfolgerung darüber, welche
+konkreten Berliner Sicherheitsmaßnahmen vorhanden waren oder weshalb einzelne 
+Erkenntnisse erst im Verlauf der Forensik gewonnen wurden. Sie zeigen
+jedoch, dass die vollständige Rekonstruktion eines Cyberangriffs von Qualität, 
+Vollständigkeit und Aufbewahrungsdauer der verfügbaren Telemetrie- und
+Protokolldaten abhängt.
+Das Bundesamt für Sicherheit in der Informationstechnik hat für die
+Bundesverwaltung einen Mindeststandard für Protokollierung und Detektion
+veröffentlicht. Protokollierungsdaten können insbesondere historische Informationen 
+über die Nutzung von Systemen, technische Ereignisse und die
+Kommunikation zwischen Systemen enthalten. Solche Daten bilden eine wesentliche 
+Grundlage für die Erkennung und nachträgliche Untersuchung von
+Sicherheitsvorfällen (www.bsi.bund.de/DE/Themen/Oeffentliche-Verwaltung/Mindeststan
+dards/PDCA/PDCA.html).
+Ein funktionsfähiger Incident-Response-Prozess erfordert darüber hinaus
+geklärte Entscheidungsbefugnisse. Im Fall eines laufenden Datenabflusses kann 
+es erforderlich sein, Benutzerkonten zu sperren, Netzwerkverbindungen zu un-
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+terbrechen, einzelne Endgeräte oder Server zu isolieren oder ganze Dienste
+vorübergehend vom Netz zu nehmen. Solche Eingriffe können erhebliche
+Auswirkungen auf die Arbeitsfähigkeit einer Behörde haben. Die Entscheidung
+darüber muss deshalb vorbereitet, technisch umsetzbar und auch außerhalb
+regulärer Dienstzeiten möglich sein. Nach Angaben des BSI bestehen für
+Einrichtungen des Bundes gesetzliche Meldepflichten gegenüber dem Bundesamt. Die 
+Meldestelle Bund und die jährliche Basisdatenerhebung sollen zugleich
+Informationen für Lagebild und strategische Steuerung liefern (https://mip2.bsi.bun
+d.de/de/meldestellen-uebersicht/).
+CyberGovSecure sieht übergreifende Prozesse und Werkzeuge zur
+fortlaufenden Gewährleistung der Cybersicherheit sowie klare Vorgaben für
+Regelkommunikation, Austauschprozesse und gemeinsame Übungen vor. Das BSI hatte 
+zuvor im Rahmen seines Vorschlags für das Programm regelmäßige
+Sicherheitsübungen sowie Backup- und Wiederherstellungssysteme als wichtige
+Resilienzmaßnahmen genannt (www.bundestag.de/resource/blob/1114918/21-4-06
+9-Stellungnahme-BSI-NIS-2-Richtlinie-21-1501.pdf; und https://bmds.bund.de/
+aktuelles/pressemitteilungen/detail/digitale-wehrhaftigkeit-des-staates-stae
+rken).
+Zur forensischen Aufarbeitung gehört aus Sicht der Fragesteller auch die
+Fähigkeit festzustellen, welche Daten tatsächlich betroffen sind. Nur wenn Zugriffe 
+und Datenbewegungen hinreichend nachvollzogen werden können, lassen sich 
+ein möglicher Verlust schutzbedürftiger Informationen, betroffene Personen 
+und erforderliche Folge- oder Benachrichtigungsmaßnahmen zuverlässig
+bestimmen. Die Anfrage berührt dabei nicht die unabhängige Aufsicht der
+Bundesbeauftragten für den Datenschutz und die Informationsfreiheit, sondern
+ausschließlich die technischen und organisatorischen Fähigkeiten der
+Bundesverwaltung selbst.
+Wir fragen die Bundesregierung:
+ 1. Welche ressortübergreifend geltenden Anforderungen bestehen für
+Einrichtungen der Bundesverwaltung an die Erstellung, regelmäßige
+Aktualisierung und praktische Erprobung von Incident-Response-Plänen für 
+einen Cyberangriff mit fortdauernder Datenexfiltration?
+ 2. Bei welchem Anteil der Einrichtungen der Bundesverwaltung bestehen 
+technisch vorbereitete Möglichkeiten, kompromittierte Benutzerkonten, 
+Endgeräte oder Server kurzfristig zu sperren beziehungsweise zu
+isolieren, ohne zunächst umfangreiche manuelle Änderungen an der
+Netzarchitektur vornehmen zu müssen?
+ 3. Bei welchem Anteil der Einrichtungen ist organisatorisch eindeutig
+festgelegt, welche Stelle außerhalb und innerhalb der regulären Dienstzeiten 
+die Entscheidung über die Isolation sicherheitsrelevanter Systeme oder 
+Netzbereiche treffen kann?
+ 4. Welche Ziel- oder Richtwerte bestehen für die Zeit zwischen einer als
+kritisch eingestuften Sicherheitswarnung, ihrer Erstbewertung, der
+Eskalation an die entscheidungsbefugte Stelle und der Einleitung einer
+technischen Eindämmungsmaßnahme?
+ 5. Welche aggregierten Werte liegen der Bundesregierung für das Jahr 2026 
+hinsichtlich der mittleren beziehungsweise medianen Zeit zwischen
+nachträglich feststellbarem Angriffsbeginn, erstmaliger Detektion und
+technischer Eindämmung erheblicher Cybervorfälle in der Bundesverwaltung 
+vor?
+ 6. In wie vielen untersuchten erheblichen Sicherheitsvorfällen konnte der
+genaue Angriffszeitraum, der Umfang betroffener Systeme oder der Umfang
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+eines möglichen Datenabflusses aufgrund fehlender, unvollständiger oder 
+nicht mehr verfügbarer Protokoll- beziehungsweise Telemetriedaten nicht 
+vollständig rekonstruiert werden?
+ 7. Welche Anforderungen bestehen an die forensische Nachvollziehbarkeit 
+von Datei- und Datenzugriffen, Berechtigungsänderungen,
+Authentisierungsvorgängen sowie ein- und ausgehenden Netzwerkverbindungen, und 
+bei welchem Anteil der Einrichtungen werden diese Anforderungen nach 
+Kenntnis der Bundesregierung bereits vollständig erfüllt?
+ 8. Welche technischen und organisatorischen Verfahren müssen
+Einrichtungen des Bundes vorhalten, um nach einem erheblichen Datenabfluss
+betroffene Datenkategorien und gegebenenfalls betroffene natürliche
+Personen hinreichend zuverlässig zu identifizieren und erforderliche gesetzliche 
+Folge- beziehungsweise Benachrichtigungsmaßnahmen fristgerecht
+vorzubereiten?
+ 9. Welche Vorgaben bestehen für die unverzügliche Überprüfung und
+gegebenenfalls Rotation privilegierter Zugangsdaten, Token, Zertifikate und 
+technischer Konten nach der Feststellung einer Kompromittierung?
+10. Welche ressortübergreifenden Übungen mit einem Szenario aus initialer 
+Kompromittierung, Rechteausweitung, lateraler Bewegung und
+Datenexfiltration wurden seit dem 1. Januar 2025 durchgeführt, welche
+übergreifenden Schwachstellen wurden dabei festgestellt, und welche davon sind 
+noch nicht vollständig behoben?
+Berlin, den 24. November 2026
+Dr. Alice Weidel, Tino Chrupalla und Fraktion
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
+Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
+ISSN 0722-8333
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
