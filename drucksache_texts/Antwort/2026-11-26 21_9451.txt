@@ -1,0 +1,672 @@
+Deutscher Bundestag Drucksache 21/9451
+21. Wahlperiode 26.11.2026
+Antwort 
+der Bundesregierung 
+auf die Kleine Anfrage der Abgeordneten Isabelle Vandre, Janine Wissler, Doris 
+Achelwilm, weiterer Abgeordneter und der Fraktion Die Linke 
+– Drucksache 21/9112 –
+Kryptowerte als Finanzinfrastruktur für Kriminalität und Steuergestaltung und die 
+Reform der Krypto-Besteuerung
+V o r b e m e r k u n g  d e r  F r a g e s t e l l e r
+In ihrer Antwort auf die Kleine Anfrage der Fraktion die Linke im Deutschen 
+Bundestag auf Bundestagsdrucksache 21/1707 räumte die Bundesregierung 
+erhebliche Erkenntnis- und Datenlücken bezüglich der tatsächlichen
+Steuerausfälle im Krypto-Sektor ein. Unabhängige Finanzstudien beziffern die
+realisierten Krypto-Gewinne in Deutschland für ein einzelnes Marktjahr 2024 auf 
+über 47 Mrd. Euro (www.blockpit.io/de-de/downloads/kss2025de). Trotz 
+dieser enormen Summen fließen dem Staat aufgrund der weiterhin
+bestehenden einjährigen Haltefrist (§ 23 des Einkommensteuergesetzes [EStG]) nur 
+Bruchteile an Steuereinnahmen zu. Während Kapitalanlagen (wie Aktien oder 
+Investmentfonds) ab dem ersten Euro Gewinn der Abgeltungsteuer
+unterliegen und nur so niedrig besteuert werden, weil zuvor bereits die Unternehmen 
+besteuert wurden, verbleiben hochspekulative, ökologisch schädliche und für 
+kriminelle Geschäfte anfällige Krypto-Assets im Steuerprivileg der
+vollständigen Steuerfreiheit nach zwölf Monaten. Selbst eine Einordnung in die
+Abgeltungsteuer ließe sich ohne Erhöhung dieser Steuer aufgrund fehlender
+Vorversteuerung von Kryptowerten aus Sicht der Fragestellenden schwer begründen 
+und wirft Fragen auf bezüglich erwartbarer Einnahmen je nach
+Besteuerungsart (www.fes.de/themen/finanzen/die-kryptoluecke-schliessen).
+Zugleich nehmen Geldwäsche, Cyber-Betrug (Scams) sowie die Nutzung von 
+Kryptowerten zur Umgehung internationaler Finanzsanktionen (etwa durch 
+russische Akteure über unregulierte Stablecoins) und als Finanzinfrastruktur 
+für Fälle schwerer Kriminalität laut Lagebildern von Europol und
+Bundeskriminalamt (BKA) massiv zu (www.europol.europa.eu/publications-events/publ
+ications/other-side-of-coin-analysis-of-financial-and-economic-crime).
+Marktbeobachtungen zeigen, dass Krypto-Netzwerke in erheblichem Maße als
+Infrastruktur für Organisierte Kriminalität, Extremismus und Ausbeutung
+missbraucht werden (www.chainalysis.com/reports/crypto-crime-2026/). Nach 
+Einschätzung von Ermittlungsbehörden und auf Blockchain-Analysen
+spezialisierten Unternehmen entfällt ein erheblicher Teil der Zahlungen mit
+Kryptowerte auf Zahlungen im Zusammenhang mit Geldwäsche und anderen
+kriminellen Zahlungsströmen. Hierbei findet sich die ganze Diversität der Coins 
+wieder – manche Coins wie Monero werden fast ausschließlich für kriminelle 
+Die Antwort wurde namens der Bundesregierung mit Schreiben des Bundesministeriums der Finanzen vom 25. November 
+2026 übermittelt.
+Die Drucksache enthält zusätzlich – in kleinerer Schrifttype – den Fragetext.
+Zwecke wie Terrorfinanzierung und den Handel mit kinderpornografischem 
+Material im Darknet verwendet (www.srf.ch/news/dialog/illegale-transaktione
+n-monero-eine-kryptowaehrung-entzieht-sich-jeglicher-kontrolle). Andere 
+Coins werden von Russland genutzt, um Sanktionen zu umgehen und hybride 
+Attacken in Europa zu bezahlen (www.ardmediathek.de/video/kryptokrieg-wi
+e-putin-uns-mit-bitcoins-bekaempft/kryptokrieg-wie-putin-uns-mit-bitcoins-b
+ekaempft/swr/Y3JpZDovL3N3ci5kZS9hZXgvbzIzMzc3OTM). Auch der 
+Bitcoin ist trotz Blockchain-Technologie beliebtes Zahlungsmittel für
+Kriminelle (www.cnbc.com/2026/02/16/crypto-payments-stablecoin-growing-role-h
+uman-trafficking-csam-networks-chainalysis.html). So nutzte auch die Hamas 
+unter anderem den Bitcoin umfänglich als Finanzinstrument (congress.gov/cr
+s_external_products/IF/HTML/IF12537.web.html). In der Anhörung zum 
+Erhalt der Haltefrist für Kryptowerte, konnten die Petenten aus Sicht der
+Fragesteller weder glaubhaft machen, warum so volatile Assets sinnvolle
+Sparinstrumente sein sollen, noch warum entsprechende Coins, die so häufig für
+kriminelle Zahlungen genutzt werden, auch noch durch die Haltefristregel
+steuerlich bevorteilt bleiben sollen (www.bundestag.de/dokumente/textarchiv/2026/
+kw42-pa-petitionen-1221702).
+Die Bundesregierung hatte nicht nur angekündigt, die Richtlinie (EU) 
+2023/2226 (Directive on Administrative Cooperation [DAC] 8) umzusetzen 
+und den Melderahmen für Kryptowerte (DAC 8 bzw. Crypto-Asset Reporting 
+Framework [CARF]) einzuführen, sondern wollte auch Steuerschlupflöcher 
+bei Kryptowerten schließen. Bekannt gewordene Details aus dem
+Referentenentwurf des Bundesministeriums der Finanzen (BMF) zur Abschaffung der 
+Haltefrist für Kryptowerte (www.bundesfinanzministerium.de/Content/DE/Ge
+setzestexte/Gesetze_Gesetzesvorhaben/Abteilungen/Abteilung_IV/21_Legisla
+turperiode/2026-09-30-Reform-Besteuerung-Kryptowerte-PV/0-Gesetz.html) 
+deuten jedoch aus Sicht der Fragestellenden auf ein Einknicken vor der
+Krypto-Lobby hin. Anstelle einer konsequenten Besteuerung ist ein umfassender 
+Bestandsschutz für Altvermögen sowie eine Verrechnungsmöglichkeit von 
+Krypto-Verlusten mit normalen Aktiengewinnen vorgesehen. Dies würde dem 
+Staat nicht nur Einnahmen entziehen, sondern auch das Risiko spekulativer 
+Krypto-Crashes auf den Bundeshaushalt abwälzen. Statt zu erwartender
+Einnahmen von 4 Mrd. bis 12 Mrd. Euro ohne entsprechende Vorzugsregeln 
+(https://kryptoluecke.de/), geht die Bundesregierung nun nur von bis zu 
+350 Mio. Euro an Zusatzeinnahmen aus. Allein Bitpanda hat im Wahlkampf 
+zur Bundestagwahl 2025 insgesamt 1,25 Mio. Euro an die jetzigen
+Regierungsfraktionen überwiesen (www.lobbycontrol.de/pressemitteilung/
+bitpandakrypto-millionenspende-offenbart-gravierende-schwaechen-im-deutschen-part
+eiengesetz-119461/), was kritische Fragen zum politischen Einfluss der
+Kryptolobby auf die Gesetzgebung aufwirft. Nach Kenntnis der Fragestellenden 
+geht dies in die falsche Richtung, weil er einen weitreichenden Bestandsschutz 
+für vor Inkrafttreten erworbene Kryptowerte sowie weitgehende
+Verrechnungsmöglichkeiten mit Verlusten aus anderen Kapitalanlagen vorsieht.
+ 1. Wie bewertet die Bundesregierung die aktuelle Datenlage bezüglich der 
+sogenannten Krypto-Steuerlücke in Deutschland, und welche konkreten 
+Fortschritte wurden seit der Antwort auf Bundestagsdrucksache 21/1707 
+erzielt, um das nicht deklarierte Steuerpotenzial aus Krypto-Gewinnen 
+statistisch präzise zu erfassen?
+Ab dem Einkommensteuer-Veranlagungszeitraum 2026 sieht die „Anlage SO“ 
+neben der Erfassung steuerpflichtiger privater Veräußerungsgeschäfte von 
+Kryptowerten auch die Erfassung der Veräußerungen von Kryptowerten vor, 
+welche außerhalb der einjährigen sogenannten „Haltefrist“ getätigt wurden.
+ 2. Welcher Teil aller Kryptowert-Transaktionen (Anzahl und Volumen) 
+wird laut Einschätzung der Bundesregierung durch die DAC-8-Reform 
+bzw. deren nationale Umsetzung in Deutschland erfasst?
+Laut Statistischem Bundesamt kann davon ausgegangen werden, dass in 
+Deutschland rund 7 Millionen Personen Kryptowerte halten. Der
+Bundesregierung liegen weder Informationen zu Gesamtanzahl und -volumen aller
+Kryptowert-Transaktionen noch des durch die nationale Umsetzung der DAC 8
+erfassten Anteils vor.
+ 3. Hat die Bundesregierung Kenntnis vom Chainalysis Crypto Tax Report 
+2026, in dem auf erhebliche Lücken in der Datengrundlage für Crypto-
+Asset Reporting Framework hingewiesen wird, wonach CARF nur etwa 
+14 Prozent aller besteuerbaren Coins umfasst (www.chainalysis.com/rep
+orts/crypto-tax-report/)?
+Der Bundesregierung liegen keine Erkenntnisse im Sinne der Fragestellung vor. 
+Der „Chainalysis Crypto Tax Report 2026“ ist nicht frei zugänglich.
+ 4. Welche Daten liegen auf Bundesebene neben Steueraufkommensdaten 
+vor, die eine Abschätzung des Steueraufkommens durch Kryptowerte
+ermöglichen, z. B. aggregierte Ergebnisse aus Betriebsprüfungen oder 
+Steuerstrafverfahren im Bereich Kryptowerte?
+ 5. Werden Industriedaten hierfür ebenfalls herangezogen, auch mit Bezug 
+auf Steuerlückenschätzungen, wenn ja, welche, und wenn nein, warum 
+nicht?
+ 6. Welche (externen) Studien oder Marktanalysen (z. B. von Chainalysis, 
+Kaiko, der Bundesanstalt für Finanzdienstleistungsaufsicht [BaFin]) 
+zieht die Bundesregierung zur Einschätzung des Handelsvolumens und 
+der realisierten Gewinne bei Kryptowerten in Deutschland heran, und 
+wie hoch schätzen diese Quellen die Gewinne für die Jahre 2018, 2019, 
+2020, 2021, 2022, 2023, 2024 und 2025?
+Die Fragen 4 bis 6 werden zusammen beantwortet.
+Auf die Antwort zu Frage 10 wird verwiesen.
+ 7. Welche Kenntnis hat die Bundesregierung darüber, wie viele natürliche 
+Personen im selben Zeitraum Kryptogewinne erzielt, aber keine Angaben 
+in ihrer Steuererklärung gemacht haben (z. B. aufgrund
+Kontrollmitteilungen, § 208 des AO‑Verfahrens [AO = Abgabenordnung], DAC-8-
+Pilotanfragen)?
+a) Worauf basiert diese Schätzung?
+b) Wie groß ist daraus resultierend die geschätzte „Steuerlücke“ pro 
+Jahr (in Euro)?
+Die Fragen 7 bis 7b werden zusammen beantwortet.
+Der Bundesregierung liegen keine Erkenntnisse im Sinne der Fragestellung vor. 
+Das Kontrollverfahren über DAC8-/CARF-Meldungen soll erstmals für den 
+Einkommensteuer-Veranlagungszeitraum 2026 zur Anwendung kommen.
+ 8. Welche konkreten Steuermodelle und Szenarien wurden im
+Bundesministerium der Finanzen (BMF) im Vorfeld des Referentenentwurfs zur 
+Reform der Krypto-Besteuerung durchgerechnet, und von welchen
+projizierten Einnahmen ging das BMF für die jeweiligen Optionen aus?
+ 9. Hat die Bundesregierung bei ihrer Berechnung konkrete Annahmen über 
+den Preis von Bitcoin und anderen Kryptowerten bis 2031 gemacht, und 
+wenn ja, welchen Bitcoinpreis erwartet die Bundesregierung pro Jahr bis 
+2031?
+Die Fragen 8 und 9 werden zusammen beantwortet.
+Auf die Antwort zur Frage 10 wird verwiesen.
+10. Welche Annahmen über die Verteilung von Kryptovermögen hat die 
+Bundesregierung in den unterschiedlichen Modellrechnungen zugrunde 
+gelegt, und wie hoch schätzt sie den Anteil am Gesamtvermögen der
+vermögendsten 1 Prozent, 5 Prozent und 10 Prozent ein?
+Für die Bezifferung der geplanten Kryptobesteuerung wurden mangels
+statistischer Daten für Deutschland Erkenntnisse über die tatsächlichen Einnahmen 
+aus dem Kapitalertragsteuerabzug sowie aus Angaben zu Verlusten und
+Gewinnen, die erst in der Veranlagung erklärt wurden, aus Österreich genutzt und mit 
+empirisch abgeleiteten Faktoren für Deutschland hochgerechnet. In Österreich 
+wurde eine solche Besteuerung ab dem Jahr 2022 eingeführt, und seit dem 
+Jahr 2024 besteht auch ein verpflichtender Steuerabzug an der Quelle. Die
+Aufkommens- und Veranlagungsdaten aus Österreich erscheinen plausibel und 
+konzeptionell auch hinsichtlich des bei Privatinvestitionen vergleichbaren
+Risiko- und Aktivitätsprofils sowie zugrunde liegenden Verteilungen auf die
+Situation in Deutschland übertragbar.
+Für die Schätzung künftig zu erwartender Erträge aus Kryptowerten sind 
+Trends mit statistischer Gewissheit nicht vorherzusagen. Der Schätzung des 
+Steueraufkommens liegt insofern eine statische Größe für die künftige
+Bemessungsgrundlage zugrunde.
+11. Welche wissenschaftlichen Belege liegen der Bundesregierung vor, die 
+die These stützen, Bitcoin erfülle die ökonomischen Funktionen eines 
+„digitalen Äquivalents zu Gold“ (insbesondere als stabiler
+Wertspeicher)?
+Der Bundesregierung liegen keine wissenschaftlichen Belege vor, die die These 
+im Sinne der Fragestellung stützen.
+12. Welche soziodemografische Struktur kennzeichnet die Steuerpflichtigen 
+mit Kryptogewinnen in den Jahren 2018, 2019, 2020, 2021, 2022, 2023 
+und 2024 in Bezug auf den durchschnittlichen Grenz‑ sowie
+Durchschnittssteuersatz mit erklärten Gewinnen aus Kryptogeschäften, jeweils 
+differenziert nach Bundesland, Einkommensdezil und Altersgruppe?
+13. Liegen der Bundesregierung Schätzungen zu möglichen
+Steuereinnahmen in den Jahren 2018, 2019, 2020, 2021, 2022, 2023, 2024 und 2025 
+vor, wenn Kryptogewinne analog zu § 20 Absatz 2 EStG mit einem
+pauschalen Abgeltungssteuersatz erhoben worden wären?
+14. Liegen der Bundesregierung Schätzungen zu möglichen
+Steuereinnahmen in den Jahren 2018, 2019, 2020, 2021, 2022, 2023, 2024 und 2025 
+vor, wenn Kryptogewinne sämtlich der tariflichen Einkommensteuer 
+unterlegen hätten (keine Spekulationsfrist), unter Beibehaltung der
+tatsächlichen Einkommensstruktur der Steuerpflichtigen?
+Die Fragen 12 bis 14 werden zusammen beantwortet.
+Der Bundesregierung liegen hierzu keine Erkenntnisse vor.
+15. Existiert eine bundeseinheitliche Datenbank, in der kryptobezogene
+Einkünfte über die Länderfinanzverwaltungen hinweg aggregiert werden, 
+wenn nein, welche konkreten rechtlichen, technischen und
+organisatorischen Hürden stehen einer solchen bundeseinheitlichen Datenbank
+entgegen, und existiert ein Plan, diese Hürden zu überwinden, wenn ja, bis 
+wann?
+Eine bundeseinheitliche Datenbank über kryptobezogene Einkünfte gibt es 
+nicht. Die im nächsten Jahr zur Verfügung stehende Datenbank deckt zukünftig 
+die Informationen gemäß § 11 des Kryptowerte-Steuertransparenz-Gesetzes 
+(KStTG) aus dem nationalen und internationalen Informationsaustausch ab,
+jedoch keine darüberhinausgehenden Informationen. Weitere fachliche
+Anforderungen für eine bundeseinheitliche Datenbank im Sinne der Fragestellung gibt 
+es aktuell nicht.
+16. Wie begründet die Bundesregierung verfassungs- und steuerrechtlich die 
+konkrete Ausgestaltung der im Referentenentwurf vorgesehenen
+Einräumung eines Bestandsschutzes (Haltefrist-Regelung) für Krypto-
+Altbestände?
+17. Wie begründet die Bundesregierung die Option, Verluste aus
+Kryptogeschäften mit Gewinnen aus klassischen Aktiengeschäften verrechnen zu 
+können, obwohl Krypto-Lobbyverbände stets betonen, dass Kryptowerte 
+keine Aktien darstellen?
+18. Wie begründet die Bundesregierung, dass Verluste aus Kryptogeschäften 
+mit Gewinnen aus Exchange Traded Funds (ETFs) und anderen
+diversifizierten Finanzprodukten verrechnet werden können, obwohl diese
+deutlich andere Risikoprofile haben?
+19. Wie rechtfertigt die Bundesregierung die niedrigere Besteuerung von
+Kapitalerträgen bei Aktien mit der Vorbelastung auf Unternehmensebene 
+(Körperschaft- und Gewerbesteuer), und welche vergleichbare
+steuerliche Vorbelastung existiert nach Ansicht der Bundesregierung bei
+dezentralen Kryptowährungen wie Bitcoin oder Monero?
+Die Fragen 16 bis 19 werden zusammen beantwortet.
+Der genannte Referentenentwurf befindet sich derzeit noch in der Abstimmung 
+innerhalb der Bundesregierung.
+20. Wie gewichtet die Bundesregierung die Forderungen der Petition 201716 
+(mit rund 44 000 Unterzeichnenden, lediglich ca. 0,5 Prozent aller
+Krypto-Nutzer in Deutschland) repräsentativen Befragungen (www.bearingpo
+int.com/de-de/publikationen-and-events/publikationen/studie-zu-kryptow
+aehrungen/) gegenüber, wonach eine Mehrheit der Krypto-Nutzerinnen 
+und Krypto-Nutzer eine klare Besteuerung analog zu Wertpapieren und 
+Aktien der bisherigen Haltefristregelung vorziehen würde?
+Der Bundesregierung liegen keine Erkenntnisse über Präferenzen von
+Kryptowerte-Nutzerinnen und -Nutzern vor.
+21. Welche Schlussfolgerungen zieht die Bundesregierung aus der EPRS-
+Studie (EPRS = European Parliamentary Research Service) des
+Europäischen Parlaments (www.europarl.europa.eu/RegData/etudes/STUD/202
+5/774671/EPRS_STU(2025)774671_EN.pdf), die dringenden
+Handlungsbedarf bei der EU-weiten Steuerharmonisierung zur Vermeidung 
+von Binnenmarktverzerrungen aufzeigt, und unterstützt die
+Bundesregierung Bestrebungen für eine EU-weite Mindestbesteuerungsrichtlinie auf 
+Krypto-Veräußerungsgewinne?
+Die Bundesregierung setzt sich für eine gerechte, gleichmäßige und zeitgemäße 
+Besteuerung von Kryptowerten auf nationaler und europäischer Ebene ein. 
+Wichtig ist, eine steuerliche Gleichbehandlung wirtschaftlich vergleichbarer 
+Sachverhalte sicherzustellen, die steuerliche Erfassung entsprechender
+Einkünfte zu verbessern und Möglichkeiten zur Steuervermeidung und
+Steuerhinterziehung wirksam einzudämmen. Die Ergebnisse der Studie lässt die
+Bundesregierung in ihre Überlegungen einfließen.
+Auf europäischer und internationaler Ebene engagiert sich die Bundesregierung 
+insbesondere für eine Verbesserung der steuerlichen Transparenz und des
+Informationsaustauschs.
+Zudem unterstützt die Bundesregierung die Umsetzung des von der OECD
+entwickelten Crypto-Asset Reporting Framework (CARF). Die Bundesregierung 
+hat hierzu auch die multilaterale Vereinbarung über den automatischen
+Austausch von Informationen nach dem Melderahmen für Kryptowerte (CARF 
+MCAA) unterzeichnet, wodurch der Austausch mit Drittstaaten geregelt wird. 
+Der Deutsche Bundestag hat dem Vertragsgesetz (Bundestagsdrucksache 
+21/8425) im Oktober 2026 zugestimmt.
+22. Liegt der Bundesregierung eine Verteilungsanalyse darüber vor, welchen 
+Einkommens- und Vermögensklassen die steuerfreien Krypto-Gewinne 
+der letzten drei Jahre hauptsächlich zugeflossen sind, und wenn ja, wie 
+sehen diese Ergebnisse aus?
+Der Bundesregierung liegen hierzu keine Erkenntnisse vor.
+23. Von welchem prozentualen Anteil der Krypto-Halterinnen und Krypto-
+Halter geht die Bundesregierung aus, deren Transaktionen durch die
+Umsetzung des CARF- bzw. DAC-8-Melderahmens ab 2026/2027
+tatsächlich lückenlos steuerlich erfasst werden können, und wie bewertet sie 
+Abweichungen zu Schätzungen von Marktanalysten (www.chainalysi
+s.com/reports/crypto-tax-report/)?
+Auf die Antwort zu den Fragen 2 und 3 wird verwiesen.
+24. Welche Erkenntnisse liegen der Bundesregierung über die gezielte
+Nutzung von Kryptowährungen und dezentralen Plattformen durch russische 
+Einzelpersonen, Unternehmen oder staatsnahe Akteure zur Umgehung 
+von EU-Finanzsanktionen vor?
+Der Bundesregierung ist bekannt, dass Kryptowährungen und dezentrale
+Plattformen für Umgehungsversuche von EU-Finanzsanktionen genutzt werden 
+können. Darüber hinaus liegen der Bundesregierung keine Erkenntnisse im 
+Sinne der Fragestellung vor.
+25. Plant die Bundesregierung oder die Europäische Union ein explizites 
+Nutzungs- oder Handelsverbot für spezifische, zur Sanktionsumgehung 
+genutzte Krypto-Infrastrukturen oder Krypto-Dienstleister (CASPs), und 
+wenn ja, bis wann soll dieses umgesetzt werden?
+Restriktive Maßnahmen werden von der Europäischen Union im Rahmen der 
+Gemeinsamen Außen- und Sicherheitspolitik beschlossen. Die
+Bundesregierung äußert sich grundsätzlich nicht zu Details etwaiger laufender
+Verhandlungen über restriktive Maßnahmen.
+26. Welche Erkenntnisse besitzt die Bundesregierung über das
+Transaktionsvolumen und die Risiken von nicht regulierten Stablecoins (insbesondere 
+der Identifikatoren A5A7 bzw. Tether-USDT) im Hinblick auf illegale 
+Finanzströme im Bundesgebiet?
+Die Risiken von Kryptowerten hinsichtlich der Durchführung illegaler
+Finanztransaktionen, insbesondere zu Geldwäschezwecken, wurden bereits in der
+ersten Nationalen Risikoanalyse untersucht. Die Bundesregierung verfolgt
+entsprechend den Empfehlungen der ersten Nationalen Risikoanalyse die
+Entwicklungen im Zusammenhang mit Kryptowerten, einschließlich sog. Stablecoins, 
+sehr eng. Die Erkenntnisse werden insbesondere im Rahmen der laufenden
+Novellierung der Nationalen Risikoanalyse weiterverarbeitet. Derzeit finden
+Abstimmungen innerhalb der Bundesregierung zu den Befunden und
+Schlussfolgerungen auf allen Gebieten der zweiten Nationalen Risikoanalyse statt. Die 
+Veröffentlichung des Abschlussberichts ist für Frühjahr 2027 vorgesehen.
+27. Welche belastbaren Daten aus der Industrie oder der empirischen
+Finanzmarktforschung liegen der Bundesregierung über den tatsächlichen
+Anteil von Bitcoin-Transaktionen für legale Zahlungszwecke im Alltag vor, 
+und wie bewertet sie Forschungsergebnisse, wonach ein erheblicher bis 
+überwiegender Teil des Transaktionsvolumens auf kriminelle Zwecke 
+(Online-Betrug, Geldwäsche, Ransomware, Terrorismusfinanzierung, 
+Sanktionsumgehung) entfällt (so geht diese Studie von 46 Prozent der 
+Bitcoin-Transktionen für kriminelle Zwecke aus, www.pure.ed.ac.uk/ws/
+portalfiles/portal/82111413/Sex_drugs_and_bitcoin_20181214.pdf)?
+Hinsichtlich der Nutzung der betreffenden Kryptowerte für kriminelle Zwecke 
+wird auf die Antwort zu Frage 26 verwiesen.
+28. Über welche statistischen Daten verfügen das Bundeskriminalamt sowie 
+die Zentralstelle für Finanztransaktionsuntersuchungen (FIU) bezüglich 
+des Gesamtschadens durch Krypto-Betrugsmaschen für Bundesbürger 
+und Bundesbürgerinnen (Scams, Pig Butchering) in den Jahren 2024, 
+2025 und 2026?
+Der Bundesregierung liegen hierzu keine Erkenntnisse vor.
+29. Welche quantitativen Erkenntnisse (z. B. Verdachtsfälle, Selbstanzeigen, 
+Mehrergebnisse) liegen der Bundesregierung für 2018, 2019, 2020, 
+2021, 2022, 2023, 2024 und 2025 mit Bezug auf Steuerhinterziehung vor 
+(bitte absolute Zahlen und geschätztes Hinterziehungsvolumen nach 
+Bundesland getrennt angeben)?
+Jahr
+Einstellungen nach 
+§ 170 Absatz 2 StPO 
+wegen
+Steuerhinterziehung nach § 371 AO
+Einstellungen nach § 398a AO
+Bußgeld- und 
+Strafsachenstellen
+Staatsanwaltschaften 
+und Gerichte
+2018 7.052 481 106
+2019 5.912 387 66
+2020 5.770 331 83
+2021 5.480 287 29
+2022 5.014 196 43
+2023 4.792 227 31
+2024 5.154 325 36
+2025 4.750 308 28
+Jahr
+Rechtskräftige Urteile und 
+Strafbefehle wegen
+Steuerhinterziehung nach § 370 AO
+Höhe der hinterzogenen Steuern 
+in Euro
+2018 7.226 907.069.981
+2019 6.835 745.544.877
+2020 7.153 1.245.836.692
+2021 7.003 1.156.859.142
+2022 5.968 840.323.999
+2023 5.776 835.317.616
+2024 5.559 1.437.119.887
+2025 5.039 1.222.383.845
+Die vorgenannten Daten wurden aus den jährlichen statistischen Meldungen 
+der Länder entnommen und auf Bundesebene aggregiert. Die Bundesregierung 
+veröffentlicht lediglich das Gesamtergebnis aller Länder bzw. die Bundeswerte. 
+Die jeweiligen Landeswerte dürfen nicht ohne Zustimmung der Länder
+veröffentlicht werden.
+30. Welche Erkenntnisse liegen dem BKA über den Einsatz von sogenannten 
+Wegwerf-Agenten oder Strohpersonen vor, die über Krypto-Assets für 
+kriminelle Handlungen entlohnt oder angeworben werden?
+Der Bundesregierung liegen hierzu keine Erkenntnisse vor.
+31. In wie vielen Ermittlungsverfahren wegen der Finanzierung oder
+Verbreitung von Darstellungen emotionaler und sexueller Gewalt gegen 
+Kinder (Child Sexual Abuse Material [CSAM]) wurden nach Kenntnis 
+der Bundesregierung Kryptowährungen als primäres Zahlungsmittel 
+identifiziert?
+Der Bundesregierung liegen keine statistischen Daten im Sinne der
+Fragestellung vor.
+32. Wie bewertet die Bundesregierung die Forschungsergebnisse, nach denen 
+auf der Bitcoin-Blockchain CSAM Materialien, inklusive Verweise auf 
+CSAM-Darkweb-Server gespeichert sind (www.privacysecurityacadem
+y.com/wp content/uploads/2019/10/Rec_Read_Blockchain-CCPA-GDP
+R_Privacy_Poisoning.pdf)?
+Der Bundesregierung liegen hierzu keine Erkenntnisse vor.
+33. Welcher Erkenntnisstand liegt der Bundesregierung bezüglich der
+Nutzung von Kryptowährungen durch rechtsextreme Netzwerke, sadistische 
+Tätergruppen (wie im Kontext des „White Tiger“-Komplexes) sowie
+Organisierte Kriminalität vor?
+Grundsätzlich ist die inkriminierte Nutzung von Kryptowerten zur
+Verschleierung von Finanzströmen und Identitäten phänomen-/deliktsübergreifend
+festzustellen. Dies umfasst auch den Bereich gewaltorientierter nihilistischer
+Netzwerke und den Phänomenbereich Rechtsextremismus und -terrorismus.
+34. Welche Erkenntnisse liegen der Bundesregierung und der Zentralstelle 
+für Sanktionsdurchsetzung über die Nutzung des Rubel-gebundenen 
+Stablecoins A7A5 sowie über Nachfolgestrukturen der sanktionierten 
+Kryptobörse Garantex (insbesondere Grinex) zur Umgehung von EU-
+Sanktionen vor, welches Transaktionsvolumen mit Deutschlandbezug 
+wird diesen Strukturen zugerechnet, und welche Maßnahmen wurden 
+eingeleitet?
+35. Welche spezifischen Werkzeuge und Datenquellen zur Blockchain-
+Analyse stehen dem BKA, der FIU und den Zollfahndungsämtern derzeit zur 
+Verfügung, und wo bestehen nach Ansicht der Bundesregierung noch 
+personelle oder technische Vollzugslücken?
+36. Wie viele Verdachtsmeldungen mit Bezug zu Kryptowerten sind bei der 
+Zentralstelle für Finanztransaktionsuntersuchungen in den Jahren von 
+2020 bis 2025 jeweils eingegangen, welchen Anteil machten sie am
+Gesamtmeldeaufkommen aus, und wie viele dieser Meldungen wurden an 
+Strafverfolgungsbehörden abgegeben (bitte nach Jahren aufschlüsseln)?
+37. Wie viele der abgegebenen Verdachtsmeldungen mit Kryptobezug
+führten nach Kenntnis der Bundesregierung zu Ermittlungsverfahren,
+Anklagen und Verurteilungen, und wie bewertet die Bundesregierung die 
+Rückmeldepraxis der Strafverfolgungsbehörden an die FIU in diesem 
+Bereich?
+Die Fragen 34 bis 37 werden zusammen beantwortet.
+Die Antworten sind als VS–NUR FÜR DEN DIENSTGEBRAUCH eingestuft 
+und werden zusammen in der entsprechend eingestuften Anlage beantwortet.*
+38. Welche Erkenntnisse liegen der Bundesregierung zur Einhaltung der
+Verordnung (EU) 2023/1113 (Geldtransferverordnung, sogenannte Travel 
+Rule) durch Krypto-Dienstleister seit deren Geltungsbeginn Ende 2024 
+vor, wie viele Verstöße wurden festgestellt und sanktioniert, und wie 
+wird die Einhaltung der Pflichten bei Transfers von und zu
+selbstverwahrten Wallets überprüft?
+Die Bundesanstalt für Finanzdienstleistungsaufsicht (Bafin) beaufsichtigt die 
+Kryptowerte-Dienstleister im Hinblick auf die Einhaltung der seit dem 30.
+Dezember 2024 geltenden „Travel Rule“ der EU (VO) 2023/1113 sowie der
+diesbezüglichen EBA-Guideline (EBA/GL/2024/11). Im Jahr 2026 hat die Bafin 
+einen Aufsichtsschwerpunkt auf die Umsetzung in den Geschäftsprozessen der 
+geprüften Kryptowerte-Dienstleister gelegt. Geprüft werden
+Organisationsstrukturen, Geschäftsmodelle und technische Implementierungen. Soweit im 
+Einzelfall Mängel bei der Umsetzung der Pflichten aus der Travel Rule
+festgestellt werden sollten, wird die Bafin auf eine zeitnahe Behebung drängen und 
+diese im Rahmen der laufenden geldwäscherechtlichen Aufsicht eng begleiten. 
+Darüber hinaus erfolgt eine intensive aufsichtliche Begleitung von
+Kryptowerte-Dienstleistern hinsichtlich der Einhaltung geldwäscherechtlicher Pflichten in 
+Bezug auf Kryptowerte, insbesondere auch bei selbstverwahrten Wallets.
+39. Welche zusätzlichen Aufsichts- und Durchsetzungsbefugnisse sollte die 
+Europäische Wertpapier- und Marktaufsichtsbehörde (ESMA) nach
+Ansicht der Bundesregierung bei der Überwachung von Krypto-
+Dienstleistern unter dem MiCA-Regime (MiCA = Markets in Crypto-Assets
+Regulation) erhalten?
+Die Bundesregierung stützt die Position des Rates in den Verhandlungen zum 
+Market Integration and Supervision Package (MISP), nach der die ESMA die 
+Aufsicht über signifikante Krypto-Dienstleister unter der MiCA-Verordnung 
+übernehmen soll.
+40. Wie bewertet die Bundesregierung die Umsetzung des EU-weiten
+Handelsverbots von anonymen und besonders geldwäscheanfälligen
+Kryptowerten (wie Privacy Coins, z. B. Monero), und wie bewertet sie ein
+vollständiges Handelsverbot?
+Auf Artikel 79 Absatz 1 der Verordnung (EU) 2024/1624 wird verwiesen.
+41. Befürwortet die Bundesregierung die Einführung von steuerlichen
+Mindeststandards oder Mindeststeuersätzen für Krypto-Gewinne auf EU-
+Ebene, um einen innereuropäischen Unterbietungswettbewerb bei
+Kryptosteuern zu verhindern?
+Auf die Antwort zu Frage 21 wird verwiesen.
+* Das Bundesministerium der Finanzen hat die Antwort als „VS-NUR FÜR DEN DIENSTGEBRAUCH“ eingestuft. Die Antwort ist im Parlamentssekretariat des 
+Deutschen Bundestages hinterlegt und kann dort von Berechtigten eingesehen werden.
+42. Welche konkreten personellen, finanziellen und IT-infrastrukturellen 
+Ressourcen stehen dem Bundeszentralamt für Steuern (BZSt) zur
+Verfügung, um die aus Drittstaaten eingehenden riesigen XML-Datenmengen 
+zu Plattform-Einkünften, E‑Geld, Krypto-Transaktionen und
+Finanzkonten automatisiert sowie risikobasiert auszuwerten, und wie hoch schätzt 
+die Bundesregierung die aktuelle Quote der tatsächlich steuerlich
+aufgearbeiteten Datensätze aus bisherigen AEOI-Übermittlungen (AEOI = 
+Automatic Exchange of Information)?
+Das Bundeszentralamt für Steuern übermittelt die aus den Drittstaaten
+entgegengenommenen Informationen zu im Inland ansässigen zu meldenden Nutzern 
+und zu meldenden beherrschenden Personen zur Durchführung des
+Besteuerungsverfahrens an die zuständige Landesfinanzbehörde. Die
+Landesfinanzbehörden werten die ihnen übermittelten Informationen im Rahmen ihrer
+grundsätzlichen Zuständigkeit für den Steuervollzug aus. Informationen zu Quoten 
+der steuerliche ausgewerteten Datensätze liegen der Bundesregierung nicht vor.
+43. Welche konkreten Erkenntnisse, Fallzahlen und Steuermehraufkommen 
+konnte die Bundesregierung seit Inkrafttreten des nationalen
+Plattformen-Steuertransparenzgesetzes (PStTG) im Jahr 2023 bezüglich
+aufgedeckter Steuerhinterziehung auf digitalen Plattformen gewinnen, und auf 
+welchem Niveau schätzt sie das verbleibende Dunkelfeld durch Anbieter, 
+die ihre Umsätze gezielt auf mehrere Plattformen unterhalb der
+automatischen Meldeschwellen verteilen?
+Mit der Weiterleitung der Informationen wurde im Oktober 2026 begonnen.
+Erkenntnisse aus der Auswertung der Daten durch die Landesfinanzbehörden
+liegen bisher nicht vor.
+44. Aus welchen konkreten rechtlichen und datenschutztechnischen
+Erwägungen heraus macht die Ausweitung des AEOI auf Krypto-Derivate und 
+E-Geld nach Artikel 96 der Datenschutz-Grundverordnung (DSGVO) 
+eine Ersetzung der bisherigen deutschen Datenschutz-Notifikation nach 
+§ 7 Absatz 1 des Multilateral Competent Authority Agreements (MCAA) 
+erforderlich, und wie prüft die Bundesregierung im Einzelfall, ob
+Drittstaaten die von Deutschland notifizierten Schutzstandards für
+personenbezogene Daten faktisch einhalten?
+Zum Zeitpunkt der Umsetzung des Common Reporting Standard (CRS) durch 
+das Finanzkonten-Informationsaustauschgesetz bzw. das Gesetz zu der
+Mehrseitigen Vereinbarung vom 29. Oktober 2014 zwischen den zuständigen
+Behörden über den automatischen Austausch von Informationen über Finanzkonten 
+(CRS MCAA) war die DSGVO noch nicht in Kraft. Daher wurde dem
+Vertragsgesetz zur CRS-Änderung (amended CRS MCAA) eine neue, auf
+europäischer Ebene abgestimmte und den Anforderungen der DSGVO entsprechende 
+Datenschutznotifikation beigefügt. Diese Notifikation wird, sobald sie gemäß 
+§ 7 Absatz 1 Buchstabe d) CRS MCAA an das Koordinierungsgremium
+übermittelt wurde, im Verhältnis zu den Staaten, mit denen eine wirksame
+Vereinbarung im Sinne des § 7 Absatz 2.1 CRS MCAA besteht, Vertragsbestandteil und 
+damit bindend. Die CRS-Partnerstaaten haben die in der Notifikation
+aufgestellten Voraussetzungen demnach einzuhalten. Zudem werden auf Ebene des 
+bei der OECD angesiedelten Global Forum on Transparency and Exchange of 
+Information for Tax Purposes sog. Confidentiality and Data Safeguards (CDS) 
+Assessments durchgeführt. Hierbei werden im Peer Review Verfahren auf
+Basis spezieller Rahmenwerke die Vertraulichkeits- und Datensicherheitsvorgaben 
+in Theorie und Praxis einer Prüfung unterzogen, um so zwischen allen am
+automatischen Informationsaustausch teilnehmenden Staaten die nötige Sicherheit
+zu schaffen, dass die ausgetauschten Daten hinreichend geschützt werden.
+Ergibt ein CDS Assessment, dass in einem Staat ernsthafte Mängel bei dem
+sicheren Umgang mit ausgetauschten Daten bestehen, oder erfährt die
+Bundesregierung auf anderem Wege von derartigen Umständen, wird unter Bezugnahme 
+auf § 7 Absatz 3 MCAA CRS der Informationsaustausch ausgesetzt.
+45. Inwieweit und über welche Schnittstellen werden die im Rahmen von 
+CARF und Amended Common Reporting Standard (CRS) beim BZSt 
+eingehenden Daten über grenzüberschreitende Finanz- und Kryptoströme 
+automatisiert oder anlassbezogen mit der Zentralstelle für
+Finanztransaktionsuntersuchungen, dem Bundeskriminalamt oder den
+Sanktionsdurchsetzungsbehörden geteilt, um neben der Steuerhinterziehung auch 
+die Geldwäsche und Sanktionsumgehung zu bekämpfen?
+Die für die Bekämpfung von Geldwäsche und Sanktionsumgehung zuständigen 
+Behörden können das Bundeszentralamt für Steuern aufgrund der Regelungen 
+für die Amtshilfe um Herausgabe von Informationen, die nach dem CARF oder 
+dem CRS aus dem Ausland an das Bundeszentralamt für Steuern übermittelt 
+werden, ersuchen. Bei der Beantwortung der Ersuchen sind die im CARF und 
+CRS vereinbarten Verwendungszweckbeschränkungen zu beachten.
+46. Wie begegnet die Bundesregierung dem systematischen Risiko, dass 
+Krypto-Transaktionen im Rahmen des CARF bzw. MCAA nur bei
+zentralisierten Dienstleistern (CASPs) erfasst werden, und welche
+regulatorischen oder steuerrechtlichen Instrumente plant sie, um
+Steuerhinterziehung über dezentrale Finanznetzwerke (Pure DeFi) und private Peer-to-
+Peer-Wallets (Self-Custody) effektiv zu unterbinden?
+Dezentrale Transaktionen, also Transaktionen, die direkt zwischen Nutzerinnen 
+und Nutzern stattfinden (sog. Decentralised Finance – DeFi), können auch von 
+dem CARF bzw. der DAC8 und damit auch dem Kryptowerte-
+Steuertransparenz-Gesetz (KStTG) umfasst sein. Auf OECD-Ebene werden unter
+Beteiligung des Bundesministeriums der Finanzen hierzu bereits Fragestellungen
+erörtert. Die Arbeiten dauern noch an.
+47. Wie viele Treffen (physisch, virtuell oder telefonisch) fanden seit
+Februar 2025 zwischen Vertreterinnen und Vertretern des BMF (Leitungsebene 
+sowie Fachebene) und Vertretern von Krypto-Branchenverbänden,
+Krypto-Unternehmen (wie Bitpanda), und CASPs statt (bitte unter Angabe 
+von Datum, Teilnehmenden und Thema aufschlüsseln)?
+Die Mitglieder der Bundesregierung und ihre Vertreterinnen und Vertreter
+führen fortwährend eine Vielzahl an fachlichen Gesprächen mit verschiedensten 
+Stakeholdern. Eine lückenlose Aufstellung der stattgefundenen
+Veranstaltungen, Sitzungen etc. nebst allen jeweiligen Teilnehmerinnen und Teilnehmern 
+kann allerdings nicht gewährleistet werden. Die nachfolgenden Ausführungen 
+bzw. aufgeführten Angaben erfolgen auf der Grundlage der vorliegenden
+Erkenntnisse sowie vorhandener Unterlagen und Aufzeichnungen. Eine
+Verpflichtung zur Erfassung sämtlicher geführter Gespräche – einschließlich Telefonate 
+– besteht nicht und eine solche umfassende Dokumentation wurde auch nicht 
+durchgeführt. Zudem werden Gesprächsinhalte nicht protokolliert und Kalender 
+nach dem Ausscheiden aus dem Amt in der Regel gelöscht. Insbesondere bei 
+größeren Veranstaltungen (z. B. Festakten, Vorträgen etc.) lässt sich vielfach 
+nicht mehr rekonstruieren, welche Personen teilgenommen haben und welche 
+Gespräche anlässlich dieser Veranstaltungen geführt worden sind. Unterhalb
+der Leitungsebene gibt es aufgabenbedingt vielfältige dienstliche Kontakte von 
+Vertreterinnen und Vertretern der Bundesministerien zu verschiedensten
+Stakeholdern. Eine vollständige und umfassende Aufstellung über diese Kontakte 
+existiert nicht und kann aufgrund fehlender Recherchierbarkeit, z. B. wegen 
+Personalwechseln, auch nicht erstellt werden. Eine Auflistung von
+Einzelterminen unterhalb der Leitungsebene erfolgt daher nicht (siehe dazu auch die
+Vorbemerkung der Bundesregierung zu der Kleinen Anfrage der Fraktion Die
+Linke auf Bundestagsdrucksache 18/1174 sowie zu der Kleinen Anfrage der
+Fraktion Die Linke auf Bundestagsdrucksache 17/12332). Die nachfolgenden
+Ausführungen bzw. aufgeführten Angaben erfolgen auf der Grundlage der
+vorliegenden Erkenntnisse sowie vorhandener Unterlagen und Aufzeichnungen.
+Datum Vertreter BMF Unternehmen Gesprächsart/Inhalt
+26.01.2026 Minister Klingbeil
+Trade Republic
+Bitpanda
+Roundtable „Kapital trifft Realwirtschaft“ 
+(Hindernisse beim Zugang zu
+Investitionskapital für Start-Ups, Scale-Ups und Fin-
+Techs)
+01.07.2026 St Dr. Bösinger Bitpanda Allgemeiner Austausch
+26.08.2026 St Dr. Bösinger Börse Stuttgart Group Änderung der Besteuerung von
+Kryptowerten
+23.04.2026 Stin Schwamberger
+AllUnity, Bitpanda,
+Cashlink, Scalable Capital,
+Seturion
+FinTech Forum/Souveräne Digitale
+Finanzen für Europa
+03.03.2026 Stin Schwamberger Bitpanda
+Gespräch/Internationale Entwicklungen im 
+Kryptomarkt, Verfolgung von unerlaubtem 
+Geschäft und EU Krypto Aufsicht
+26.01.2026
+Minister Klingbeil,
+Stin Schwamberger
+Trade Republic, Bitpanda
+Roundtable/„Kapital trifft Realwirtschaft“ 
+(Hindernisse beim Zugang zu
+Investitionskapital für Start-Ups, Scale-Ups und Fin-
+Techs)
+28.10.2025 Stin Schwamberger Bitpanda
+Gespräch/Entwicklungen im Kryptomarkt, 
+Wettbewerbsfähigkeit, Anwendungsfälle 
+Stablecoins
+01.10.2025 Stin Schwamberger
+AllUnity, Bitpanda,
+Börse Stuttgart Digital, 
+Cashlink
+FinTech Stakeholderdialog/FinTech
+Standort Deutschland
+48. Wie deckt sich die Förderung privater Krypto-Assets durch
+Steuerprivilegien mit den strategischen Zielen der Deutschen Bundesbank und der 
+Europäischen Zentralbank (EZB) zur Entwicklung eines digitalen Euros 
+sowie mit den Initiativen zur Tokenisierung von gedeckten eWpG-
+Wertpapieren (eWpG = Gesetz über elektronische Wertpapiere) wie der 
+DLT)-basierten (DLT = Distributed-Ledger-Technologie) KfW-Anleihe 
+(KfW = Kreditanstalt für Wiederaufbau)?
+Für mit Kryptowerten erzielte Einkünfte bestehen aktuell keine steuerlichen 
+Förderungen. Ebenso bestehen seitens der Bundesregierung keine Absichten, 
+mit Kryptowerten erzielte Einkünfte künftig zu fördern. Es gelten die
+steuerlichen Folgen des Besteuerungsregimes, nach welchem mit Kryptowerten
+erzielte Einkünfte der Einkommensteuer unterliegen.
+Der digitale Euro soll als ein europäisches, elektronisches Zahlungsmittel die 
+europäische Souveränität und Resilienz im Zahlungsverkehr stärken. Anders 
+als private Kryptowerte wäre der digitale Euro Zentralbankgeld, das vom
+Eurosystem ausgegeben und garantiert wird. Genau wie Euro-Bargeld heute wäre 
+der digitale Euro gesetzliches Zahlungsmittel.
+49. Mit welchen konkreten Steuermindereinnahmen rechnet die
+Bundesregierung durch die im Referentenentwurf vorgesehene Regelung,
+Verluste aus Krypto-Assets künftig mit Gewinnen aus Aktien und anderen 
+Kapitalanlagen verrechnen zu dürfen?
+50. Wie genau soll die Verlustverrechnung von Krypto-Assets erfolgen, im 
+Aktientopf oder im allgemeinen Verlustverrechnungstopf, und welche 
+Verlustverrechnungoptionen wurden als rechtlich möglich erachtet und 
+vom BMF abgewogen, insbesondere mit Bezug auf die potenziellen
+Einnahmeeffekte (bitte die Optionen jeweils vergleichend darstellen)?
+Die Fragen 49 und 50 werden zusammen beantwortet.
+Auf die Antwort zu den Fragen 16 bis 19 wird verwiesen.
+51. Wenn Verluste aus Kryptowert-Investitionen dem allgemeinen
+Verlustverrechnungstopf zugeordnet werden, in dem auch Verluste aus
+Investmentfonds enthalten sind, wie begründet die Bundesregierung, dass
+Anteile an Investmentfonds seit 2025 der Wegzugsbesteuerung unterliegen 
+und Investitionen in Kryptowerte nicht?
+Zu hypothetischen Fragestellungen nimmt die Bundesregierung keine Stellung.
+52. Warum gewährt das Bundesministerium der Finanzen Vermögenden 
+durch die vorgesehene Stichtagsregelung (31. Dezember 2026) einen
+extrem großzügigen Bestandsschutz, der einen künstlichen Anreiz setzt, 
+vor Inkrafttreten der Reform noch massiv steuerlich begünstigtes
+Krypto-Vermögen anzuhäufen, statt den Stichtag zur Unterbindung von
+Mitnahmeeffekten auf Ende des vergangenen Kalenderjahres festzulegen?
+Auf die Antwort zu den Fragen 16 bis 19 wird verwiesen.
+53. Hat die Bundesregierung zu potenziellen Stichtagsregelungen ein 
+Rechtsgutachten eingeholt oder selbst erstellt, und wäre nach
+Einschätzung der Bundesregierung auch eine rückwirkende Stichtagsregelung 
+zum 31. Dezember 2025 verfassungskonform?
+Die Bundesregierung hat keine Rechtsgutachten im Sinne der Fragestellung 
+eingeholt oder selbst erstellt. Im Übrigen wird auf die Antwort zu den
+Fragen 16 bis 19 hingewiesen.
+54. Welche steuerfachlichen und verfassungsrechtlichen Erwägungen haben 
+das Bundesministerium der Finanzen dazu bewogen, im vorliegenden 
+Referentenentwurf zur Krypto-Besteuerung auf die Einführung einer
+systematischen Wegzugsbesteuerung für privat gehaltene Kryptowerte (etwa 
+durch eine entsprechende Erweiterung des § 6 des Außensteuergesetzes 
+oder durch eigenständige Entstrickungsregeln) zu verzichten, und wie 
+verhindert die Bundesregierung, dass unrealisierte Wertzuwächse bei 
+Kryptovermögen vor einer Veräußerung durch eine bloße Verlegung des 
+steuerlichen Wohnsitzes ins Ausland dem deutschen Besteuerungszugriff 
+entzogen werden?
+55. Nachdem die am 14. Oktober 2026 vorgesehene Befassung des
+Bundeskabinetts mit dem „Entwurf eines Gesetzes zur Reform der Besteuerung 
+bestimmter Kryptowerte im Privatvermögen“ ohne Beschluss verstrichen 
+ist, wann genau plant die Bundesregierung, den offiziellen
+Regierungsentwurf im Kabinett zu beschließen, aus welchen Ressorts wurden
+Bedenken oder Einwände angemeldet, die die Befassung verzögern, was 
+waren die inhaltlichen Einwände, die eine Zuleitung an den Deutschen 
+Bundestag und den Bundesrat verzögern, und hält die Bundesregierung 
+an ihrem Ziel fest, das Gesetz trotz des engen Zeitplans zum 1. Januar 
+2027 in Kraft zu setzen?
+Die Fragen 54 und 55 werden zusammen beantwortet.
+Auf die Antwort zu den Fragen 16 bis 19 wird verwiesen.
+Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
+Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
+ISSN 0722-8333
