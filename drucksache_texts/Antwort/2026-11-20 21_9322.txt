@@ -118,11 +118,11 @@ Die Fragen 5 und 6 werden zusammen beantwortet.
 Die gängigen Empfehlungen des Bundesamts für Sicherheit in der
 Informationstechnik (BSI) bestehen unabhängig von den hier bekannten Erkenntnissen 
 aus dem Vorfall in Berlin. Das BSI hat zusätzlich im Verlauf des Vorfalls eine 
-BSI-IT-Sicherheitsmitteilung (BITS)-Warnmeldung (und Aktualisierung) an die 
-Bundesverwaltung versendet (Verschlusssache – Nur für den Dienstgebrauch 
-[VS-NfD]). Diese adressierte ausschließlich den vermuteten initialen
-Infektionsvektor (TerminalFix-Kampagne) und beinhaltete IOCs (Indicators of
-Compromise) der Täterinfrastruktur.
+BSI-IT-Sicherheitsmitteilung-(BITS)-Warnmeldung (und Aktualisierung) an 
+die Bundesverwaltung versendet (Verschlusssache–NUR FÜR DEN DIENST-
+GEBRAUCH–VS-NfD). Diese adressierte ausschließlich den vermuteten
+initialen Infektionsvektor (TerminalFix-Kampagne) und beinhaltete IOCs
+(Indicators of Compromise) der Täterinfrastruktur.
 Die empfohlenen technischen und organisatorischen Schutzmaßnahmen
 beschränken sich darin auf die konkrete Angriffsmethode (TerminalFix). Darüber 
 hinaus hat eine umfassende Überprüfung durch das

@@ -1,0 +1,565 @@
+Deutscher Bundestag Drucksache 21/9310 
+21. Wahlperiode 20.11.2026
+Unterrichtung 
+durch die Bundesregierung 
+14. Sektorgutachten der Monopolkommission
+„Telekommunikation 2025: „Mit Wettbewerb zum Binnenmarkt!“
+– Drucksache 21/3370 –
+Stellungnahme der Bundesregierung  
+Inhal tsverzeichnis  
+Seite 
+1 Vorbemerkung ................................................................................ 3 
+2 Entwicklungen des Europäischen TK-Rechtsrahmens ............... 4 
+2.1 Leitprinzip: Infrastrukturwettbewerb ................................................ 4 
+2.1.1 Wirksamen Infrastrukturwettbewerb sicherstellen und 
+Potenziale nutzen .............................................................................. 4 
+2.1.2 Inhausnetze mit Glasfaser wettbewerbskonform erschließen ........... 4 
+2.2 Digital Networks Act ........................................................................ 5 
+2.2.1 Fokus auf Voraussetzungen für einen wettbewerbsfähigen 
+Binnenmarkt ..................................................................................... 5 
+2.2.2 Keine Erweiterung des Anwendungsbereichs um Cloud- und 
+CDN-Dienste .................................................................................... 5 
+2.2.3 Internet-Zusammenschaltungsmärkte benötigen keine 
+Streitbeilegungsstelle ........................................................................ 5 
+2.2.4 Novelle bisheriger Normen des EKEK ............................................. 6 
+2.3 Resilienz der internationalen Internetanbindung .............................. 8 
+3 Stand und Entwicklung des Wettbewerbs .................................... 9 
+3.1 Festnetz ............................................................................................. 9 
+3.2 Mobilfunk ......................................................................................... 9 
+Zugeleitet mit Schreiben des Bundesministeriums für Digitales und Staatsmodernisierung vom gemäß § 195
+Absatz 3 des Telekommunikationsgesetzes.. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Seite 
+4 Wichtige bestehende Empfehlungen der 
+Monopolkommission ...................................................................... 10 
+4.1 Zur Beteiligung des Bundes an der Deutschen Telekom .................. 10 
+4.2 Umstellung von Kupfer- auf Glasfasernetze 
+wettbewerbskonform gestalten ......................................................... 10 
+4.3 Infrastruktur-Wettbewerb erhalten ................................................... 11 
+4.4 Regulierungsverfahren bei der BNetzA straffen und 
+effektivieren ...................................................................................... 11 
+4.5 Versteigerung als Verfahren zur Vergabe von 
+Mobilfunkfrequenzspektrum ............................................................ 11 
+4.6 Verschließen der Mobilfunkvorleistungsmärkte verhindern ............ 12 
+4.7 Grundsatz der wettbewerblichen Unabhängigkeit langfristig 
+anpassen ............................................................................................ 12 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Abkürzungen 
+AEUV Vertrag über die Arbeitsweise der Europäischen Union 
+BMDS Bundesministerium für Digitales und Staatsmodernisierung 
+CDN Content Delivery Network / Gruppe geografisch verteilter Server 
+DNA Digital Networks Act 
+EKEK Europäischer Kodex für die elektronische Kommunikation 
+EU Europäische Union 
+FTTB Fiber to the Building 
+GIV Gigabit-Infrastrukturverordnung 
+GWB Gesetz gegen Wettbewerbsbeschränkungen 
+MVNO Mobile Virtual Network Operator 
+NE4 Netzebene 4 
+NRB Nationale Regulierungsbehörde 
+OECD Organisation for Economic Co-operation and Development 
+SIM Subscriber Identity Module 
+TAL Teilnehmeranschlussleitung 
+TKG Telekommunikationsgesetz 
+TKU Telekommunikationsunternehmen 
+TK-NABEG TK-Netzausbau-Beschleunigungsgesetz 
+Tz Textziffer 
+UWG Gesetz gegen den unlauteren Wettbewerb 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+1 Vorbemerkung 
+1. Im Dezember 2025 hat die Monopolkommission ihr 14. Sektorgutachten zur Wettbewerbsentwicklung im
+Telekommunikationssektor1 „Telekommunikation 2025: Mit Wettbewerb zum Binnenmarkt!“ vorgelegt. Diese
+Gutachten werden gemäß § 195 Absatz 2 und 3 des Telekommunikationsgesetzes (TKG) alle zwei Jahre erstellt.
+Die Monopolkommission beurteilt darin den Stand und die absehbare Entwicklung des Wettbewerbs auf
+Telekommunikationsmärkten und äußert sich zu telekommunikationsrechtlichen, -politischen und aktuellen
+wettbewerbspolitischen Fragen.
+2. Die Bundesregierung nimmt gemäß § 195 Absatz 3 TKG zu dem Sektorgutachten der Monopolkommission
+gegenüber den gesetzgebenden Körperschaften des Bundes Stellung.
+3. Die Sektorgutachten der Monopolkommission spielen bei der Bewertung der Entwicklungen auf den
+Telekommunikationsmärkten eine zentrale Rolle. In ihren Gutachten spricht die Monopolkommission Empfehlungen
+für die Telekommunikations- und Regulierungspolitik aus und begleitet die Bundesregierung dabei, einen
+wettbewerbsorientierten sowie investitions- und innovationsfreundlichen Regulierungsrahmen zu gestalten.
+4. Die Monopolkommission greift in ihren Sektorgutachten zentrale Fragestellungen des TK-Marktes auf.
+Vorliegend befasst sie sich beispielsweise mit dem Verordnungsentwurf über einen Digital Networks Act (DNA) der
+Europäischen Kommission, Ideen zur Beschleunigung der gebäudeinternen Netze und der Ausgestaltung der
+Kupfer-Glas-Migration, dem Vorschlag einer Streitbeilegungsstelle bei der Internet-Zusammenschaltung und
+Frequenzvergabeverfahren.
+1  https://www.monopolkommission.de/publikationen/telekommunikation/sektorgutachten/telekommunikation-2025-mit-
+wettbewerbzum-binnenmarkt#c2007 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+2 Entwicklungen des Europäischen TK-Rechtsrahmens 
+2.1 Leitprinzip: Infrastrukturwettbewerb 
+2.1.1 Wirksamen Infrastrukturwettbewerb sicherstellen und Potenziale nutzen 
+5. Aus Sicht der Monopolkommission sollte darauf hingearbeitet werden, dass im Glasfasermarkt ein stabiler
+und möglichst eigenständig funktionierender Wettbewerb entsteht. Dazu ist es wichtig, das Prinzip des
+Infrastrukturwettbewerbs in den Mittelpunkt zu stellen – sowohl zwischen verschiedenen Netzarten wie Kupfer, Kabel und
+Glasfaser als auch zwischen unterschiedlichen Glasfasernetzen (FTTH). Nur so können Wettbewerbspolitik und
+Regulierung langfristig sicherstellen, dass es genügend Anbieter und vielfältige Angebote gibt, von denen die
+Nutzerinnen und Nutzer profitieren. Dafür sollten möglichst gleiche Wettbewerbsbedingungen geschaffen
+werden, damit ein fairer und funktionierender Wettbewerb stattfinden kann.
+6. Die Bundesregierung stimmt mit dem Leitprinzip des Infrastrukturwettbewerbs grundsätzlich überein.
+Zugleich ist im Blick zu behalten, dass Kupfer eine Übergangstechnologie darstellt und perspektivisch eine
+Umstellung von Kupfer- auf Glasfasernetze erfolgen wird.
+2.1.2 Inhausnetze mit Glasfaser wettbewerbskonform erschließen 
+7. Die Monopolkommission beschreibt die Situation beim Ausbau der gebäudeinternen Netze und deren
+hervorgehobene Bedeutung für die Möglichkeit zur Refinanzierung der Investitionen in Telekommunikationsnetze
+insgesamt. Vom Ausbau zunächst „homes passed“ würde der Ausbau der Netzebene 4 (NE4) zunehmend an
+Bedeutung gewinnen. Ein Vollausbau von Gebäuden sei erforderlich, um das uneingeschränkte Potential der
+Glasfasertechnologie auszuschöpfen. Außerdem kontrolliere der Errichter der NE4 den für Wettbewerber existentiell
+wichtigen Zugang zum Endkunden. Schließlich habe der Gebäudeeigentümer eine starke Stellung inne, da er
+entscheide, wer die NE4 ausbauen könne. Exklusivitätsvereinbarungen zwischen Gebäudeeigentümer und TK-
+Unternehmen seien wettbewerbsschädlich. Das im Eckpunktepapier des BMDS aus Juli 2025 vorgeschlagene
+Recht zum Vollausbau wird unterstützt. Es sei volkswirtschaftlich effizient und könne die Nachfrage nach
+Glasfaseranschlüssen vorantreiben. Die Monopolkommission benennt im Weiteren vier Gesichtspunkte, die im Zuge
+eines Rechts auf Vollausbau umgesetzt werden sollten (vier Fasern pro Wohneinheit; Abbau von Eintrittshürden
+für Vollausbau; Mietzahlungen für gebäudeinterne Netze durch Gebäudeeigentümer sollten nur unter hohen
+Voraussetzungen und nur temporär zulässig sein; Modernisierungsplicht der NE4 bis 2035).
+8. Die Empfehlungen der Monopolkommission decken sich weitgehend mit den Vorschlägen des BMDS aus
+den Eckpunkten zur Anpassung des TKG aus Juli 2025. Ergänzend weist die Bundesregierung auf Folgendes hin:
+9. Die Vorteile des Einsatzes von vier Fasern geht über die Darstellung der Monopolkommission hinaus. Dort,
+wo ein Gebäude mit mehr als einem Glasfasernetzbetreiber erschlossen ist, bietet das Vier-Fasermodell die
+Möglichkeit, dem zweiten Netzbetreiber dauerhaft eine ungenutzte Faser zuzuweisen und diese bis zum Endnutzer zu
+konfektionieren. Wechselt der Endnutzer zu einem Dienst eines anderen Netzbetreibers, wäre dies ohne Einsatz
+eines Technikers und ohne Zeitverzug möglich. Dies senkt Transaktionskosten, stärkt den Wettbewerb und ist
+volkswirtschaftlich sinnvoll. Zu berücksichtigen sind jedoch die Implikationen auf die Kalkulation des
+erstausbauenden Unternehmens. Dieses sieht sich einer höheren Mitnutzungsquote und damit einer geringeren
+Vermarktungsquote eigener Endkundenprodukte ausgesetzt. Das kann sich negativ auf Investitionsentscheidungen
+auswirken.
+10. Nach Auffassung der Bundesregierung sollten Investitionen in die gebäudeinterne Netzinfrastruktur über
+Mitnutzungsentgelte refinanzierbar sein, auch wenn der Gebäudeeigentümer die Investition vornimmt und ein
+diskriminierungsfreier Zugang zum gebäudeinternen Netz gewährleistet ist. Soweit die Gestattung zur Verlegung
+und dem Betrieb von gebäudeinternen Netzen durch den Gebäudeeigentümer nur gegen (Miet-)Zahlungen erfolgt,
+sieht die Bundesregierung dies ebenfalls kritisch. Die Kosten der Errichtung und des Betriebs von
+gebäudeinternen Netzen werden dadurch verteuert. Hinzu kommt, dass Anreize bestehen, den Zugang zu gebäudeinternen
+Netzen zu verhindern, um den Betrieb des gebäudeinternen Netzes werthaltiger zu gestalten. Schließlich ist
+festzustellen, dass im Fall der Errichtung des Betriebs der NE4 durch ein Telekommunikationsunternehmen (TKU)
+die Gestattungsverträge regelmäßig für Zeiträume geschlossen werden, die deutlich unterhalb der
+betriebsgewöhnlichen Nutzungsdauern liegen. Dadurch ist das erstausbauende Unternehmen gezwungen, die
+Refinanzierung der Investition an der Laufzeit der Gestattung und nicht der betriebsgewöhnlichen Nutzungsdauer der
+gebäudeinternen Netzinfrastruktur auszurichten.
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+11. Eine generelle Modernisierungspflicht bis 2035 sieht die Bundesregierung kritisch, da sie sich nicht an dem
+konkreten Bedarf vor Ort orientiert. Vorzugswürdig erscheinen die nach dem Telekommunikationsgesetz bzw.
+der Verordnung (EU) 2024/1309 geltenden Ausstattungspflichten bei umfangreicher Renovierung bzw. Sanierung
+sowie ein Vollausbaurecht des TKUs, das lediglich an einen alsbald erfolgenden Anschluss des Gebäudes
+anknüpft.
+2.2 Digital Networks Act 
+2.2.1 Fokus auf Voraussetzungen für einen wettbewerbsfähigen Binnenmarkt 
+12. Die Monopolkommission betont, dass die Liberalisierung den Wettbewerb trotz weiterhin konzentrierter
+Märkte gestärkt habe. Die geplante EU-Reform biete Chancen für mehr Harmonisierung, dürfe aber nicht
+vorschnell von einem einheitlichen EU-Markt ausgehen, da die Nachfrage weiterhin national geprägt sei. Nationale
+Zusammenschlüsse ohne echte grenzüberschreitende Alternativen würden Wettbewerb, Preise und Qualität
+verschlechtern. Empirisch führe höhere Marktkonzentration meist zu höheren Preisen, ohne die versprochenen
+Investitionsgewinne. Eine zusätzliche innovationsbezogene Fusionsverteidigung sei unnötig und riskant. Europa
+werde wettbewerbsfähiger, wenn Wettbewerb als zentraler Innovationsmotor gestärkt und der Binnenmarkt
+vollendet wird.
+13. Aus Sicht der Bundesregierung erscheint es im Hinblick auf die Frage der Marktkonzentration ausreichend,
+dass Unternehmenszusammenschlüsse von unabhängigen nationalen bzw. europäischen Wettbewerbsbehörden
+im Einzelfall geprüft und ggf. auch untersagt werden können. Die Bedenken im Hinblick auf eine zusätzliche
+„Innovationsverteidigung“ in der Fusionskontrolle werden zur Kenntnis genommen
+2.2.2 Keine Erweiterung des Anwendungsbereichs um Cloud- und CDN-Dienste 
+14. Die Monopolkommission setzt sich des Weiteren detailliert mit der möglichen Aufnahme von sog. Cloud- 
+und CDN-Diensten in den Anwendungsbereich des DNA auseinander. Ausgangspunkt für die Fragestellung seien
+den Ausführungen der Europäischen Kommission im Rahmen des Call for Evidence für eine Folgenabschätzung
+des DNA zu entnehmen, in denen die Aufnahme von Cloud- und Content-Delivery-Networks (CDN)-Diensten in
+den Anwendungsbereich des DNA vorgeschlagen werde. Zudem schlage der Draghi-Bericht von 2024 nach dem
+Prinzip „Same rules for same services“ die Eliminierung von Regelungsunterschieden zwischen Cloud- und CDN-
+Diensten auf der einen und Konnektivitäts- und Kommunikationsdiensten auf der anderen Seite vor.
+15. Die Monopolkommission beleuchtet insbesondere die Unterschiede zwischen Cloud- und CDN-Diensten auf
+der einen und Konnektivitäts- und Kommunikationsdiensten auf der anderen Seite und gibt einen sehr detaillierten
+Überblick über Definition, Funktion und Anwendung von Cloud- und CDN-Diensten. Dabei werden die
+Unterschiede zu Konnektivitäts- und Kommunikationsnetzen auch mit Blick auf das Funktionieren beider Sektoren
+herausgearbeitet.
+16. Die Monopolkommission kommt u. a. zum Schluss, dass der Anwendungsbereich des DNA keinen neuen
+Adressatenkreis gegenüber dem bisherigen Rechtsrahmen enthalten solle und spricht sich gegen die Aufnahme
+von sogenannten Cloud- und CDN-Diensten in den Anwendungsbereich des DNA aus.
+17. Die Bundesregierung teilt die Empfehlung, Cloud- und CDN-Dienste nicht grundsätzlich in den
+Anwendungsbereich des DNA aufzunehmen (generell keine Erweiterung des Anwendungsbereichs). Die
+Monopolkommission liefert insoweit gewichtige Argumente für mögliche aufkommende Diskussionen. Vorschläge für die
+Erweiterung des Anwendungsbereichs in bestimmten Regelungsbereichen des DNA werden genau geprüft.
+2.2.3 Internet-Zusammenschaltungsmärkte benötigen keine Streitbeilegungsstelle 
+18. Die Monopolkommission skizziert schließlich die Debatte über die Änderung des
+Internetzusammenschaltungsregimes mit dem Ziel einer Beteiligung von Inhalte- und Diensteanbietern an den Investitionskosten der
+Telekommunikationsnetzbetreiber (sogenannte „Fair Share“-Debatte) und nimmt eine politische Einordnung der
+Problematik auf europäischer Ebene vor.
+19. Die Monopolkommission beschreibt im Detail das Zusammenspiel der Akteure des Internet-Ökosystems.
+Dabei geht sie insbesondere darauf ein, wie einzelne Netze zusammengeschaltet werden und wie die Kosten
+verteilt werden, welche Verhandlungs- und Ausgleichsmechanismen zwischen den Marktakteuren wirken und wie
+die Marktmacht der einzelnen Akteure theoretisch verteilt ist.
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+20. Die Monopolkommission schlussfolgert, dass kein Marktversagen vorliege, da gerade zwischen den großen
+Inhalte- und Diensteanbietern sowie den großen Telekommunikationsnetzbetreibern eine ausgeglichene
+Verhandlungsmacht gegeben und ein Marktmissbrauch unwahrscheinlich sei. Es werde kein Handlungsbedarf gesehen
+und sich gegen die Einführung von Zahlungen von Inhalte- und Diensteanbietern an
+Telekommunikationsnetzbetreibern ausgesprochen, da die Inanspruchnahme der Leistungen der Inhalte- und Diensteanbieter bereits durch
+den Endkunden gezahlt werde. Die Einführung eines Streitbeilegungsmechanismus, auch auf freiwilliger Basis,
+werde nicht unterstützt. Zum einen könne sich ein solcher Mechanismus als Hintertür für die Einführung von
+Netznutzungsgebühren und daraus entstehende mögliche Marktverzerrungen erweisen.  Zum anderen werde ein
+äußerst hoher bürokratischer Aufwand bei Einrichtung einer Streitschlichtungsstelle befürchtet.
+21. Aus Sicht der Bundesregierung ist ein funktionsfähiges Internetökosystem, das Investitionen und
+Innovationen auch im Bereich der Netze anreizt, wichtig. Im Rahmen der Verhandlungen zum DNA wird die
+Bundesregierung sich auch auf Ebene der Telekommunikationsnetze für ein ausgeglichenes Internetökosystem einsetzen.
+2.2.4 Novelle bisheriger Normen des EKEK 
+22. Die Monopolkommission begrüßt die geplante stärkere Harmonisierung des EU-Rechtsrahmens für digitale
+Infrastruktur, warnt jedoch vor Risiken durch große Unterschiede zwischen den Mitgliedstaaten, insbesondere
+beim Glasfaserausbau. Ein voreiliger Wechsel von asymmetrischer zu symmetrischer Regulierung oder eine
+Schwächung der EU-Märkteempfehlung könnte Wettbewerbserfolge gefährden. Daher plädiert die
+Monopolkommission dafür, die asymmetrische Regulierung beizubehalten, Abhilfemaßnahmen stärker zu harmonisieren und
+unionsweit einheitliche Vorleistungsprodukte zu prüfen. Ergänzend sollte eine vereinfachte symmetrische
+Regulierung für die künftige „Glasfaserwelt“ vorbereitet werden.
+23. Die Monopolkommission betont, dass der Wettbewerb im Telekommunikationssektor erst durch
+asymmetrische Regulierung entstanden sei und weiterhin nötig bleibe, da Glasfasernetze in vielen Ländern – besonders in
+Deutschland – noch kaum wettbewerblich seien. Die Überlegung der EU-Kommission, künftig keinen Markt
+mehr für eine Vorabregulierung zu empfehlen, könne faktisch zur Abschaffung asymmetrischer Regulierung
+führen. Diese sei jedoch flexibel, bewährt und weiterhin erforderlich, da strukturelle Wettbewerbsprobleme – etwa
+auf der letzten Meile – fortbestünden. Eine rein symmetrische Regulierung könne Marktmacht nicht ausgleichen,
+könne aber künftig ergänzend an Bedeutung gewinnen.
+24. Zudem hebt die Monopolkommission die zentrale Rolle der EU-Märkteempfehlung hervor: Sie harmonisiere
+die Regulierung, erleichtere die Arbeit der NRBs, biete einen geeigneten Rahmen für einheitliche
+Abhilfemaßnahmen und bleibe in der Übergangsphase von Kupfer- zu Glasfasernetzen unverzichtbar. Eine Abschaffung
+würde Verfahren verlangsamen, Fragmentierung fördern und den Wettbewerb schwächen.
+25. Die Monopolkommission betont, dass es bereits symmetrische Zugangsverpflichtungen gebe – über die
+Gigabit-Infrastrukturverordnung (GIV), § 22 TKG und das EU-Beihilfenrecht. Diese ermöglichten unter engen
+Voraussetzungen Netzzugang auch ohne Marktmacht, etwa über Mitnutzungsrechte an Infrastruktur oder Open-
+Access-Pflichten bei geförderten Netzen. § 22 TKG sei jedoch wegen des EU-Konsolidierungsverfahrens kaum
+praktikabel; dieses solle vereinfacht werden. Symmetrische Regeln könnten künftig wichtiger werden, um lokale
+Monopole zu adressieren, ohne die Eingriffsvoraussetzungen zu senken. Weitere symmetrische Vorgaben sollten
+vorerst unverändert bleiben, da die GIV erst seit 2025 gelte und ihre Wirkung noch zu beobachten ist. Das
+Beihilfenrecht verfolge dabei einen eigenen Ansatz, indem es staatliche Vorteile durch verpflichtenden Netzzugang
+ausgleiche.
+26. Die Monopolkommission weist darauf hin, dass die EU-Kommission ihren früheren Vorschlag für
+harmonisierte Zugangsauflagen wieder aufgreife, um grenzüberschreitende Telekommunikationsangebote zu stärken. Die
+Monopolkommission habe den alten Ansatz wegen Wettbewerbsrisiken abgelehnt, halte die damaligen Bedenken
+aber angesichts veränderter Marktbedingungen nur noch eingeschränkt für relevant. Einheitliche EU-
+Vorleistungsprodukte würden grundsätzlich begrüßt, sollten jedoch nur für marktmächtige Betreiber gelten, sowohl
+aktive als auch passive Zugänge umfassen und sich an der Investitionsleiter orientieren. Offene Fragen könnten im
+Gesetzgebungsverfahren geklärt werden. Für nicht-marktmächtige Betreiber seien solche Vorgaben
+unverhältnismäßig; hier solle zunächst ein freiwilliger Branchenstandard abgewartet werden.
+27. Zusätzlich unterstützt die Monopolkommission das geplante Herkunftslandprinzip für die
+Allgemeingenehmigung, da es Verwaltungsaufwand reduziere und den Wettbewerb erleichtere.
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+28. Die Monopolkommission kommt zu dem Fazit, dass sich die asymmetrische Regulierung bewährt habe und 
+zentral für Wettbewerb, Innovation und Qualität bleibe. Ein EU-weit einheitliches Vorleistungsprodukt könne die 
+grenzüberschreitende Tätigkeit stärken. Künftig solle zudem geprüft werden, ob ergänzende symmetrische
+Zugangsregeln nötig sind, um lokale oder regionale Monopole zu verhindern. 
+29. Die Monopolkommission empfiehlt, am Grundsatz der asymmetrischen Zugangsregulierung festzuhalten 
+und diese perspektivisch um symmetrische Zugangsansprüche zu ergänzen. Die Empfehlung (EU) 2020/2245 der 
+Kommission über relevante Produkt- und Dienstemärkte des elektronischen Kommunikationssektor solle nicht 
+aufgehoben, sondern beibehalten und regelmäßiger aktualisiert werden. Die Idee unionsweit einheitlicher
+Vorleistungsprodukte für marktmächtige Unternehmen solle weiterverfolgt werden. Eine Genehmigung für die
+Bereitstellung elektronischer Kommunikationsdienste auf der Grundlage des Herkunftslandprinzips solle ermöglicht 
+werden.  
+30. Die Bundesregierung stimmt zu, dass bei dem aktuellen Stand des Wettbewerbs und insbesondere vor dem 
+Hintergrund der noch nicht vollzogenen Umstellung von Kupfer- auf Glasfasernetze eine Abschaffung der
+asymmetrischen sektorspezifischen Regulierung verfrüht sein könnte. Gleichzeitig muss aber an dem Grundsatz
+festgehalten werden, dass marktmachtabhängige Regulierung nur solange und soweit zum Einsatz kommt, wie kein 
+nachhaltiger Wettbewerb besteht. Die Bundesregierung teilt die Ansicht, dass die EU-Märkteempfehlung ein sehr 
+wichtiger Bestandteil des Systems der Ex-ante Regulierung ist und ihre vollständige Abschaffung angesichts des 
+aktuellen Stands der Wettbewerbsentwicklung und vor dem Hintergrund der stattfindenden Kupfer-Glas-
+Migration nicht angezeigt ist.  
+31. Im Hinblick auf den von der Monopolkommission adressierten Bedarf an symmetrischer Regulierung weist 
+die Bundesregierung auf das TKG-Änderungsgesetz 2026 hin, das vom Kabinett beschlossen wurde und sich 
+aktuell im parlamentarischen Verfahren befindet (Stand Anfang Oktober 2026). Wie die Monopolkommission 
+ausführt, ist im TKG bereits eine derartige Regelung enthalten; diese wurde im Rahmen des TKG-
+Änderungsgesetzes 2026 weiter konkretisiert: Das TKG gibt der BNetzA mit § 22 die Möglichkeit, Zugangsverpflichtungen 
+zu Netzen bzw. Netzelementen aufzuerlegen, die von anderen Unternehmen aufgrund wirtschaftlicher oder
+physischer Hindernisse nicht repliziert werden können. Die Regelung gilt symmetrisch, d. h. für alle Unternehmen 
+unabhängig von beträchtlicher Marktmacht. Im TKG-Änderungsgesetz 2026 wurde ergänzend § 22a angelegt. 
+Damit tritt neben das bisherige bürokratische Verfahren zur Auferlegung einzelfallbezogener
+Zugangsverpflichtungen ein Zugangssystem, das die Umsetzung der Artikel 61 Absatz 3 Unterabsatz 2 der Richtlinie (EU) 
+2018/1972 weiter konkretisiert und den Zugang zu öffentlichen Telekommunikationsnetzen betrifft, die komplett 
+aus Glasfaserkomponenten bis zum Verteilerpunkt am Ort der Nutzung bestehen. Mit § 22a des TKG-
+Änderungsgesetzes 2026 wird eine symmetrische Pflicht zur Verhandlung um einen offenen Netzzugang geschaffen. 
+Voraussetzung für eine Abschaltung des DSL-Netzes ist ein funktionierendes Zugangsregime zu möglichst allen 
+Glasfasernetzen, damit sich ein effizienter Wettbewerb auf den Glasfasernetzen mit Auswahlmöglichkeiten und 
+angemessenen Preisen im Sinne der Endkunden entwickelt. Am Markt existieren regelmäßig nur bilaterale
+Abkommen. Bemühungen im Gigabitforum der Bundesnetzagentur eine branchenweite Lösung zu erreichen, sind 
+seit März 2021 ohne nennenswerte Ergebnisse geblieben. Ein Netzzugang zu den Glasfasernetzen, wie ihn § 22a 
+des TKG-Änderungsgesetzes 2026 ermöglicht, ist geeignet, die Migration von der herkömmlichen
+Kupfertechnologie auf moderne Glasfasernetze zu beschleunigen. 
+32.  Auch die Bundesregierung begrüßt grundsätzlich Harmonisierungsbestrebungen im
+Telekommunikationssektor als wichtigen Binnenmarktimpuls. Die Einführung des Herkunftslandprinzips für die Genehmigung der 
+Bereitstellung von Kommunikationsdiensten wird von der Bundesregierung allerdings nicht unterstützt, da die 
+damit im Einzelfall einhergehende Geltung des Rechts anderer Mitgliedstaaten auch in Deutschland zu
+regulatorischen Unsicherheiten, Fragmentierungen und unerwünschten Ergebnissen führen könnte. Das gleiche gilt für 
+die nunmehr von der EU-Kommission vorgeschlagene Rechtsdurchsetzung durch Behörden anderer
+Mitgliedstaaten. Auch die Einführung von einheitlichen EU-Zugangsprodukten wird kritisch gesehen, da auf diese Weise ein 
+weiteres Regulierungsprodukt etabliert wird, ohne dass ein konkreter Mehrwert erkennbar ist. Regulatorische 
+Abhilfemaßnahmen bei Wettbewerbsproblemen müssen das konkrete Wettbewerbsproblem beheben. Solange die 
+Wettbewerbsprobleme auf nationalen Märkten bestehen, werden nationale Maßnahmen zielgerichteter sein als 
+vereinheitlichte Produkte. Auf nationaler Ebene muss vielmehr Spielraum bleiben, um auf regionale marktliche 
+Besonderheiten Rücksicht zu nehmen. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+2.3 Resilienz der internationalen Internetanbindung  
+33. Die Monopolkommission bewertet die internationale Internetanbindung der EU und Deutschlands als
+grundsätzlich resilient.  
+34. Diese Einschätzung ist aus Sicht der Bundesregierung zutreffend. Es fehlt jedoch eine zukunftsgerichtete 
+Einschätzung, gerade vor dem Hintergrund, dass viele Seekabel in den nächsten Jahren überaltert sein werden. 
+Die tatsächlichen Herausforderungen liegen weniger in technischen Redundanzen als in wachsenden strukturellen 
+Abhängigkeiten, wirtschaftlichen Realitäten und der Marktdynamik im Bereich der Unterseedatenkabel. 
+Im Hinblick auf Unterseedatenkabel ist richtig, dass die europäische und globale Internetinfrastruktur durch hohe 
+Redundanz und Vermaschung technisch ausfallsicher ist. Gleichzeitig entstehen jedoch wachsende
+Abhängigkeiten von großen Dienste- und Inhalteanbietern, die heute die leistungsfähigsten Unterseekabel betreiben und
+ausbauen. Klassische Konsortialkabel spielen aufgrund ihrer geringen Kapazitäten nur noch eine untergeordnete 
+Rolle. Die zunehmende Konzentration auf Diensteanbieter birgt langfristige politische und wirtschaftliche
+Risiken, wie strukturelle Abhängigkeiten.  
+35. Die Annahme, staatliche Förderung könne private Investitionen verdrängen, entspricht daher nicht der 
+Marktrealität. Klassische Telekommunikationsanbieter investieren nicht mehr in neue Unterseekabel; bestehende 
+Systeme sind technisch überholt und wirtschaftlich unattraktiv. Der Markt wird nahezu vollständig von 
+Hyperscalern getragen. Ohne gezielte Förderung entstehen keine neutralen, breit zugänglichen Kabelprojekte. 
+Programme wie CEF Digital finanzieren ausschließlich den Ausbau von Unterseedatenkabeln, nicht jedoch deren 
+laufenden Betrieb. Es handelt sich damit um reine Anschubfinanzierungen. Damit ein Kabel langfristig bestehen 
+kann, muss es auch nach der Förderung wirtschaftlich tragfähig betrieben werden. Staatliche Mittel ersetzen daher 
+kein funktionierendes Geschäftsmodell, sondern senken lediglich die Einstiegshürde in einem Bereich, in dem 
+private Investitionen derzeit ausbleiben. Auch die EU-Förderung wird zudem nur im Falle eines Marktversagens 
+gewährt, sodass den Bedenken der Monopolkommission hinreichend Rechnung getragen ist. 
+Reparaturkapazitäten werden heute unter anderem über Reparaturclubs organisiert; die vorhandenen Kapazitäten 
+gelten als ausreichend. Ein Ersatz der Flotte wird in fünf bis zehn Jahren notwendig. Staatliche Reparaturschiffe 
+wären weder wirtschaftlich noch erforderlich und könnten tatsächlich Marktverzerrungen erzeugen. Sinnvoller 
+erscheint das von der EU-Kommission nun gewählte Modell modularer Reparaturkapazitäten, die von staatlichen 
+Akteuren vorgehalten und nur im äußersten Bedarfsfall aktiviert werden können. Eine Ausschreibung zur
+Förderung unter CEF Digital ist Anfang Februar 2026 veröffentlicht worden.  
+Allgemein ist festzustellen: Die im Gutachten verwendeten Annahmen zum Datenwachstum sind angesichts des 
+massiven Anstiegs KI-basierter Anwendungen nach Auffassung der Bundesregierung zu konservativ. Die
+Nachfrage nach internationaler Übertragungskapazität wird voraussichtlich noch schneller steigen. Dies erhöht die
+Bedeutung leistungsfähiger, diversifizierter und neutraler Kabelinfrastrukturen. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+3 Stand und Entwicklung des Wettbewerbs 
+3.1 Festnetz 
+36. Der deutsche Breitbandmarkt ist seit Jahren von stabilen Marktanteilen geprägt. Ende 2024 nutzten rund 
+38,6 Millionen Menschen in Deutschland einen Breitbandanschluss, wobei etwa 61 Prozent auf Anbieter
+außerhalb der Deutschen Telekom entfielen. Neben Kupfer- und Kabelnetzen tragen zunehmend Glasfasernetze zum 
+infrastrukturbasierten Wettbewerb bei. Der Vorleistungswettbewerb stützt sich vor allem auf VDSL-Anschlüsse 
+im Netz der Telekom. 
+37. Beim Glasfaserausbau gewann die Telekom 2024 deutlich an Dynamik und überholte erstmals ihre
+Wettbewerber bei den neu erschlossenen Haushalten. Insgesamt gab es nach den Ausführungen der Monopolkommission Ende 
+2024 rund 21,8 Millionen Glasfaser-„Homes Passed“, mehrheitlich von Wettbewerbern errichtet. 2Bei den aktiven 
+Glasfaseranschlüssen bleiben diese jedoch weiterhin klar führend und bedienen rund drei Viertel des Marktes. 
+38. Nach Auffassung der Bundesregierung ist die Nachfrage nach Gasfaseranschlüssen weiterhin verhalten. Die 
+Gründe sind vielfältig; zum Teil sind fehlende Informationen ursächlich. Um dieser Herausforderung zu
+begegnen, hat das BMDS im September 2025 eine Glasfaser-Kampagne gestartet, die Informationen zum Mehrwert 
+und Zukunftsfähigkeit dieser Technologie von neutraler Seite vermittelt. 
+3.2 Mobilfunk 
+39. Der deutsche Mobilfunkmarkt wird laut Monopolkommission weiterhin von den Unternehmen
+Vodafone, Deutsche Telekom und Telefónica dominiert. Daneben verfügten lediglich 1&1 und freenet über
+bedeutsame Umsatzanteile. Die Umsätze stagnierten. Dies könnte auf einen sich intensivierenden Wettbewerb im
+Endkundenbereich hindeuten. Langfristig könnte 1&1 mit einem eigenen Netz zum vierten großen Mobilfunkanbieter 
+aufsteigen und den Wettbewerb in allen Mobilfunkmärkten beleben. Derzeit bleibe 1&1 auf Vorleistungen in 
+Form von National Roaming angewiesen. Der Infrastrukturausbau der übrigen Anbieter schreite voran. 
+40. Die Anzahl der Machine-to-Machine-(M2M)-SIM-Karten steige stark an. Es bestehe insbesondere
+Potenzial, dass sog. Mobile Virtual Network Operator (MVNOs) über dieses Segment in Deutschland Fuß fassen 
+und mit den etablierten Mobilfunkanbietern konkurrieren. Diese MVNOs seien jedoch auf Zugang zu den
+Mobilfunknetzen der etablieren Mobilfunknetzbetreiber angewiesen. Der Vorleistungsmarkt für solche Zugänge ist
+derzeit nach Einschätzung der Monopolkommission nicht uneingeschränkt funktionsfähig. Sie empfiehlt aus diesem 
+Grund der BNetzA, stärker in den Vorleistungsmarkt einzugreifen.  
+41. Aus Sicht der Bundesregierung ist es ein zentrales Ziel der Frequenzregulierung, den Wettbewerb im
+Mobilfunk zu fördern, sowohl auf Infrastruktur- als auch auf Diensteebene. Regulatorische Verpflichtungen sollten nur dort 
+zur Anwendung kommen, wo sie zwingend notwendig sind. Auf Ebene des Infrastrukturwettbewerbs ist eine
+dynamische Entwicklung zu erkennen. 5G-Netze werden sowohl in Städten als auch in ländlichen Gebieten ausgebaut, die 
+Flächenabdeckung steigt kontinuierlich und hat mit 95 Prozent ein hohes Niveau erreicht. Auch die Qualität der
+Mobilfunkdienste nimmt trotz des weiterhin ansteigenden Datenverkehrs in den Mobilfunknetzen zu. 
+42. Frequenzen stellen als knappe Ressource eine natürliche Markteintrittsbarriere dar. Um den Wettbewerb 
+insgesamt und die Angebotsvielfalt zu fördern sowie um Innovationen in neuen Marktsegmenten zu
+beschleunigen, sollte ein Zugang zur Frequenznutzung für die Weitervermarktung, wenn auch indirekt, möglich sein.
+Gleichzeitig sollte gewährleistet sein, dass ausreichend Mittel für Investitionen in die Telekommunikationsnetze
+vorhanden sind, auch im Vergleich zu anderen Ländern. 
+43. Aus Sicht der Bundesregierung ist es angezeigt, Mobilfunk- und Festnetze gemeinsam zu betrachten, da 
+TK-Dienste unter Verwendung aller Netze erbracht und nachgefragt werden. Bündelangebote, die u.a. Festnetz 
+und Mobilfunk kombinieren, spielen im TK-Markt eine wichtige Rolle. Um auch den Ausbau der Glasfasernetze, 
+der durch eine Vielzahl von Anbietern erfolgt, die keine eigenen Mobilfunknetze betreiben (können), zu fördern, 
+sollten wettbewerbsfähige Vorleistungsprodukte für den Mobilfunk vorhanden sein. Merkmale der
+Wettbewerbsfähigkeit sind u. a. die angebotene Technologie (LTE oder 5G), das inkludierte Datenvolumen, die Datenrate und 
+der Preis. Derzeit ist nicht ersichtlich, dass wettbewerbsfähige Bündelprodukte aus Glasfaser und Mobilfunk von 
+allen Marktteilnehmern darstellbar sind. Konkrete Maßnahmen zur Sicherstellung des Wettbewerbs obliegen der 
+BNetzA. 
+ 
+2 Nach den Ergebnissen der aktuellen Breko-Marktanalyse (Stand 06/2026) sind 28,7 Mio. Haushalte und Unternehmen auf der Ebene 
+homes passed mit Glasfaser versorgt. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+4 Wichtige bestehende Empfehlungen der Monopolkommission  
+4.1 Zur Beteiligung des Bundes an der Deutschen Telekom 
+44. Die Monopolkommission wiederholt ihre (auch schon 2013, 2015 und 2017 aufgestellte) Forderung, die 
+direkt oder indirekt über die Kreditanstalt für Wiederaufbau (KfW) gehaltenen Bundesanteile an der Deutschen 
+Telekom AG (derzeit rund 28,6 Prozent) über die KfW zu veräußern. Dies sei geboten, um den Interessenkonflikt 
+aufzulösen, der sich daraus ergebe, dass der Bund einerseits Anteilseigner sei und andererseits gleichzeitig als 
+Gesetzgeber und Regulierer den Ordnungsrahmen für die Telekommunikationsmärkte gestalte. Eine staatliche 
+Beteiligung aus Gründen der Daseinsvorsorge sei nicht notwendig, da die Versorgung durch gesetzliche
+Regelungen und andere Anbieter gesichert ist. Zudem wirke sich die Beteiligung des Bundes positiv auf die Bonität 
+des Unternehmens und damit auf seine Refinanzierungskonditionen im Vergleich zu Wettbewerbern aus und 
+könnte so den Wettbewerb verzerrten. Ein vollständiger Verkauf könnte rund 30 Mrd. EUR Erlöse für
+Investitionen einbringen. 
+45. In Bezug auf die Privatisierungsforderung der Monopolkommission verweist die Bundesregierung darauf, 
+dass die Bundesregierung ein wichtiges Bundesinteresse an der Beteiligung der Deutschen Telekom AG
+festgestellt hat. Die Beteiligung ist im sicherheitspolitischen Interesse des Bundes, dazu zählt auch der Erhalt der
+digitalen Souveränität Deutschlands.  
+Unter diesen Gesichtspunkten kommt eine vollständige Privatisierung der DTAG nicht in Betracht. Die Bedenken 
+der Monopolkommission hinsichtlich eines möglichen Interessenkonflikts zwischen Eigentümerstellung und
+Regulierungsfunktion werden von der Bundesregierung weiterhin nicht geteilt. Entsprechend internationaler
+Standards (OECD) ist die Wahrnehmung der Eigentümerfunktion des Staates (Bundesministerium der Finanzen) von 
+der Regulierungsverwaltung (Bundesministerium für Wirtschaft und Energie, Bundesministerium für Digitales 
+und Staatsmodernisierung, Bundesnetzagentur) klar getrennt, sind Aufgaben und Zuständigkeiten transparent
+formuliert und werden von den Ressorts und der Bundesnetzagentur eigenverantwortlich wahrgenommen. Eine 
+Wettbewerbsverzerrung durch die Bundesbeteiligung ist im Übrigen nicht zu erkennen. Insbesondere erfolgt die 
+Finanzierung der Deutschen Telekom AG durch diese eigenständig zu marktüblichen Bedingungen. 
+4.2 Umstellung von Kupfer- auf Glasfasernetze wettbewerbskonform gestalten 
+46. Im Hinblick auf die Migration von Kupfer- zu Glasfasernetzen spricht sich die Monopolkommission erneut 
+für einen strukturierten, wettbewerbskonformen Migrationsprozess aus. Zentrales Anliegen ist, dass ein
+umfassender Migrationsplan sämtliche FTTB/H-Infrastrukturen aller Anbieter sowie alle relevanten Ersatz- und
+Zielprodukte berücksichtigt, um faire Wettbewerbsbedingungen sicherzustellen.  
+47. Nach Auffassung der Monopolkommission führt das derzeitige System, in dem Netzabschaltungen primär 
+vom Eigentümer – also der Deutschen Telekom – initiiert werden, zu asymmetrischen Anreizen: Die Telekom hat 
+Interesse, ihr Kupfernetz dort rasch abzuschalten, wo sie selbst Glasfaser ausgebaut hat, während sie das
+Kupfernetz in Ausbaugebieten von Wettbewerbern möglichst lange weiter betreibt. Dies könne den Glasfaserausbau 
+insgesamt verzögern und zu unterschiedlichen Wettbewerbsbedingungen führen.  
+48. Zur Eindämmung dieser Verzerrungen empfiehlt die Monopolkommission eine anreizorientierte
+Regulierung der kupferbasierten Vorleistungsentgelte. Da hohe Entgelte die Investitionen der Telekom in Glasfaser 
+schwächen, niedrige Entgelte aber die Investitionsanreize der Wettbewerber reduzieren, schlägt sie vor, die
+Entgelte real stabil zu halten – also nominal entsprechend der Inflationsrate anzuheben –, bis der Migrationsprozess 
+abgeschlossen ist.  
+49. Kritisch sieht die Monopolkommission das „Commitment-Modell“ der Telekom, das Zugangs- und
+Entgeltvereinbarungen mit großen Vorleistungsnachfragern umfasst. Dies könne den Markt zulasten kleiner Anbieter 
+verzerren, Lock-In-Effekte erzeugen und Neueinsteiger benachteiligen. Sie plädiert u. a. für ein regionales
+Sonderkündigungsrecht, damit Vorleistungsnachfrager zu alternativen Glasfasernetzen wechseln können.  
+50. Die Monopolkommission begrüßt zwar das Impulspapier der BNetzA, kritisiert jedoch deren zu reaktive 
+Rolle. Die BNetzA solle den Prozess vielmehr proaktiv steuern und Regulierungsverfügungen sowie
+Standardangebote vorab anpassen – nicht erst auf Anträge der Deutschen Telekom hin. Zudem sollte die Bundesregierung 
+sich auf EU-Ebene für eine Stärkung der Regulierungsbehörde einsetzen.  
+51. BMDS hat zwischenzeitlich Eckpunkte für ein Gesamtkonzept zur Kupfer-Glas-Migration vorgelegt. In den 
+Eckpunkten wurden u. a. eine Stärkung der freiwilligen, marktgetriebenen Migration (u. a.
+Informationskampagnen, bessere Kundenerfahrung und Bauqualität), gesetzliche Regelungen für eine diskriminierungsfreie 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Kupferabschaltung in Ausbaugebieten der Wettbewerber sowie Regelungen für mehr Transparenz über die
+Abschaltung (wie beispielsweise: BNetzA kann Telekom zur Vorlage eines Migrationsplans verpflichten, BNetzA 
+erstellt Regulierungskonzept) vorgeschlagen. In den Eckpunkten angekündigte Anpassungen des TKG befinden 
+sich aktuell in Umsetzung; sie betreffen die §§ 34, 25 und 22 TKG. 
+52. Im Januar 2026 hat BNetzA ihr Regulierungskonzept zur Kupfer-Glas-Migration veröffentlicht und zur
+Konsultation gestellt. Mit dem Regulierungskonzept trägt die Behörde zu mehr Transparenz hinsichtlich der
+regulatorischen Rahmenbedingungen für die künftige Abschaltung des regulierten Kupfernetzes bei.   
+53. Im TKG-Änderungsgesetz 2026 sind Regelungen für eine wettbewerbskonforme Umstellung von
+Kupferauf Glasfaserinfrastrukturen, zur symmetrischen Regulierung und für die Möglichkeit der BNetzA, beim
+marktbeherrschenden Unternehmen einen Migrationsplan anzufordern, enthalten. 
+4.3 Infrastruktur-Wettbewerb erhalten 
+54. Die Monopolkommission betont, dass beim Glasfaserausbau in Deutschland sowohl Ausbau- als auch
+Preiswettbewerb wichtig sind und lehnt ein generelles Verbot des Überbaus ab. Zwar könne paralleler Ausbau negative 
+Folgen haben, doch lasse sich erst im Marktprozess zeigen, wie viele Netze wirtschaftlich tragfähig sind –
+besonders in ländlichen Regionen oft nur wenige.  
+55. Entscheidend sei die Einhaltung wettbewerblicher Regeln; bei Missbrauch reichten bestehende Gesetze wie 
+TKG, AEUV, GWB und UWG aus. Ein gesetzliches Überbauverbot sei daher nicht sinnvoll. Positiv bewertet 
+wird, dass die BNetzA 2025 klare Bewertungsmaßstäbe für Missbrauch geschaffen hat.  
+56. Auch aus Sicht der Bundesregierung nimmt der Infrastrukturwettbewerb einen hohen Stellenwert ein. Sie 
+spricht sich ebenfalls gegen die Einführung neuer gesetzlicher Regelungen aus, da missbräuchliches Verhalten 
+bereits durch die von der Monopolkommission genannten Rechtsgrundlagen hinlänglich erfasst und ggf.
+sanktioniert werden kann.  
+4.4 Regulierungsverfahren bei der BNetzA straffen und effektivieren 
+57. Die Monopolkommission kritisiert erneut lange Verfahrensdauern und Schwächen der Missbrauchsaufsicht 
+und sieht in der TKG-Novelle eine Chance für mehr Effizienz und Rechtssicherheit. Sie empfiehlt, § 29 TKG um 
+einen Verweis auf § 12 Absatz 7 TKG zu ergänzen, damit die BNetzA bei Verzögerungen einstweilige
+Anordnungen erlassen kann, einschließlich einer Meistbegünstigungsklausel. 
+58. Zudem sollten für Teilentscheidungen verbindliche Fristen von etwa sechs Monaten mit begrenzter
+Verlängerung gelten. Weiter fordert die Kommission die Abschaffung der zwingenden Zuständigkeit der
+Präsidentenkammer, rückwirkende Entgeltentscheidungen und die Anwendung des KeL-Maßstabs. Auch eine erleichterte 
+interne Datenweitergabe innerhalb der BNetzA wird befürwortet. 
+59. Kürzere Verfahren sind nach Auffassung der Bundesregierung grundsätzlich zu begrüßen. In
+Regulierungsverfahren entscheidet die BNetzA unabhängig. 
+4.5 Versteigerung als Verfahren zur Vergabe von Mobilfunkfrequenzspektrum 
+60. Der Gesetzgeber soll nach Ansicht der Monopolkommission bei der Vergabe von knappen Frequenzen der 
+Versteigerung wieder einen gesetzlichen Vorrang einräumen. Die Einführung eines solchen Vorrangs verstoße 
+auch nicht gegen Unionsrecht. Die nationalen Gesetzgeber dürften die mit dem Auswahlverfahren verfolgten 
+Ziele bestimmen und quantifizieren, solange die Letztentscheidungskompetenz bei den jeweiligen
+Regulierungsbehörden verbleibe. 
+61. Die Versteigerung sei für die Erreichung der Regulierungsziele nach den §§ 2 und 87 TKG geeignet, effizient 
+und ein objektives und transparentes Verfahren. Dies sorge nicht nur für Rechtssicherheit, sondern schließe auch 
+eine Diskriminierung einzelner Unternehmen im Vergabeverfahren aus. Die jüngste Vergabe im Jahr 2019 habe 
+gezeigt, dass die Versteigerung insbesondere auch Marktzutritte ermöglicht und daher geeignet ist, den
+Wettbewerb im Mobilfunkmarkt zu fördern. Die Ausschreibung hingegen sei für die Erreichung wesentlicher Ziele nicht 
+geeignet.  
+62. Zudem sollte erwogen werden, bei der Versteigerung eingenommene Mittel z. B. mittels
+Rückwärtsauktionen gezielt auf nicht wirtschaftlich tragfähige Investitionsprojekte für die Mobilfunkversorgung in dünn
+besiedelten Gebieten zu lenken.  
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+63. Bei der Bereitstellung von Frequenzen kann die BNetzA das Verfahren wählen, welches am besten geeignet 
+ist, die Regulierungsziele nach den §§ 2 und 87 TKG zu erreichen. Ein gesetzlicher Vorrang des
+Versteigerungsverfahrens ist hierfür nicht notwendig und auch nicht geboten. 
+Änderungen an der Vergabe von Frequenzen können sich durch den DNA, der sich im Entwurfsstadium befindet, 
+auf EU-Ebene ergeben. Die Bundesregierung wird die diesbezüglichen Änderungen im TKG berücksichtigen. 
+Das BMDS prüft derzeit etwaigen weiteren Unterstützungsbedarf für den Ausbau der Mobilfunknetze,
+insbesondere in ländlichen Gebieten. Derzeit ist nicht zwingend erkennbar, dass nach Abschluss des Mobilfunk-
+Förderprogramms und nach Erfüllung aller Versorgungsauflagen der BNetzA zusätzliche staatliche Mittel für die
+Mobilfunkversorgung bereitgestellt werden müssen.  
+64. Die Bundesregierung wird jedoch auch hinsichtlich der Finanzierung zur Verbesserung der
+Mobilfunkversorgung den Gesetzgebungsprozess im Rahmen des DNA berücksichtigen. 
+4.6 Verschließen der Mobilfunkvorleistungsmärkte verhindern 
+65. Nur die drei etablierten Mobilfunknetzbetreiber besitzen laut Monopolkommission genügend
+Frequenzspektrum, um ein deutschlandweit flächendeckendes Mobilfunknetz aufzubauen. Die übrigen Unternehmen seien 
+für ihre Geschäftsmodelle darauf angewiesen, Netzzugang von mindestens einem Mobilfunknetzbetreiber zu
+erhalten. Hierzu gehörten 1&1, MVNO und Diensteanbieter. Bei wirksamem Wettbewerb zwischen den drei
+Netzbetreibern würden diese um Zugangsnachfrager konkurrieren, um weitere Einnahmen generieren zu können.  
+66. Die Monopolkommission beobachtet derzeit keinen intensiven Wettbewerb zwischen den drei
+Mobilfunknetzbetreibern um Vorleistungsnachfrager und sieht den Wettbewerb anders als die BNetzA nicht als hinreichend 
+wirksam an. Langfristige Erfahrungen zeigen, dass die Mobilfunknetzbetreiber technologischen Fortschritt nur 
+mit jahrelanger Verzögerung für die Vorleistungsnehmer freigeben. Einzelne Mobilfunknetzbetreiber schränkten 
+den Zugang dort ein, wo sie Konkurrenz auf der nachgelagerten Wertschöpfungsebene durch den
+Zugangsnachfrager fürchten. 
+67. Es bestehe langfristig das Risiko, dass auf Zugang angewiesene Unternehmen aus dem Markt gedrängt
+werden. Die Monopolkommission empfiehlt daher, den Mobilfunknetzbetreibern eine Angebotspflicht in
+Kombination mit einem Diskriminierungsverbot aufzuerlegen, sofern sich die Wettbewerbssituation auf dem
+Vorleistungsmarkt nicht spürbar verbessert. Durch eine solche Regelung würde sichergestellt, dass Vorleistungspreise hoch 
+genug sind, um die Finanzierung der Investitionen der Netzbetreiber zu gewährleisten und zugleich so gestaltet 
+sind, dass die Diensteanbieter den Wettbewerb auch zukünftig durch innovative Tarife beleben können.  
+68. Im Hinblick auf die Stellungnahme der Bundesregierung vgl. die Ausführungen in Abschnitt 3.2. 
+4.7 Grundsatz der wettbewerblichen Unabhängigkeit langfristig anpassen 
+69. Die BNetzA verfolge bei der Vergabe von Mobilfunkfrequenzspektrum den Grundsatz, dass Netzbetreiber 
+voneinander wettbewerblich unabhängig sein müssen. Demnach dürften Mobilfunknetzbetreiber nicht zugleich 
+als Diensteanbieter oder virtueller Mobilfunknetzbetreiber auf dem Mobilfunknetz eines anderen Netzbetreibers 
+aktiv sein. Diese strenge Vorgabe sei eine hohe Hürde, wenn Diensteanbieter oder virtuelle
+Mobilfunknetzbetreiber ihre vertikale Integration vorantreiben und Mobilfunknetzbetreiber werden wollen.  
+70. Hinsichtlich des Ziels der Förderung nachhaltig wettbewerbsorientierter Märkte stehe im allgemeine
+Wettbewerbsrecht etwa mit dem Kartellverbot ein geeignetes Instrument zur Verfügung. Zur effizienten Nutzung von 
+Frequenzspektrum seien Buß- und Zwangsgelder sowie in besonders schweren Fällen der Frequenzentzug
+geeignete Instrumente, falls Versorgungsauflagen nicht erfüllt werden. Ein im Vergleich zu § 37 GWB strengeres
+Verständnis von wettbewerblicher Unabhängigkeit sei daher nicht notwendig. Die Monopolkommission empfiehlt, 
+bei der Vergabe von Mobilfunkfrequenzen die Ausgestaltung des Grundsatzes der wettbewerblichen
+Unabhängigkeit an § 37 GWB anzugleichen und bei zukünftigen Vergaben auf ein Verbot der Doppelrolle als
+Mobilfunknetzbetreiber und Diensteanbieter oder virtuelle Mobilfunknetzbetreiber explizit zu verzichten. Da der Grundsatz 
+der wettbewerblichen Unabhängigkeit Teil der letzten Vergabebedingungen war, soll die Angleichung ab dem 
+Auslaufen der bis zum Jahr 2040 gültigen Nutzungsrechte erfolgen. 
+71. Wie auch in der Stellungnahme der Bundesregierung zum 13. Sektorgutachten der Monopolkommission 
+ausgeführt, wird eine kritische Auseinandersetzung mit dem Grundsatz der wettbewerblichen Unabhängigkeit 
+begrüßt. Die Ausführungen und Bewertungen der Monopolkommission erscheinen nachvollziehbar. Eine starre 
+Anwendung von Grundsätzen, die nicht explizit gesetzlich abgedeckt sind, sollte nicht dazu führen, dass
+dynamische Entwicklungen im Mobilfunkmarkt erschwert werden. Dies betrifft sowohl den von der 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Monopolkommission geschilderten Fall, dass sich ein Diensteanbieter oder MVNO zu einem Netzbetreiber
+entwickeln möchte als auch die Möglichkeit, dass Netzbetreiber gegebenenfalls über eine Netzgesellschaft
+gemeinsam Frequenznutzungsrechte erwerben wollen. Auch wenn dieser Fall bislang in Deutschland nicht aufgetreten 
+ist, ist er insbesondere mit Blick auf die technischen Entwicklungen zu aktivem Sharing auch nicht
+ausgeschlossen. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
