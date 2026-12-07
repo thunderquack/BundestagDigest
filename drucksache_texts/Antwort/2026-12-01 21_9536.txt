@@ -1,0 +1,634 @@
+Deutscher Bundestag Drucksache 21/9536
+21. Wahlperiode 01.12.2026
+Antwort 
+der Bundesregierung 
+auf die Kleine Anfrage der Abgeordneten Jan Krampe, Clara Bünger, Anne-Mieke 
+Bremer, weiterer Abgeordneter und der Fraktion Die Linke 
+– Drucksache 21/8858 –
+Einsätze von sogenannten stillen SMS, WLAN-Catchern, IMSI-Catchern, 
+Funkzellenabfragen im ersten Halbjahr 2026
+V o r b e m e r k u n g  d e r  F r a g e s t e l l e r
+Seit einigen Jahren erfragt die Fraktion Die Linke im Deutschen Bundestag 
+Zahlen zu einer Reihe von Mitteln der informationstechnischen Überwachung 
+im Rahmen von polizeilicher Gefahrenabwehr und strafprozessualer
+Ermittlungen. Folgt man der Kategorisierung von Grundrechtseingriffen des
+Forschungsberichts „Überwachungsgesamtrechnung für Deutschland“ der
+Pilotstudie des Max-Planck-Instituts zur Erforschung von Kriminalität, Sicherheit 
+und Recht vom Januar 2025 (im Folgenden:
+„Überwachungsgesamtrechnung“, mpg.de vom 6. Mai 2025, Deutsche Sicherheitsgesetze auf dem
+Prüfstand) vereint diese Kategorie unterschiedlich intensive Grundrechtseingriffe, 
+die aber immer in ihrem Zusammenwirken betrachtet werden müssen. So
+vereinen manche der Maßnahmen Kennzeichen einer erhöhten
+Persönlichkeitsrelevanz, haben aber zugleich lediglich eine mittlere Streubreite (beispielsweise 
+der Einsatz von IMSI (International Mobile Subscriber Identity)-Catchern), 
+andere erhobene Daten sind auf erhöhte Art persönlichkeitsrelevant, und die 
+für den Eingriff genutzten Mittel haben eine geringe Streubreite (Erhebung 
+von Zugangsdaten). Damit der Gesetzgeber angesichts der zu erwartenden 
+Entwürfe für eine Neufassung des Bundespolizei- und gegebenenfalls des 
+Bundeskriminalamtsgesetzes über eine ausreichende Entscheidungsgrundlage 
+bei der Bewertung neuer Eingriffsbefugnisse im Sinne der
+verfassungsrechtlich gebotenen Überwachungsgesamtrechnung verfügt, werden die erfragten 
+Daten benötigt. Für die öffentlich geführte Auseinandersetzung über die
+Verhältnismäßigkeit von straf- und gefahrenabwehrrechtlichen Befugnissen bzw. 
+der entsprechenden Eingriffe in das Recht auf informationelle
+Selbstbestimmung sind diese Angaben ebenfalls bedeutsam, etwa um die Reichweite neuer 
+Eingriffsbefugnisse abschätzen zu können. Lediglich die pauschale
+Behauptung, es ginge nicht um Massenüberwachung, ist hier nicht ausreichend. Die 
+Fragestellerinnen und Fragesteller hoffen, dass die neue Bundesregierung
+wieder zu einer offeneren Beantwortung der gestellten Fragen bereit ist, statt wie 
+ihre Vorgängerin sämtliche Antworten durch Einstufung als Verschlusssache 
+einer öffentlichen Kenntnisnahme und Bewertung zu entziehen.
+Die Antwort wurde namens der Bundesregierung mit Schreiben des Bundesministeriums des Innern
+vom 1. Dezember 2026 übermittelt.
+Die Drucksache enthält zusätzlich – in kleinerer Schrifttype – den Fragetext.
+V o r b e m e r k u n g  d e r  B u n d e s r e g i e r u n g
+Die Bundesregierung ist nach sorgfältiger Abwägung des Informationsrechts 
+des Parlaments gegen das Staatswohlinteresse zu der Auffassung gelangt, dass 
+eine Beantwortung einzelner Fragen dieser Kleinen Anfrage in offener Form 
+nicht erfolgen kann.
+Die Antworten zu den Fragen 1 bis 13 sind in Teilen als „VS-Nur für den 
+Dienstgebrauch“ eingestuft. Die erbetenen Auskünfte sind aus Gründen des 
+Staatswohls in Teilen eingestuft zu beantworten, weil sie Informationen
+enthalten, die im Zusammenhang mit der Arbeitsweise und Methodik der von der 
+Kleinen Anfrage betroffenen Dienststellen des Bundes und insbesondere deren 
+Aufklärungsaktivitäten und Analysemethoden stehen. Die Antworten auf die 
+Kleine Anfrage beinhalten zum Teil detaillierte Einzelheiten zu ihren
+technischen Fähigkeiten und ermittlungstaktischen Verfahrensweisen. Aus ihrem
+Bekanntwerden könnten Rückschlüsse auf ihre Vorgehensweise, Fähigkeiten und 
+Methoden gezogen werden, was wiederum nachteilig für die
+Aufgabenerfüllung der durchführenden Stellen und damit für die Interessen der
+Bundesrepublik Deutschland sein kann.
+Deshalb sind die Antworten zu den genannten Fragen gemäß § 2 Absatz 2 
+Nummer 4 der Allgemeinen Verwaltungsvorschrift zum materiellen
+Geheimschutz (VS-Anweisung – VSA) in Teilen als „VS-Nur für den Dienstgebrauch“ 
+eingestuft und werden als nicht zur Veröffentlichung in einer
+Bundestagsdrucksache bestimmte Anlage übermittelt.
+Die Antworten zu den Fragen 1 bis 4, 7, 9 sowie 10 für die Nachrichtendienste 
+des Bundes sind „Geheim“ bzw. VS-NfD eingestuft. Die erbetenen Auskünfte 
+sind geheimhaltungsbedürftig, weil sie Informationen enthalten, die im
+Zusammenhang mit der Arbeitsweise und Methodik der Nachrichtendienste des
+Bundes und insbesondere deren Aufklärungsaktivitäten und Analysemethoden 
+stehen. Der Schutz vor allem der technischen Aufklärungsfähigkeiten der 
+Nachrichtendienste des Bundes im Bereich der Fernmeldeaufklärung stellt für 
+die Aufgabenerfüllung der Nachrichtendienste einen überragend wichtigen 
+Grundsatz dar. Er dient der Aufrechterhaltung der Effektivität
+nachrichtendienstlicher Informationsbeschaffung durch den Einsatz spezifischer
+Fähigkeiten und somit dem Staatswohl. Eine Veröffentlichung von Einzelheiten
+betreffend solcher Fähigkeiten würde zu einer wesentlichen Schwächung der den 
+Nachrichtendiensten zur Verfügung stehenden Möglichkeiten zur
+Informationsgewinnung führen. Dies würde für die Auftragserfüllung der
+Nachrichtendienste erhebliche Nachteile zur Folge haben und kann für die Interessen der
+Bundesrepublik Deutschland schädlich sein. Insofern könnte die Offenlegung
+entsprechender Informationen die Sicherheit der Bundesrepublik Deutschland
+gefährden oder ihren Interessen schweren Schaden zufügen. Deshalb sind die
+entsprechenden Informationen als Verschlusssache gemäß der Allgemeinen
+Verwaltungsvorschrift des Bundesministeriums des Innern zum materiellen und
+organisatorischen Schutz von Verschlusssachen (VS-Anweisung – VSA) mit dem 
+VS-Grad „Geheim“ eingestuft.
+Die Bundesregierung ist nach sorgfältiger Abwägung zu der Auffassung
+gelangt, dass eine Beantwortung der Fragen (bzw. Unterfragen) 1e, 2h, 3e sowie 6 
+bis 10 und 12 hinsichtlich des Bundeskriminalamtes, der Bundespolizei und der 
+Zollverwaltung (Sicherheitsbehörden des Bundes) sowie des
+Bundesnachrichtendienstes, des Bundesamtes für Verfassungsschutz (hier ausgenommen die 
+Fragen 7 und 9, siehe oben) und Bundesamtes für den militärischen
+Abschirmdienst (Nachrichtendienste) aufgrund entgegenstehender überwiegender
+Belange des Staatswohls nicht erfolgen kann, auch nicht in eingestufter Form. Die 
+insoweit erbetenen Informationen zielen auf hochsensible
+sicherheitsbehördliche bzw. nachrichtendienstliche Methodiken und Arbeitsweisen ab. Mit der
+Beantwortung würden diese Arbeitsmethoden und Vorgehensweisen offengelegt 
+oder Rückschlüsse darauf ermöglicht werden. Das verfassungsrechtlich
+verbürgte Frage- und Informationsrecht des Deutschen Bundestages gegenüber der 
+Bundesregierung wird durch gleichfalls Verfassungsrecht genießende
+schutzwürdige Interessen wie das Staatswohl begrenzt. Durch eine Offenlegung der 
+angefragten Informationen würden Einzelheiten zur konkreten Methodik der 
+Nachrichtendienste des Bundes, des Zolls, des Bundeskriminalamtes (BKA) 
+und der Bundeswehr bekannt, die die weitere Arbeitsfähigkeit und
+Aufgabenerfüllung auf dem spezifischen Gebiet der technischen Aufklärung gefährden 
+würde. Eine Bekanntgabe von Einzelheiten zu Verfahren zur Erhebung von
+Daten aus zugriffsgeschützten Bereichen von IT-Infrastrukturen im Ausland im 
+Rahmen der technischen Aufklärung würde weitgehende Rückschlüsse auf die 
+technischen Fähigkeiten und damit mittelbar auch auf die technische
+Ausstattung und das Aufklärungspotential der Nachrichtendienste und der Bundeswehr 
+zulassen. Dadurch könnte die Fähigkeit, Erkenntnisse im Wege der technischen 
+Aufklärung zu gewinnen, in erheblicher Weise negativ beeinflusst werden. Die 
+Gewinnung von Informationen durch technische Aufklärung ist für die
+Sicherheit der Bundesrepublik Deutschland und für die Aufgabenerfüllung der
+Nachrichtendienste und der Bundeswehr jedoch unerlässlich.
+Sofern solche Informationen entfallen oder wesentlich zurückgehen sollten, 
+würden empfindliche Informationslücken auch im Hinblick auf die
+Sicherheitslage der Bundesrepublik Deutschland drohen. Derartige Erkenntnisse dienen 
+insbesondere auch der Beurteilung der Sicherheitslage in den Einsatzgebieten 
+der Bundeswehr im Ausland. Ohne dieses Material wäre eine solche
+Sicherheitsanalyse nur noch sehr eingeschränkt möglich, da das Sicherheitslagebild 
+zu einem nicht unerheblichen Teil aufgrund von Informationen, die durch die 
+technische Aufklärung gewonnen werden, erstellt wird. Das sonstige
+Informationsaufkommen der Nachrichtendienste und der Bundeswehr ist nicht
+ausreichend, um ein vollständiges Bild zu erhalten und Informationsdefizite im
+Bereich der technischen Aufklärung zu kompensieren. Insofern birgt eine
+Offenlegung der angefragten Informationen die Gefahr, dass Einzelheiten zur
+konkreten Methodik und zu den – aus den vorgenannten Gründen im hohen Maße 
+schutzwürdigen – spezifischen technischen Fähigkeiten der Nachrichtendienste 
+und der Bundeswehr bekannt würden. Infolgedessen könnten sowohl staatliche 
+als auch nichtstaatliche Akteure Rückschlüsse auf spezifische Vorgehensweisen 
+und technische Fähigkeiten der Nachrichtendienste gewinnen. Dies würde
+folgenschwere Einschränkungen der Informationsgewinnung bedeuten, womit 
+letztlich der gesetzliche Auftrag der Nachrichtendienste und der
+verfassungsrechtliche Auftrag der Bundeswehr nicht mehr sachgerecht erfüllt werden 
+könnte.
+Selbst eine Einstufung als Verschlusssache und Hinterlegung der angefragten 
+Informationen in der Geheimschutzstelle des Deutschen Bundestages würde 
+ihrer erheblichen Bedeutung für die Aufgabenerfüllung der genannten
+Behörden nicht ausreichend Rechnung tragen. Die angefragten Inhalte beschreiben 
+die Fähigkeiten und Arbeitsweisen der genannten Behörden so detailliert, dass 
+eine Bekanntgabe auch gegenüber einem begrenzten Kreis von Empfängern
+ihrem Schutzbedürfnis nicht Rechnung tragen kann. Dies gilt umso mehr, als sie 
+Spezifika betreffen, deren technische Umsetzung nur in einem bestimmten
+Verfahren erfolgen kann. Bei einem Bekanntwerden der schutzbedürftigen
+Information wäre kein Ersatz durch andere Instrumente möglich.
+Hieraus ergibt sich, dass die erbetenen Informationen hinsichtlich der
+Sicherheitsbehörden und Nachrichtendienste in ihrer Detailtiefe derart
+schutzbedürftige Geheimhaltungsinteressen berühren, dass das Staatswohl gegenüber dem 
+parlamentarischen Informationsrecht in diesem besonderen Einzelfall
+wesentlich überwiegt.
+Insofern muss ausnahmsweise das Fragerecht der Abgeordneten gegenüber 
+dem Geheimhaltungsinteresse der Bundesregierung zurückstehen.
+Beim Generalbundesanwalt beim Bundesgerichtshof (GBA) werden die
+fragegegenständlichen Informationen zu den Fragen 1 bis 4 (einschließlich
+Unterfragen), zu Frage 5b hinsichtlich der betroffenen Anschlüsse sowie zu den
+Fragen 7 und 10 statistisch nicht erfasst, sodass insoweit eine Beantwortung mit 
+zumutbarem Aufwand nicht möglich ist. Zur Beantwortung wäre die händische 
+Sichtung und einzelfallbezogene Auswertung aller in dem
+fragegegenständlichen Zeitraum geführten Ermittlungsverfahren des GBA erforderlich, was die 
+Ressourcen der betroffenen Abteilungen für einen nicht absehbaren Zeitraum 
+vollständig beanspruchen und deren Ermittlungstätigkeit zum Erliegen bringen 
+würde.
+ 1. Wie oft haben welche Bundesbehörden im ersten Halbjahr 2026 von 
+„WLAN-Catchern“ Gebrauch gemacht (bitte nach Halbjahren auflisten)?
+Die Bundespolizei (BPOL) erhebt hierzu keine statistischen Daten.
+Das BKA hat im ersten Halbjahr 2026 in einem Fall den „WLAN-Catcher“
+eingesetzt.
+Im Übrigen wird auf die Vorbemerkung der Bundesregierung sowie die als 
+„VS-Nur für den Dienstgebrauch“* sowie „Geheim“** eingestuften
+Antwortteile gemäß der Vorbemerkung der Bundesregierung verwiesen.
+a) Welche Bundesbehörden haben zwar selbst keine „WLAN-Catcher“ 
+eingesetzt, sich hierfür aber der Amtshilfe anderer Behörden oder
+Firmen bedient (bitte außer den Zahlen auch die beteiligten Behörden
+benennen)?
+Die BPOL hat sich keiner Amtshilfe bedient.
+b) Wie viele Personen und Ermittlungsverfahren waren jeweils insgesamt 
+betroffen (bitte nach Informationsgewinnung, Gefahrenabwehr und 
+Strafverfolgung differenzieren)?
+Mangels statistischer Erfassung kann seitens der BPOL hierzu keine
+Ausführung gemacht werden.
+c) Wie viele Betroffene sind hierüber nachträglich benachrichtigt
+worden?
+d) Wie viele Betroffene der Maßnahmen aus dem Jahr 2025 sind über die 
+Maßnahmen mittlerweile nachträglich benachrichtigt worden?
+Die Fragen 1c und 1d werden gemeinsam beantwortet.
+Es wurden keine Benachrichtigungen von Betroffenen gemäß § 74 Absatz 1 
+Satz 1 Nummer 11 es Bundeskriminalamtgesetzes (BKAG) durchgeführt.
+Betroffene der o. g. Beschränkungsmaßnahmen sind gemäß den §§ 9 Absatz 4 
+Satz 7, 8b Absatz 7 Satz 1 des Bundesverfassungsschutzgesetzes (BVerfSchG) 
+i. V. m. § 12 des Artikel-10-Gesetzes (G 10) zu unterrichten.
+* Das Bundesministerium des Innern hat die Antwort als „VS-Nur für den Dienstgebrauch“ eingestuft. Die Antwort ist im Parlamentssekretariat des Deutschen 
+Bundestages hinterlegt und kann dort von Berechtigten eingesehen werden.
+** Das Bundesministerium des Innern hat die Antwort als „VS-Geheim“ eingestuft. Die Antwort ist in der Geheimschutzstelle des Deutschen Bundestages hinterlegt und 
+kann dort nach Maßgabe der Geheimschutzordnung eingesehen werden.
+Darüber hinaus wird auf den als „Geheim“* eingestuften Antwortteil gemäß 
+der Vorbemerkung der Bundesregierung verwiesen.
+Im Übrigen obliegt die Benachrichtigung von Betroffenen in Strafsachen den 
+jeweils zuständigen Staatsanwaltschaften. Soweit Verfahren aus der
+Zuständigkeit der Länder betroffen sind, ist der Bundesregierung nicht bekannt, ob und 
+wie oft dies geschehen ist. Soweit Verfahren aus der Zuständigkeit des GBA 
+betroffen sind, wird auf die Vorbemerkung der Bundesregierung verwiesen.
+e) Welche Hard- und Software wird für die „WLAN-Catcher“ genutzt, 
+bzw. welche Änderungen haben sich hierzu gegenüber dem Jahr 2025 
+ergeben?
+Es wird auf den als „VS-Nur für den Dienstgebrauch“** eingestuften
+Antwortteil gemäß der Vorbemerkung der Bundesregierung verwiesen.
+Hinsichtlich der Nachrichtendienste des Bundes ist eine Beantwortung aus den 
+in der Antwort der Bundesregierung zu Frage 1e der Kleinen Anfrage der
+Fraktion Die Linke auf Bundestagsdrucksache 19/17055 aufgeführten Gründen
+weiterhin nicht möglich.
+f) Inwiefern haben die Maßnahmen im fragegegenständlichen Zeitraum 
+aus Sicht der Bundesregierung Erkenntnisse geliefert, die wesentlich 
+zur Aufklärung von Straftaten bzw. Gefahren beitrugen?
+Es wird auf die Antwort der Bundesregierung zu Frage 1f auf
+Bundestagsdrucksache 21/6578 verwiesen.
+Darüber hinaus wird auf den als „Geheim“* eingestuften Antwortteil gemäß 
+der Vorbemerkung der Bundesregierung verwiesen.
+ 2. Welche Bundesbehörden haben im ersten sowie im ersten Halbjahr 2026 
+wie oft „IMSI (International Mobile Subscriber Identity)-Catcher“
+eingesetzt?
+Das BKA verfügt selbst über IMSI-Catcher.
+Im Übrigen wird auf die Vorbemerkung der Bundesregierung und den als „VS-
+Nur für den Dienstgebrauch“** eingestuften Antwortteil verwiesen.
+a) Welche Bundesbehörden haben zwar selbst keine „IMSI-Catcher“
+eingesetzt, sich hierfür aber der Amtshilfe anderer Behörden oder Firmen 
+bedient (bitte außer den Zahlen auch die beteiligten Behörden
+benennen)?
+Der Zoll verfügt über eigene IMSI-Catcher. Neben den eigenen IMSI-Catchern 
+wurden im ersten Halbjahr 2026 die IMSI-Catcher der Einheiten der BPOL und 
+der Länder Bayern, Berlin, Brandenburg, Hamburg, Mecklenburg-
+Vorpommern, Nordrhein-Westfalen, Saarland und Sachsen im Rahmen der Amtshilfe 
+(Artikel 35 Absatz 1 des Grundgesetzes) eingesetzt.
+Die BPOL hat im fragegegenständlichen Zeitraum für das besagte Verfahren 
+keine Amtshilfe in Anspruch genommen oder sich anderer Firmen bedient.
+* Das Bundesministerium des Innern hat die Antwort als „VS-Geheim“ eingestuft. Die Antwort ist in der Geheimschutzstelle des Deutschen Bundestages hinterlegt und 
+kann dort nach Maßgabe der Geheimschutzordnung eingesehen werden.
+** Das Bundesministerium des Innern hat die Antwort als „VS-Nur für den Dienstgebrauch“ eingestuft. Die Antwort ist im Parlamentssekretariat des Deutschen 
+Bundestages hinterlegt und kann dort von Berechtigten eingesehen werden.
+b) Welche Bundesbehörden haben im ersten Halbjahr 2026 wie oft „IMSI 
+(International Mobile Subscriber Identity)-Catcher“ eingesetzt?
+Das BKA hat im Anfragezeitraum 85 Maßnahmen durchgeführt.
+Im Übrigen wird auf den als „VS-Nur für den Dienstgebrauch“* eingestuften 
+Antwortteil gemäß der Vorbemerkung der Bundesregierung verwiesen.
+c) Wie viele Personen und Ermittlungsverfahren waren jeweils insgesamt 
+betroffen (bitte nach Informationsgewinnung, Gefahrenabwehr und 
+Strafverfolgung differenzieren)?
+Insgesamt wurde die Maßnahme in 16 bundespolizeilichen
+Ermittlungsverfahren im ersten Halbjahr 2026 durch die BPOL selbst durchgeführt. In Bezug auf 
+die Anzahl betroffener Personen erhebt die BPOL keine statistischen Daten.
+Der Einsatz des „IMSI-Catcher“ durch das BKA betraf im ersten Halbjahr 2026 
+50 Personen in 25 Verfahren, davon 24 Ermittlungsverfahren und einem
+Gefahrenabwehrvorgang.
+Im Übrigen wird auf den als „VS-Nur für den Dienstgebrauch“* eingestuften 
+Antwortteil gemäß der Vorbemerkung der Bundesregierung verwiesen.
+d) Wie viele Betroffene sind hierüber nachträglich benachrichtigt
+worden?
+Betroffene von Beschränkungsmaßnahmen des Bundesamtes für
+Verfassungsschutz (BfV) werden gemäß der §§ 9 Absatz 4 Satz 7, 8b Absatz 7 Satz 1 
+(BVerfSchG) i. V. m. § 12 G10 unterrichtet.
+Seitens des BKA wurden fünf Benachrichtigungen von Betroffenen gemäß § 74 
+Absatz 1 Satz 1 BKAG durchgeführt.
+Darüber hinaus wird auf den als „Geheim“** eingestuften Antwortteil gemäß 
+der Vorbemerkung der Bundesregierung verwiesen.
+Im Übrigen obliegt die Benachrichtigung von Betroffenen in Strafsachen den 
+jeweils zuständigen Staatsanwaltschaften. Soweit Verfahren aus der
+Zuständigkeit der Länder betroffen sind, ist der Bundesregierung nicht bekannt, ob und 
+wie oft dies geschehen ist. Soweit Verfahren aus der Zuständigkeit des GBA 
+betroffen sind, wird auf die Vorbemerkung der Bundesregierung verwiesen.
+e) Wie viele Betroffene der Maßnahmen aus dem Jahr 2025 sind über die 
+Maßnahmen mittlerweile nachträglich benachrichtigt worden?
+Betroffene von Beschränkungsmaßnahmen des BfV werden gemäß der §§ 9 
+Absatz 4 Satz 7, 8b Absatz 7 Satz 1 (BVerfSchG) i. V. m. § 12 G10
+unterrichtet.
+Durch das BKA wurden keine Benachrichtigungen von Betroffenen gemäß 
+§ 74 Absatz 1 Satz 1 BKAG durchgeführt.
+Im Übrigen wird auf die Antwort zu Frage 2d verwiesen.
+* Das Bundesministerium des Innern hat die Antwort als „VS-Nur für den Dienstgebrauch“ eingestuft. Die Antwort ist im Parlamentssekretariat des Deutschen 
+Bundestages hinterlegt und kann dort von Berechtigten eingesehen werden.
+** Das Bundesministerium des Innern hat die Antwort als „VS-Geheim“ eingestuft. Die Antwort ist in der Geheimschutzstelle des Deutschen Bundestages hinterlegt und 
+kann dort nach Maßgabe der Geheimschutzordnung eingesehen werden.
+f) Inwiefern haben die Maßnahmen im fragegegenständlichen Zeitraum 
+aus Sicht der Bundesregierung Erkenntnisse geliefert, die wesentlich 
+zur Aufklärung von Straftaten bzw. Gefahren beitrugen?
+Es wird auf die Antwort der Bundesregierung zu Frage 2f auf
+Bundestagsdrucksache 21/6578 verwiesen.
+Darüber hinaus wird auf den als „Geheim“* eingestuften Antwortteil gemäß 
+der Vorbemerkung der Bundesregierung verwiesen.
+g) Für welche deutschen Firmen bzw. Lizenznehmer ausländischer
+Produkte wurden seitens der Bundesregierung im vergangenen Jahr 2025 
+Ausfuhrgenehmigungen für sogenannte IMSI-Catcher in welche
+Bestimmungsländer erteilt?
+Für das vergangene Jahr 2025 wird auf die Antwort der Bundesregierung vom 
+18. Juni 2026 auf die gleichlautende Frage 2g auf Bundestagsdrucksache 
+21/6578 verwiesen.
+h) Wie viele „IMSI-Catcher“ bzw. ähnliche Abhöranlagen für den
+Mobilfunkverkehr haben das Bundesamt für Sicherheit in der
+Informationstechnik oder andere zuständige Bundesbehörden (auch in deren
+Auftrag) im ersten Halbjahr 2026 im Regierungsviertel oder in räumlicher 
+Nähe anderer Bundesbehörden aufgespürt, mit welchen Geräten,
+Techniken und Methoden erfolgte dies, und wer wurde jeweils als Betreiber 
+der Anlagen ausfindig gemacht?
+Es wird auf die Antwort der Bundesregierung zu Frage 2h auf
+Bundestagsdrucksache 21/1520 verwiesen.
+Im Übrigen wird auf die Vorbemerkung der Bundesregierung verwiesen.
+ 3. Welche Strafverfolgungs-, Ermittlungs- und Gefahrenabwehrbehörden 
+sowie Nachrichtendienste des Bundes sind derzeit technisch und
+rechtlich in der Lage, an Mobiltelefone sogenannte „stille SMS“ zum
+Ausforschen des Standortes ihrer Besitzerinnen und Besitzer oder zum Erstellen 
+von Bewegungsprofilen zu verschicken, bzw. welche Änderungen haben 
+sich gegenüber dem zweiten Halbjahr 2025 ergeben?
+a) Welche Bundesbehörden haben zwar selbst keine „stillen SMS“
+eingesetzt, sich hierfür aber anderer Behörden oder Firmen bedient 
+(bitte außer den Zahlen auch die beteiligten Behörden benennen)?
+Die Fragen 3 und 3a werden gemeinsam beantwortet.
+Es haben sich seit der letzten Beantwortung keine Änderungen im Sinne der 
+Fragestellung ergeben. Im Übrigen wird auf die Vorbemerkung der
+Bundesregierung sowie den als „Geheim“* eingestuften Antwortteil verwiesen.
+b) Wie viele „stille SMS“ wurden von den jeweiligen Behörden bzw. in 
+deren Auftrag durch andere Behörden oder Firmen im ersten
+Halbjahr 2026 insgesamt jeweils versandt (bitte bezüglich des
+Zollkriminalamtes nach den einzelnen Zollfahndungsämtern aufschlüsseln)?
+Die BPOL hat im ersten Halbjahr 2026 – 8 048 – „Stille SMS“ versandt.
+Das BKA hat im ersten Halbjahr 2026 den Versand von insgesamt 75 859
+„Stillen SMS“ technisch erfasst.
+* Das Bundesministerium des Innern hat die Antwort als „VS-Geheim“ eingestuft. Die Antwort ist in der Geheimschutzstelle des Deutschen Bundestages hinterlegt und 
+kann dort nach Maßgabe der Geheimschutzordnung eingesehen werden.
+Hier gilt folgende Besonderheit: Bezüglich „Stille SMS“ ist eine
+Differenzierung zu in Amtshilfe durchgeführten Maßnahmen aufgrund eines rein
+technischen Spezifikums bei der Erfassung/Auswertung der Fallzahlen nicht möglich. 
+Daher werden hier – wie bereits bei vergleichbaren bisherigen Anfragen – die 
+Gesamtzahlen mitgeteilt.
+Im Übrigen wird auf die als „VS-Nur für den Dienstgebrauch“* sowie
+„Geheim“** eingestuften Antwortteile gemäß der Vorbemerkung der
+Bundesregierung verwiesen.
+c) Wie viele Personen und Ermittlungsverfahren waren jeweils betroffen 
+(bitte in Informationsgewinnung, Gefahrenabwehr und
+Strafverfolgung differenzieren)?
+Die BPOL erhebt zur Anzahl der Personen keine statistischen Daten. Eingesetzt 
+wurden „Stille SMS“ im ersten Halbjahr 2026 in 30 strafprozessualen
+Ermittlungsverfahren der BPOL.
+Im ersten Halbjahr 2026 wurde seitens des BKA der Versand der „Stillen SMS“ 
+in 53 Verfahren technisch erfasst. Von den Maßnahmen waren 83 Personen
+betroffen.
+Im Übrigen wird auf die als „VS-Nur für den Dienstgebrauch“* sowie
+„Geheim“** eingestuften Antwortteile gemäß der Vorbemerkung der
+Bundesregierung verwiesen.
+d) Wie viele Betroffene sind hierüber nachträglich benachrichtigt
+worden?
+Es wurden seitens des BKA zwei Benachrichtigungen von Betroffenen gemäß 
+§ 74 Absatz 1 Satz 1 BKAG durchgeführt.
+Hinsichtlich der Maßnahmen des BfV sind betroffene Personen entsprechend 
+§ 12 G 10 über die Beschränkungsmaßnahme zu benachrichtigen.
+Darüber hinaus obliegt die Benachrichtigung von Betroffenen in Strafsachen 
+den jeweils zuständigen Staatsanwaltschaften. Soweit Verfahren aus der
+Zuständigkeit der Länder betroffen sind, ist der Bundesregierung nicht bekannt, 
+ob und wie oft dies geschehen ist. Soweit Verfahren aus der Zuständigkeit des 
+GBA betroffen sind, wird auf die Vorbemerkung der Bundesregierung
+verwiesen.
+Darüber hinaus wird auf den als „Geheim“** eingestuften Antwortteil gemäß 
+der Vorbemerkung der Bundesregierung verwiesen.
+e) Welche Hard- und Software wird von den Behörden zum Versand und 
+zur Auswertung von „stillen SMS“ genutzt, bzw. welche Änderungen 
+haben sich hierzu gegenüber dem zweiten Halbjahr 2025 ergeben?
+Es wird auf die als „VS-Nur für den Dienstgebrauch“* sowie „Geheim“**
+eingestuften Antwortteile gemäß der Vorbemerkung der Bundesregierung
+verwiesen.
+* Das Bundesministerium des Innern hat die Antwort als „VS-Nur für den Dienstgebrauch“ eingestuft. Die Antwort ist im Parlamentssekretariat des Deutschen 
+Bundestages hinterlegt und kann dort von Berechtigten eingesehen werden.
+** Das Bundesministerium des Innern hat die Antwort als „VS-Geheim“ eingestuft. Die Antwort ist in der Geheimschutzstelle des Deutschen Bundestages hinterlegt und 
+kann dort nach Maßgabe der Geheimschutzordnung eingesehen werden.
+ 4. Wie viele Maßnahmen des sogenannten IP (Internet Protocol)-Catching 
+(vgl. Die Überwachungsmaßnahme, die geheim bleiben soll, netzpoli-
+tik.org vom 29. April 2025) haben welche Strafverfolgungs-,
+Ermittlungs- und Gefahrenabwehrbehörden sowie Nachrichtendienste des
+Bundes im ersten Halbjahr 2026 jeweils vorgenommen?
+Die BPOL hat im fragegegenständlichen Zeitraum das besagte Verfahren nicht 
+eingesetzt.
+Das BKA führt keine Statistik zu „IP-Catching“-Maßnahmen.
+Im Übrigen wird auf die Vorbemerkung der Bundesregierung sowie die als 
+„VS-Nur für den Dienstgebrauch“* sowie „Geheim“** eingestuften
+Antwortteile gemäß der Vorbemerkung der Bundesregierung verwiesen.
+a) Welche Bundesbehörden haben zwar selbst keine Maßnahmen zum IP-
+Catching eingesetzt, sich hierfür aber der Amtshilfe anderer Behörden 
+bedient (bitte außer den Zahlen auch die beteiligten Behörden
+benennen)?
+b) Wie viele Anschlüsse, Personen und Ermittlungsverfahren waren
+jeweils insgesamt betroffen?
+c) Durch welche Gerichte oder Gremien wurden Maßnahmen zum IP-
+Catching angeordnet oder zugelassen?
+d) Wie viele Betroffene sind über die Maßnahmen nachträglich
+benachrichtigt worden (bitte nach Informationsgewinnung, Gefahrenabwehr 
+und Strafverfolgung differenzieren)?
+e) Wie viele Betroffene der Maßnahmen aus dem zweiten Halbjahr 2025 
+sind darüber mittlerweile nachträglich benachrichtigt worden?
+Die Fragen 4a bis 4e werden gemeinsam beantwortet.
+Mangels des Einsatzes des Verfahrens innerhalb der BPOL entfällt die
+Beantwortung der Fragestellungen für die BPOL.
+f) Inwiefern haben die Maßnahmen aus dem ersten Halbjahr 2026 aus 
+Sicht der Bundesregierung Erkenntnisse geliefert, die wesentlich zur 
+Aufklärung von Straftaten bzw. Erforschung oder Abwehr von
+Gefahren beitrugen?
+Es wird auf die Antwort der Bundesregierung zu Frage 2f auf
+Bundestagsdrucksache 21/1520 verwiesen.
+ 5. Wie viele Maßnahmen der Funkzellenauswertung haben welche
+Strafverfolgungs-, Ermittlungs- und Gefahrenabwehrbehörden des im ersten 
+Halbjahr 2026 vorgenommen (bitte wie in der Antwort der
+Bundesregierung auf die Kleine Anfrage auf Bundestagsdrucksache 17/14714
+beantworten)?
+a) Welche Bundesbehörden haben zwar selbst keine Maßnahmen der 
+Funkzellenauswertung eingesetzt, sich hierfür aber der Amtshilfe
+anderer Behörden bedient (bitte außer den Zahlen auch die beteiligten 
+Behörden benennen)?
+* Das Bundesministerium des Innern hat die Antwort als „VS-Nur für den Dienstgebrauch“ eingestuft. Die Antwort ist im Parlamentssekretariat des Deutschen 
+Bundestages hinterlegt und kann dort von Berechtigten eingesehen werden.
+** Das Bundesministerium des Innern hat die Antwort als „VS-Geheim“ eingestuft. Die Antwort ist in der Geheimschutzstelle des Deutschen Bundestages hinterlegt und 
+kann dort nach Maßgabe der Geheimschutzordnung eingesehen werden.
+b) Wie viele Anschlüsse, Personen und Ermittlungsverfahren waren
+jeweils insgesamt betroffen?
+Die Fragen 5 bis 5b werden gemeinsam beantwortet.
+Im ersten Halbjahr 2026 wurden in drei Ermittlungsverfahren des GBA sechs 
+Maßnahmen im Sinne der Fragestellung durch das BKA, das
+Landeskriminalamt (LKA) Bremen und das Bayerische LKA, alle in Umsetzung von
+Beschlüssen des Ermittlungsrichters des Bundesgerichtshofs, ausgeführt. Die
+Ermittlungen betrafen die Tatvorwürfe der Mitgliedschaft in einer terroristischen
+Vereinigung sowie der geheimdienstlichen Agententätigkeit und richteten sich gegen 
+zwei Beschuldigte sowie gegen Unbekannt.
+Hinsichtlich der Zahl der betroffenen Anschlüsse wird auf die Vorbemerkung 
+der Bundesregierung verwiesen.
+Das BKA selbst hat zwei Maßnahmen der Funkzellenauswertung im ersten 
+Halbjahr 2026 durchgeführt. Diese Maßnahmen fanden in einem
+Ermittlungsverfahren statt und waren nicht personen- oder anschlussbezogen. Beide der 
+beim BKA durchgeführten Maßnahmen wurden vom Ermittlungsrichter beim 
+Bundesgerichtshof gestattet.
+Seitens des Zolls und der BPOL kann hierzu mangels statistischer Erfassung 
+keine Angabe gemacht werden.
+Im Übrigen wird den als „VS-Nur für den Dienstgebrauch“* eingestuften
+Antwortteil gemäß der Vorbemerkung der Bundesregierung verwiesen.
+c) Welche der Funkzellenabfragen wurden vom Ermittlungsrichter beim 
+Bundesgerichtshof gestattet, und im Zusammenhang mit welchen
+Ermittlungen fanden diese statt?
+Der Zoll führte Funkzellenabfragen ausschließlich im Auftrag der
+Staatsanwaltschaften durch.
+Die BPOL erhebt hierzu keine statistischen Daten.
+d) Wie viele Betroffene sind über die Maßnahmen nachträglich
+benachrichtigt worden (bitte nach Informationsgewinnung, Gefahrenabwehr 
+und Strafverfolgung differenzieren)?
+e) Wie viele Betroffene der Maßnahmen aus dem Jahr 2025 sind darüber 
+mittlerweile nachträglich benachrichtigt worden?
+Die Fragen 5d und 5e werden gemeinsam beantwortet.
+Seitens GBA sind bislang keine nachträglichen Benachrichtigungen im Sinne 
+der Fragestellung erfolgt.
+Durch das BKA wurden keine Benachrichtigungen von Betroffenen gemäß 
+§ 74 Absatz 1 Satz 1 BKAG durchgeführt.
+Hinsichtlich des Zolls und der BPOL obliegt die fragegegenständliche
+Benachrichtigung von Betroffenen den jeweils zuständigen Staatsanwaltschaften. Ob 
+bzw. wie oft dies geschehen ist, ist nicht bekannt. Die Maßnahmen wurden
+ausschließlich im Bereich der Strafverfolgung eingesetzt.
+* Das Bundesministerium des Innern hat die Antwort als „VS-Nur für den Dienstgebrauch“ eingestuft. Die Antwort ist im Parlamentssekretariat des Deutschen 
+Bundestages hinterlegt und kann dort von Berechtigten eingesehen werden.
+f) Inwiefern haben die Maßnahmen im ersten Halbjahr 2026 aus Sicht 
+der Bundesregierung Erkenntnisse geliefert, die wesentlich zur
+Aufklärung von Straftaten bzw. Erforschung oder Abwehr von Gefahren 
+beitrugen?
+Maßnahmen der Funkzellenauswertung dienen der Erforschung des
+Sachverhaltes, insbesondere der Ermittlung von Tatverdächtigen sowie Aufenthaltsort, 
+Kontakten und Kommunikationsmitteln von Beschuldigten. Der Entscheidung 
+der zuständigen Gerichte über die Anordnung dieser Maßnahme lagen
+Sachverhalte zu Straftaten von auch im Einzelfall erheblicher Bedeutung zugrunde. Die 
+durch Funkzellenauswertungen gewonnenen Erkenntnisse sind daher
+grundsätzlich wesentlich und stets geeignet, zur Aufklärung der Straftaten
+beizutragen.
+ 6. In welchem Umfang haben Bundesbehörden im ersten Halbjahr 2026 
+geolokalisierte Standortdaten von Mobiltelefonen bei Herstellern der
+Geräte bzw. der Betriebssysteme erfragt (bitte nach Halbjahren getrennt für 
+Bundeskriminalamt, Bundespolizei, Bundesamt für Verfassungsschutz 
+und Zollkriminalamt darstellen)?
+Die BPOL hat im benannten Zeitraum keine geolokalisierten Standortdaten von 
+Mobiltelefonen bei Herstellern der Geräte bzw. der Betriebssysteme abgefragt.
+Das BKA hat im Anfragezeitraum in einem Verfahren geolokalisierte
+Standortdaten von Mobiltelefonen bei Herstellern der Geräte bzw. der Betriebssysteme 
+abgefragt.
+Im Übrigen wird auf die Vorbemerkung der Bundesregierung sowie die als 
+„VS-Nur für den Dienstgebrauch“* sowie „Geheim“** eingestuften
+Antwortteile gemäß der Vorbemerkung der Bundesregierung verwiesen.
+ 7. In welchem Umfang haben Bundesbehörden im ersten Halbjahr 2026 
+Standortdaten und gegebenenfalls weitere Daten zur (nachträglichen) 
+Aufenthaltsermittlung von Händlern und Plattformen erworben, die
+gewerbsmäßig mit solchen Daten handeln oder ihren Handel vermitteln 
+(„Data Broker“)?
+Die BPOL hat keine in Rede stehende Daten erworben.
+Im Übrigen wird auf die Vorbemerkung der Bundesregierung sowie die als 
+„VS-Nur für den Dienstgebrauch“* sowie „Geheim“** eingestuften
+Antwortteile gemäß der Vorbemerkung der Bundesregierung verwiesen.
+ 8. Inwiefern sind Strafverfolgungs-, Ermittlungs- und
+Gefahrenabwehrbehörden des Bundes sowie die Nachrichtendienste und das militärische 
+Nachrichtenwesen der Bundeswehr mittlerweile in der Lage, Mikrofone 
+von Mobiltelefonen aus der Ferne zu aktivieren, um diese als
+Abhöreinrichtungen zu nutzen, bzw. welche Änderungen haben sich gegenüber 
+dem Jahr 2025 ergeben?
+Der GBA verfügt nicht über die in der Fragestellung beschriebene Technik.
+Derartige Maßnahmen werden vom BKA nicht durchgeführt.
+* Das Bundesministerium des Innern hat die Antwort als „VS-Nur für den Dienstgebrauch“ eingestuft. Die Antwort ist im Parlamentssekretariat des Deutschen 
+Bundestages hinterlegt und kann dort von Berechtigten eingesehen werden.
+** Das Bundesministerium des Innern hat die Antwort als „VS-Geheim“ eingestuft. Die Antwort ist in der Geheimschutzstelle des Deutschen Bundestages hinterlegt und 
+kann dort nach Maßgabe der Geheimschutzordnung eingesehen werden.
+Im Übrigen wird auf die Vorbemerkung der Bundesregierung sowie die als 
+„VS-Nur für den Dienstgebrauch“* sowie „Geheim“** eingestuften
+Antwortteile gemäß der Vorbemerkung der Bundesregierung verwiesen.
+ 9. Inwiefern haben Strafverfolgungs-, Ermittlungs- und
+Gefahrenabwehrbehörden sowie die Nachrichtendienste des Bundes und das militärische 
+Nachrichtenwesen der Bundeswehr im ersten Halbjahr 2026 Programme 
+bzw. Anwendungen zur Durchführung von Fernzugriffen auf digitale
+Geräte (Onlinedurchsuchung, Quellen-Telekommunikationsüberwachung 
+(Quellen-TKÜ) etc.) eingesetzt oder einsetzen lassen (bitte jeweils nach 
+Halbjahren und Behörden aufschlüsseln)?
+a) Über welche und wie viele solcher Programme bzw. Anwendungen 
+verfügen die genannten Behörden derzeit, und wie weit sind
+Anstrengungen gediehen, sie selbst zu entwickeln und aktuell zu halten?
+b) In welchem Umfang wurden für die genannten Behörden im ersten 
+Halbjahr 2026 der Einsatz der fragegegenständlichen Anwendungen 
+angeordnet, und in wie Fällen konnte die Anordnung umgesetzt
+werden?
+c) Wie viele Personen und Ermittlungsverfahren waren von den
+Anordnungen und den tatsächlich durchgeführten Einsätzen der genannten 
+Anwendungen insgesamt betroffen (bitte für jedes Halbjahr nach 
+Informationsgewinnung, Gefahrenabwehr und Strafverfolgung
+differenzieren)?
+e) Inwiefern haben die Maßnahmen aus Sicht der Bundesregierung
+Erkenntnisse geliefert, die wesentlich zur Aufklärung von Straftaten 
+bzw. Gefahren beitrugen?
+Die Fragen 9a bis 9c und 9e werden gemeinsam beantwortet.
+Im ersten Halbjahr 2026 sind in 18 Ermittlungsverfahren des GBA insgesamt 
+36 Anordnungen des Einsatzes der fragegegenständlichen Programme bzw.
+Anwendungen erfolgt, die in 26 Fällen umgesetzt werden konnten und insgesamt 
+19 Personen betrafen.
+Davon betrafen die Anordnungen und die tatsächlich durchgeführten Einsätze 
+im ersten Halbjahr 2026 insgesamt 19 Personen.
+Bei den genannten Programmen bzw. Anwendungen handelt es sich um
+Software zur Durchführung von Maßnahmen der Quellen-
+Telekommunikationsüberwachung und der Online-Durchsuchung, wobei durch den GBA
+Anstrengungen, diese Software selbst zu entwickeln, nicht unternommen werden.
+Die Maßnahmen der Informationstechnischen Überwachung (ITÜ) stellen im 
+Rahmen der verdeckten Informationserhebung grundsätzlich einen wichtigen 
+Baustein zur Aufklärung von Sachverhalten bzw. zur Initiierung von
+Folgemaßnahmen dar. Die hier gewonnenen Erkenntnisse, die nicht auf andere Weise 
+hätten erlangt werden können, sind geeignet, zur Aufklärung des Sachverhalts 
+beizutragen.
+Im Übrigen wird auf die Vorbemerkung der Bundesregierung sowie die als 
+„VS-Nur für den Dienstgebrauch“* sowie „Geheim“** eingestuften
+Antwortteile gemäß der Vorbemerkung der Bundesregierung verwiesen.
+* Das Bundesministerium des Innern hat die Antwort als „VS-Nur für den Dienstgebrauch“ eingestuft. Die Antwort ist im Parlamentssekretariat des Deutschen 
+Bundestages hinterlegt und kann dort von Berechtigten eingesehen werden.
+** Das Bundesministerium des Innern hat die Antwort als „VS-Geheim“ eingestuft. Die Antwort ist in der Geheimschutzstelle des Deutschen Bundestages hinterlegt und 
+kann dort nach Maßgabe der Geheimschutzordnung eingesehen werden.
+d) Wie viele Betroffene sind hierüber nachträglich benachrichtigt
+worden?
+Für Angelegenheit des BfV werden Betroffene der o. g.
+Beschränkungsmaßnahmen gemäß § 12 G 10 unterrichtet.
+Seitens des GBA ist eine betroffene Person nachträglich benachrichtigt worden.
+Die Benachrichtigung von Betroffenen in Strafsachen obliegt den jeweils
+zuständigen Staatsanwaltschaften. Soweit Verfahren aus der Zuständigkeit der 
+Länder betroffen sind, ist der Bundesregierung nicht bekannt, ob und wie oft 
+dies geschehen ist.
+10. Inwiefern haben Strafverfolgungs-, Ermittlungs- und
+Gefahrenabwehrbehörden sowie die Nachrichtendienste des Bundes im ersten Halbjahr 
+2026 die Möglichkeit genutzt, sich Zugang zu Nutzer-Accounts bei den 
+Messengerdiensten Signal, WhatsApp, Telegram oder vergleichbaren 
+Anwendungen zu verschaffen, indem sich Ermittlerinnen oder Ermittler 
+dort mit einem weiteren Gerät zum Mitlesen einloggen?
+Mit Beschluss des Bundesgerichtshofes vom 20. Januar 2026 (3 StR 495/25) 
+sind die in der Fragestellung beschriebenen Maßnahmen als Quellen-TKÜ
+klassifiziert worden und werden statistisch als solche erfasst. Eine differenzierte 
+Beantwortung der Zahlen ist für das BKA nicht mehr möglich.
+Im Übrigen wird auf die Vorbemerkung der Bundesregierung sowie die als 
+„VS-Nur für den Dienstgebrauch“* sowie „Geheim“** eingestuften
+Antwortteile gemäß der Vorbemerkung der Bundesregierung verwiesen.
+11. In welchem Umfang haben die Polizeien des Bundes und das Bundesamt 
+für Verfassungsschutz zur Erfüllung ihrer gesetzlichen Aufgaben im
+ersten Halbjahr 2026 Online-Accounts genutzt, deren Zugangsdaten sie sich 
+beschafft haben, und inwiefern werden diese auch in anderen
+Ermittlungsverfahren genutzt werden als in jenen, in deren Rahmen sie erlangt 
+wurden?
+Es wird auf den als „VS-Nur für den Dienstgebrauch“* eingestuften
+Antwortteil gemäß der Vorbemerkung der Bundesregierung verwiesen.
+12. Welche Soft- und Hardware hat die Bundesregierung für die
+nachgeordneten Strafverfolgungs-, Ermittlungs- und Gefahrenabwehrbehörden
+sowie der Nachrichtendienste und des militärischen Nachrichtenwesens der 
+Bundeswehr für die Überwachung öffentlich zugänglicher Quellen und 
+geschlossener Foren im Internet beschafft, bzw. welche Änderungen
+haben sich gegenüber dem Jahr 2025 ergeben?
+Für den GBA erfolgten keine Beschaffungen im fragegegenständlichen Sinne.
+Hinsichtlich des BKA haben sich keine Änderungen gegenüber der
+Beantwortung der Kleinen Anfrage in gleicher Sache für den Zeitraum 1. Halbjahr 2020 
+ergeben.
+Darüber hinaus wird auf den als „VS-Nur für den Dienstgebrauch“*
+eingestuften Antwortteil gemäß der Vorbemerkung der Bundesregierung verwiesen.
+* Das Bundesministerium des Innern hat die Antwort als „VS-Nur für den Dienstgebrauch“ eingestuft. Die Antwort ist im Parlamentssekretariat des Deutschen 
+Bundestages hinterlegt und kann dort von Berechtigten eingesehen werden.
+** Das Bundesministerium des Innern hat die Antwort als „VS-Geheim“ eingestuft. Die Antwort ist in der Geheimschutzstelle des Deutschen Bundestages hinterlegt und 
+kann dort nach Maßgabe der Geheimschutzordnung eingesehen werden.
+13. Wie viele Personen sind nach Kenntnis der Bundesregierung derzeit
+insgesamt im Schengener Informationssystem nach Artikel 36 Absatz 3 des 
+Ratsbeschlusses 2007/533/JI vom 12. Juni 2007 „über die Errichtung, 
+den Betrieb und die Nutzung des Schengener Informationssystems der 
+zweiten Generation“ (RB SIS II) zur verdeckten bzw. gezielten Kontrolle 
+ausgeschrieben, und
+Aus Sicht der Bundesregierung bezieht sich die Fragestellung auf Artikel 36 (4) 
+VO (EU) 2018/1862, welche den in der Fragestellung zitierten Ratsbeschluss 
+am 6. März 2023 ablöste bzw. aufhob.
+Mit Stand vom 1. November 2026 sind im SIS insgesamt 14 423
+Personenausschreibungen gemäß Artikel 36 (4) VO (EU) 2018/1862 eingegeben.
+a) wie viele davon mit der Qualifizierung „immediate action“,
+Von den vorgenannten 14 423 SIS-Personenausschreibungen gemäß Artikel 36 
+(4) VO (EU) 2018/1862 sind 7 368 mit der Qualifizierung „immediate action“ 
+gekennzeichnet.
+b) wie viele der Ausschreibungen wurden von deutschen Stellen
+vorgenommen (bitte ebenfalls Gesamtzahl und Zahl der Datensätze mit der 
+Qualifizierung „immediate action“),
+Von deutschen Stellen wurden 1 363 SIS-Personenausschreibungen gemäß
+Artikel 36 (4) VO (EU) 2018/1862 vorgenommen, von denen 249 mit der
+Qualifizierung „immediate action“ gekennzeichnet sind (ebenfalls mit Stand vom 
+1. November 2026).
+c) wie viele der deutschen Ausschreibungen durch das
+Bundeskriminalamt in seiner Zentralstellenfunktion gingen auf Informationen aus 
+Drittstaaten oder von Europol zurück?
+Das BKA agiert bei SIS-Personenausschreibungen gemäß Artikel 36 (4) VO 
+(EU) 2018/1862 lediglich in Amtshilfe für Sicherheitsbehörden des Bundes,
+sodass die angefragten Informationen im Sinne der Fragestellung nicht erhoben 
+werden können.
+Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
+Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
+ISSN 0722-8333
