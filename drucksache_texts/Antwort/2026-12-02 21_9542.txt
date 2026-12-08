@@ -1,0 +1,306 @@
+Deutscher Bundestag Drucksache 21/9542
+21. Wahlperiode 02.12.2026
+Antwort 
+der Bundesregierung 
+auf die Kleine Anfrage der Abgeordneten Ruben Rupp, Robin Jünger, Alexander 
+Arpaschi, weiterer Abgeordneter und der Fraktion der AfD 
+– Drucksache 21/9337 –
+Zur möglichen Gefährdung der Lebensmittelversorgung in Deutschland durch 
+Cyberangriffe auf vernetzte Kühlsysteme
+V o r b e m e r k u n g  d e r  F r a g e s t e l l e r
+In europäischen Nachbarländern kam es jüngst zu einer Serie offenbar
+koordinierter Cyberangriffe auf den Lebensmitteleinzelhandel. Presseberichten
+zufolge wurden in Frankreich in mehreren hundert Supermärkten führender
+Handelsketten vernetzte Steuerungssysteme der gewerblichen Kältetechnik durch 
+unbekannte Angreifer fernmanipuliert. Die Kühlanlagen kühlten in der Folge 
+die gelagerte Ware nicht mehr, sondern heizten die Kühlmöbel teils
+stundenlang auf bis zu 50 Grad Celsius auf. Dies führte zur massenhaften Vernichtung 
+frischer und tiefgekühlter Lebensmittel, zu erheblichen Sachschäden und
+Ausfällen im Verkaufsbetrieb sowie zu potenziellen Brand- und
+Gesundheitsgefahren. Auch in den Niederlanden wurden zeitgleich erhebliche Störungen der 
+IT- und Steuerungssysteme großer Handelskonzerne registriert (vgl. www.wel
+t.de/politik/ausland/article6acf3caac8c6305416e42480/cyberangriff-hacker-dr
+ehen-kuehlsysteme-in-bis-zu-700-supermaerkten-auf-50-grad-hoch.html).
+Sicherheitsbehörden wie die französische Agence nationale de la sécurité des 
+systèmes d’information (ANSSI) und das deutsche Bundesamt für Sicherheit 
+in der Informationstechnik (BSI) warnen vor der Verwundbarkeit industrieller 
+Fernwartungsschnittstellen sowie vor potenziellen Nachahmungstaten (vgl. 
+www.mdr.de/nachrichten/deutschland/gesellschaft/cyberangriff-frankreich-sm
+art-home-sichern,cybersicherheit-124.html). Zwischenzeitlich ist es auch in 
+Deutschland zu böswilligen Attacken auf Kühlsysteme von Supermärkten
+gekommen (vgl. www.handelsblatt.com/unternehmen/handel-konsumgueter/einz
+elhandel-hackerangriffe-auf-supermarkt-kuehlsysteme-in-deutschland/100266
+984.html).
+Die bedarfsgerechte, unterbrechungsfreie Versorgung der Bürger mit
+Grundnahrungsmitteln gehört zur elementaren Daseinsvorsorge und stellt einen 
+Kernbereich Kritischer Infrastrukturen dar. Vor diesem Hintergrund sehen die 
+Fragesteller die Notwendigkeit einer Aufklärung über die hiesige
+Gefährdungslage sowie über administrative und gewerbliche Schutzkonzepte der 
+deutschen Handelsinfrastruktur.
+Die Antwort wurde namens der Bundesregierung mit Schreiben des Bundesministeriums des Innern vom 1. Dezember 2026 
+übermittelt.
+Die Drucksache enthält zusätzlich – in kleinerer Schrifttype – den Fragetext.
+ 1. Welche konkreten Erkenntnisse besitzt die Bundesregierung,
+insbesondere das Bundesamt für Sicherheit in der Informationstechnik (BSI) und 
+das Bundeskriminalamt (BKA), über die jüngsten Cyberangriffe auf 
+Kühlsysteme und IT-Infrastrukturen des Lebensmitteleinzelhandels in 
+Frankreich und den Niederlanden?
+ 2. Wurden nach Kenntnis der Bundesregierung im Zusammenhang mit
+dieser Angriffsserie bereits Täterkreise, Angriffsmethoden oder konkrete 
+Motive (beispielsweise staatliche Sabotage, Erpressung, politischer
+Aktivismus) identifiziert (bitte ausführen)?
+Die Fragen 1 und 2 werden aufgrund des Sachzusammenhangs gemeinsam
+beantwortet:
+Der Bundesregierung und ihren Sicherheitsbehörden liegen öffentliche Berichte 
+zu den Angriffen in Frankreich und den Niederlanden vor. Diese enthalten
+Auswirkungen auf die Unternehmen, sowie Beschreibungen zu genutzten 
+Schwachstellen und Migrationsmaßnahmen. So sind beispielsweise in der 
+Nacht vom 11. auf den 12. Oktober 2026 mehr als 700 Anlagen mehrerer
+Supermarktketten betroffen gewesen.
+Die Sicherheitsbehörden analysieren die jüngsten Cyberangriffe der
+europaweiten Kampagne gegen Ziele in Deutschland auch unter dem Gesichtspunkt einer 
+möglichen Involvierung durch staatliche Akteure. Hierzu stehen die
+Sicherheitsbehörden mit ihren nationalen und internationalen Partnern im engen
+Austausch. Die Eingrenzung möglicher Urheber ist vor allem wegen der fehlenden 
+Einhaltung grundlegender IT-Sicherheitsstandards erschwert. Diese haben es 
+ermöglicht, dass die Angriffe durch Jedermann hätten technisch umgesetzt
+werden können.
+Hinsichtlich der Angriffsvektoren wurden jeweils unterschiedliche und simple 
+Methoden genutzt, darunter Default Credentials oder die Ausnutzung öffentlich 
+bekannter Schwachstellen der betroffenen Systeme beispielsweise über einen 
+Authentication Bypass.
+In Frankreich haben Sicherheitsbehörden eine Attribution zur Untereinheit
+Shahid Kaveh des Cyber Electronic Command der Islamischen Revolutionsgarde 
+(IRGC-CEC) vorgenommen.
+ 3. Kann die Bundesregierung einen Zusammenhang zwischen den Attacken 
+auf zunächst niederländische und französische und jetzt auf deutsche 
+Kühlsysteme des Lebensmitteleinzelhandels und der
+Lebensmittelgroßmärkte erkennen (bitte ausführen)?
+Die beiden Cybersabotagekampagnen weisen gewisse Parallelen in Bezug auf 
+das Vorgehen und die Zielfläche auf, welche jedoch nach Einschätzung der 
+Bundesregierung und seiner Sicherheitsbehörden eine geringe Aussagekraft
+besitzen. So standen in beiden Fällen offen über das Internet erreichbare
+Operational Technology-Systeme im Fokus, die insbesondere im Bereich von
+Kühlanlagen/Kühlsystemen eingesetzt wurden. Die Eingrenzung möglicher Urheber 
+ist vor allem wegen der fehlenden Einhaltung grundlegender IT-
+Sicherheitsstandards erschwert. Diese haben es ermöglicht, dass die Angriffe durch
+Jedermann hätten technisch umgesetzt werden können.
+ 4. Wie bewertet die Bundesregierung die aktuelle Gefährdungslage für die 
+IT-Systeme im deutschen Lebensmitteleinzelhandel vor dem Hintergrund 
+behördlicher Warnungen vor Nachahmungstätern?
+Die Kampagne auf Kühlanlagen belegt erneut das hohe Gefährdungspotenzial, 
+das von mangelhaft abgesicherten und offen über das Internet erreichbaren 
+Operational Technology-Steuerungssystemen (OT-Systeme) ausgeht. Die
+Gefährdungslage von OT- sowie IT-Systemen im deutschen
+Lebensmitteleinzelhandel unterscheidet sich dabei nicht grundlegend von der Gefährdungslage in 
+anderen Branchen.
+Die Bundesregierung und seine Sicherheitsbehörden schätzen die Gefahr
+vergleichbarer weiterer Angriffe durch Nachahmungstäter als hoch ein. Die
+Informationen zu den Schwachstellen in den betroffenen Systemen sind öffentlich 
+verfügbar.
+ 5. Welche Unternehmen, Zentrallager oder Filialnetze des
+Lebensmitteleinzelhandels fallen nach den Schwellenwerten der BSI-
+Kritisverordnung (vgl. www.gesetze-im-internet.de/bsi-kritisv/) aktuell unter den 
+Sektor „Ernährung“, und kann die Bundesregierung angesichts der
+dezentralen Filialstruktur und vernetzten Fernwartungslösungen
+regulatorischen Nachbesserungsbedarf bei diesen Kriterien erkennen?
+Betreiber kritischer Anlagen werden über die BSI-KRITIS-Verordnung
+definiert. Im Sektor Ernährung wird zwischen der Dienstleistung
+Lebensmittelversorgung und Lebensmittelhandel unterschieden. In der Branche
+Lebensmittelhandel werden Anlagen oder System erfasst, die zur Distribution von
+Lebensmitteln, zur Bestellung von Lebensmitteln, zum Inverkehrbringen von
+Lebensmitteln und zum Inverkehrbringen von Lebensmitteln eingesetzt werden. Unter 
+die BSI-KRITIS-Verordnung fallen alle Unternehmen des Lebensmittelhandels, 
+die eine der aufgeführten Anlagen betreiben und die Schwellenwerte von 
+434 500 Tonnen pro Jahr an hergestellten Lebensmitteln, außer Getränken, oder 
+350 000 000 Liter pro Jahr an hergestellten Getränken, außer Getränken mit 
+einem Alkoholgehalt von mehr als 1,2 Volumenprozent übersteigen. Da
+Anlagen als gemeinsame Anlage gelten, wenn mehrere Anlagen derselben Art in 
+einem engen räumlichen und betrieblichen Zusammenhang stehen, wird kein 
+regulatorischer Nachbesserungsbedarf gesehen.
+Hinsichtlich weiterer regulatorischer Verpflichtungen wird auf die Antwort zu 
+Frage 13 verwiesen.
+ 6. Welche verbindlichen Mindestanforderungen an die Cybersicherheit und 
+an die Abschottung von Steuerungs- und Kühltechnik gegenüber dem
+offenen Internet gelten derzeit für gewerbliche Lebensmittelhändler in 
+Deutschland, und wie wird deren Einhaltung kontrolliert?
+Lebensmittelhändler, die nicht die Schwellenwerte der BSI-KRITIS-
+Verordnung überschreiten, fallen in Deutschland nach Anlage 2 Gesetz über das
+Bundesamt für Sicherheit in der Informationstechnik und über die Sicherheit in der 
+Informationstechnik von Einrichtungen (BSIG) unter die Kategorie der
+wichtigen Einrichtungen, wenn sie über eine entsprechende Größe und einen
+entsprechenden Umsatz verfügen. Gemäß § 30 BSIG sind wichtige Einrichtungen
+verpflichtet, geeignete, verhältnismäßige und wirksame technische und
+organisatorische Maßnahmen, die in Absatz 2 konkretisiert werden, zu ergreifen, um
+Störungen der Verfügbarkeit, Integrität und Vertraulichkeit der
+informationstechnischen Systeme, Komponenten und Prozesse, die sie für die Erbringung ihrer 
+Dienste nutzen, zu vermeiden und Auswirkungen von Sicherheitsvorfällen
+möglichst gering zu halten. Konkret gefordert sind unter anderem Konzepte in 
+Bezug auf die Risikoanalyse und auf die Sicherheit in der Informationstechnik, 
+Aufrechterhaltung des Betriebs, wie Backup-Management und
+Wiederherstellung nach einem Notfall, und Krisenmanagement und die Erstellung von
+Konzepten für die Verwaltung von IKT-Systemen. Die Überprüfung der Umsetzung 
+erfolgt nach § 62 BSIG, sollten Tatsachen die Annahme rechtfertigen, dass eine 
+wichtige Einrichtung Verpflichtungen nach § 30 Absatz 1 Satz 1, § 32 Absatz 1 
+bis 3 und § 38 Absatz 3 BSIG nicht oder nicht richtig umsetzt.
+ 7. Welche Vorkehrungen und Resilienzkonzepte existieren nach Kenntnis 
+der Bundesregierung seitens der gewerblichen Marktteilnehmer, um bei 
+Ausfall oder Manipulation vernetzter Kühlsysteme eine Kontamination 
+von Lebensmitteln rechtzeitig zu detektieren und den Totalausfall lokaler 
+Versorgungsstrukturen zu verhindern?
+Betreiber kritischer Anlagen sind verpflichtet, für die informationstechnischen 
+Systeme, Komponenten und Prozesse, die für die Funktionsfähigkeit der von 
+ihnen betriebenen kritischen Anlagen maßgeblich sind, Systeme zur
+Angriffserkennung einzusetzen. Die eingesetzten Systeme zur Angriffserkennung müssen 
+geeignete Parameter und Merkmale aus dem laufenden Betrieb kontinuierlich 
+und automatisch erfassen und auswerten. Sie sollten dazu in der Lage sein,
+fortwährend Bedrohungen zu identifizieren und zu vermeiden sowie für
+eingetretene Störungen geeignete Beseitigungsmaßnahmen vorzusehen. Diese
+Umsetzung wird kontinuierlich durch Nachweise an das BSI überprüft. Weiterhin sind 
+alle gewerblichen Marktteilnehmer, die gemäß § 28 BSIG als wichtige und
+besonders wichtige Einrichtungen gelten, verpflichtet ihre Systeme, die sie für die 
+Erbringung ihrer Dienste nutzen, geeignet und wirksam zu schützen, um
+Störungen zu vermeiden und Auswirkungen von Sicherheitsvorfällen möglichst 
+gering zu halten.
+Lebensmittelunternehmer sind nach der Verordnung (EG) Nr. 852/2004
+„Lebensmittelhygiene“ zur Einrichtung, Durchführung und Aufrechterhaltung von 
+Eigenkontrollverfahren verpflichtet, die sich nach den HACCP-Grundsätzen 
+richten. Nach einer Gefahrenanalyse sind hierbei kritische Kontrollpunkte zu 
+ermitteln, Grenzwerte, Überwachungs- und Korrekturmaßnahmen festzulegen 
+und diese durch regelmäßige Verfahren zu verifizieren und entsprechend zu
+dokumentieren.
+ 8. Wie bewertet die Bundesregierung das Risiko, dass manipulierte
+Kühlsysteme durch unbemerkte Temperaturabweichungen zu einer
+Gesundheitsgefährdung der Bevölkerung durch verdorbene oder mit Keimen
+belastete Lebensmittel führen, und welche behördlichen
+Kontrollmechanismen greifen in einem solchen Sabotagefall?
+Nach den in Artikel 14 der Basisverordnung (Verordnung (EG) Nr. 178/2002) 
+festgelegten Anforderungen an die Lebensmittelsicherheit, dürfen
+Lebensmittel, die nicht sicher sind, nicht in den Verkehr gebracht werden. Für die
+Sicherheit der von ihnen in den Verkehr gebrachten Lebensmittel sind gemäß
+Artikel 3 der Verordnung (EG) Nr. 852/2004 die Lebensmittelunternehmer
+verantwortlich. Sie müssen sicherstellen, dass auf allen ihrer Kontrolle
+unterstehenden Produktions-, Verarbeitungs- und Vertriebsstufen von Lebensmitteln die 
+einschlägigen Hygienevorschriften dieser Verordnung erfüllt sind. Dazu gehört 
+nach Artikel 5 dieser Verordnung u. a., dass sie kritische Kontrollpunkte
+bestimmen (beispielsweise die Temperaturmessgeräte von Kühleinrichtungen), 
+diese überwachen und Korrekturmaßnahmen festlegen für den Fall, dass die 
+Überwachung zeigt, dass ein kritischer Kontrollpunkt nicht unter Kontrolle ist.
+Die Überwachung, ob Lebensmittelunternehmer diesen Verpflichtungen
+nachkommen, obliegt den zuständigen Behörden der Länder.
+ 9. Bestehen nach Kenntnis der Bundesregierung ausreichende
+Meldepflichten für Handelsketten gegenüber den
+Lebensmittelüberwachungsbehörden der Länder, wenn es zu sabotage- oder hackerbedingten
+Unterbrechungen der Kühlkette käme (bitte ausführen)?
+Die Meldepflicht für wichtige und besonders wichtige Einrichtungen umfasst 
+gemäß § 32 BSIG alle erheblichen Sicherheitsvorfälle. Diese Meldepflicht
+erfolgt gegenüber dem BSI sobald die Schwellenwerte für die Anlagen nach BSI-
+Kritis-VO überschritten wären.
+Die Verantwortung von Lebensmittelunternehmen für die
+Lebensmittelsicherheit ist nach Artikel 19 der Verordnung (EG) Nr. 178/2002 weit gefasst. Es
+besteht – unabhängig von der Frage, welcher Umstand dazu geführt hat, dass ein 
+Lebensmittel nicht sicher (geworden) ist, wie z. B. durch einen Sabotageakt auf 
+die Kühlkette – die Verpflichtung für Lebensmittelunternehmer, nicht sichere 
+Lebensmittel vom Markt zu nehmen und die zuständigen Behörden darüber zu 
+unterrichten (Absatz 1).
+Artikel 19 Absatz 3 der o. g. Verordnung legt zudem fest, dass ein
+Lebensmittelunternehmer, wenn er erkennt oder Grund zu der Annahme hat, dass ein von 
+ihm in Verkehr gebrachtes Lebensmittel möglicherweise die Gesundheit des 
+Menschen schädigen kann, dies unverzüglich den zuständigen Behörden
+mitzuteilen hat. Er hat die Behörden über die Maßnahmen, die getroffen worden 
+sind, um Risiken für den Endverbraucher zu verhindern, zu unterrichten.
+Das „Inverkehrbringen” beinhaltet auch Lebensmittel, die
+Lebensmittelunternehmer – wie z. B. Handelsunternehmen – bereits erzeugt oder eingeführt
+haben und zum Zweck des Verkaufs lagern. Diese Bestimmung soll
+gewährleisten, dass die zuständigen Behörden bei einer möglichen Gefahr für die
+menschliche Gesundheit über ein in Verkehr gebrachtes Produkt unterrichtet werden, 
+selbst wenn es noch der unmittelbaren Kontrolle des Unternehmers unterliegt.
+10. Welche Entsorgungs- und Nachweispflichten greifen im Falle
+großflächig verdorbener Kühl- und Tiefkühlwaren, um ein rechtswidriges
+Inverkehrbringen manipulierter oder verdorbener Chargen lückenlos
+auszuschließen?
+Nach Artikel 18 Absatz 2 und 3 der Verordnung (EG) Nr. 178/2002 müssen
+Lebensmittelunternehmer jederzeit feststellen können, von wem sie ein
+Lebensmittel erhalten haben und an wen sie es abgegeben haben (eine Stufe zurück, 
+eine Stufe vor). Dazu brauchen sie entsprechende Systeme und müssen die
+Angaben den Behörden auf Verlangen vorlegen. Die Verordnung (EU) 
+Nr. 931/2011 konkretisiert die Rückverfolgbarkeitsangaben für Lebensmittel 
+tierischen Ursprungs, hinsichtlich Lieferanten, Art und Menge der Ware sowie 
+Datum der Lieferung. Verdorbene Lebensmittel/Abfälle müssen getrennt von 
+anderen Lebensmitteln und auf eine Weise gesammelt, gelagert und beseitigt 
+werden, dass von ihnen kein nachteiliger Einfluss ausgeht. Für verdorbene 
+Lebensmittel tierischer Herkunft sind die Regelungen des gemeinschaftlichen 
+und nationalen Tierische Nebenprodukte-Beseitigungsrechts zu beachten, für 
+andere Lebensmittel das allgemeine Kreislaufwirtschafts- und Abfallrecht. Die 
+Beseitigung erfolgt in hierfür zugelassenen Fachbetrieben. Bei der Übergabe 
+und Beförderung von tierischen Nebenprodukten erfolgt eine Dokumentation 
+über spezielle Handelspapiere, insbesondere zu Produktart, geschätzter Menge 
+sowie Herkunft, Beförderungsunternehmen und Empfänger.
+Soweit sie nicht dem Tierische Nebenprodukte-Beseitigungsgesetz (TierNebG) 
+unterliegen, fallen verdorbene Kühl- und Tiefkühlwaren als gewerbliche
+Siedlungsabfälle unter den Anwendungsbereich der Gewerbeabfallverordnung
+(GewAbfV). Sie sind grundsätzlich getrennt als unverpackte oder verpackte
+Bioabfälle zu erfassen und im Fall verpackter Waren vor der stofflichen Verwertung 
+einer gesonderten Verpackungsentfrachtung zuzuführen, deren Einhaltung sich 
+der Erzeuger bzw. Beförderer bei erstmaliger Übergabe vom Übernehmer in 
+Textform bestätigen lassen muss. Sofern eine getrennte Erfassung technisch 
+nicht möglich oder wirtschaftlich nicht zumutbar ist, greift die Ausnahme nach 
+§ 3 Absatz 2 i. V. m. § 4 GewAbfV, wobei sowohl die reguläre
+Getrenntsammlung als auch etwaige Ausnahmevoraussetzungen vom Abfallerzeuger zu
+dokumentieren und der zuständigen Behörde auf Verlangen vorzulegen sind.
+11. Steht die Bundesregierung beziehungsweise das BSI im direkten
+Austausch mit den führenden Herstellern industrieller Kühl- und
+Steuerungstechnik sowie den Branchenverbänden des Handels, um möglicherweise 
+bestehende Sicherheitslücken in Bestandsgeräten zügig zu schließen 
+(bitte ausführen)?
+Das BSI erhält und bewertet Informationen zu bestehenden Sicherheitslücken. 
+Weiterhin steht das BSI mit Branchenverbänden im Austausch, informiert 
+wichtige und besonders wichtige Einrichtungen und Betreiber kritischer
+Anlagen über bestehende Sicherheitslücken und erforderliche Maßnahmen zur
+Behebung oder Mitigation.
+12. Hat das BSI im Zuge des geschilderten Cyberangriffs auf französische 
+Supermärkte konkrete Handlungsempfehlungen oder
+Sicherheitswarnungen an deutsche Handelsunternehmen bezüglich der Absicherung von 
+Gebäudeleitsystemen, Schnittstellen für Fernwartung und des
+Einspielens von Sicherheitsupdates herausgegeben (bitte ausführen)?
+Das BSI informierte die Branche zu den Vorfällen in Frankreich, veröffentlichte 
+am 13. Oktober 2026 eine Pressemitteilung zu Angriffen, inklusive einer
+Cybersicherheitsempfehlung mit Hinweisen, um internetverbundene Geräte
+generell zu schützen. Eine Aktualisierung der Pressemitteilung erfolgte am 3.
+November 2026 mit Blick auf die zweite Angriffswelle.
+13. Gibt es seitens der Bundesregierung Überlegungen, die Hersteller und 
+Dienstleister von Fernwartungssystemen in kritischen Sektoren
+gesetzlich strenger zur unverzüglichen Behebung von Sicherheitsmängeln und 
+zur Abschaltung unsicherer Standardzugänge zu verpflichten (bitte
+ausführen)?
+Im Kontext des Cyber Resilience Acts (CRA) gelten seit 11. September 2026 
+für die Hersteller von Produkten mit digitalen Elementen Meldepflichten für 
+aktiv ausgenutzte Schwachstellen sowie schwerwiegende Sicherheitsvorfälle 
+mit Bezug zur Produktsicherheit. Die Meldungen erfolgen an die
+Meldeplattform der ENISA. Die verpflichtenden Sicherheitsanforderungen des CRA für 
+Produkte mit digitalen Elementen sehen u. a. die unverzügliche Behebung von 
+Schwachstellen und die Bereitstellung einer sicheren Standardkonfiguration 
+vor. Aufgrund einer dreijährigen Übergangsfrist werden diese Verpflichtungen 
+ab 11. Dezember 2027 wirksam und gelten dann für Produkte, die ab 11.
+Dezember 2027 auf dem europäischen Markt in Verkehr gebracht werden.
+14. Welche Notfallpläne und Vorhaltekapazitäten bestehen auf Bundes- und 
+Länderebene (etwa im Rahmen des Ernährungssicherstellungs- und -
+vorsorgegesetzes [ESVG] und der zivilen Notfallvorsorge), um im Szenario 
+eines großflächigen, softwarebedingten Ausfalls gewerblicher
+Kühlketten die Grundversorgung der Bürger mit frischen Lebensmitteln
+aufrechtzuerhalten?
+Um Versorgungskrisen bewältigen zu können, wurden in der Bundesrepublik 
+Deutschland sowohl rechtliche Grundlagen für die Ernährungsvorsorge/-
+sicherstellung geschaffen als auch praktische Vorkehrungen im Rahmen der
+staatlichen Lagerhaltung getroffen. Staatliche Notvorräte tragen dazu bei, schnell 
+auf Mängel in der Versorgung reagieren zu können und kurzfristig Engpässe in 
+der Versorgung der Bevölkerung zu überbrücken. Je nachdem, wie viele zu
+verpflegende Personen und welche Tagesration pro Person unterstellt werden,
+reichen die Vorräte, je nach eingelagertem Produkt, zwischen wenigen Tagen bis 
+hin zu mehreren Wochen.
+Die Bundesregierung empfiehlt zudem jedem Bürger zur privaten Vorsorge 
+einen Lebensmittel- und Trinkwasservorrat für zehn Tage bzw. für zumindest 
+drei Tage anzulegen.
+Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
+Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
+ISSN 0722-8333

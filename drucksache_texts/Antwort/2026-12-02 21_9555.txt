@@ -1,0 +1,311 @@
+Deutscher Bundestag Drucksache 21/9555
+21. Wahlperiode 02.12.2026
+Antwort 
+der Bundesregierung 
+auf die Kleine Anfrage der Abgeordneten Ruben Rupp, Robin Jünger, Alexander 
+Arpaschi, weiterer Abgeordneter und der Fraktion der AfD 
+– Drucksache 21/9338 –
+Zur Gefährdung der deutschen Energieinfrastruktur durch ungesicherte 
+Verwaltungssysteme bei Windparks und Solaranlagen im Internet
+V o r b e m e r k u n g  d e r  F r a g e s t e l l e r
+Die Stabilität und die Sicherheit der bundesdeutschen Energieversorgung
+hängen im Zuge der voranschreitenden sogenannten Energiewende in
+erheblichem Maße von der Verfügbarkeit dezentraler Erzeugungsanlagen ab. Mit der 
+politisch gewollten massenhaften Einspeisung von Strom aus Windkraft- und 
+Photovoltaikanlagen wächst zugleich die Anfälligkeit des Gesamtsystems
+gegenüber Cyberangriffen und Sabotageakten.
+Aktuelle Untersuchungen niederländischer Sicherheitsforscher offenbaren
+erhebliche Sicherheitslücken: Demnach wurden europaweit mehr als 8 500
+Verwaltungs- und Steuerungssysteme von Wind- und Solarparks identifiziert, die 
+ohne hinreichende Schutzmechanismen frei über das öffentliche Internet
+erreichbar waren (vgl. www.heise.de/news/Tausende-europaeische-Windanlage
+n-und-Solarparks-offen-im-Internet-11482262.html). Deutschland nimmt 
+hierbei eine unrühmliche Spitzenposition ein: Allein 212 Steuerungssysteme 
+von Windenergieanlagen sowie mindestens 672 Verwaltungsschnittstellen von 
+Photovoltaikanlagen waren hierzulande ungeschützt online zugänglich (vgl. 
+https://modat.io/blog/modat-research-exposed-systems-wind-and-solar/). Über 
+solche exponierten Schnittstellen könnten unter anderem Steuerbefehle,
+Produktionsdaten, Netzkopplungspunkte und teilweise Standard-
+Zugangskennungen eingesehen oder manipuliert werden (https://publica-rest.fraunhofer.de/ser
+ver/api/core/bitstreams/378d4c9c-326e-41ec-b4b6-2f6c8c616e96/content).
+Ein unbefugter Zugriff auf Steuerungssysteme von Anlagen erneuerbarer 
+Energien birgt das reale Risiko koordinierter Abschaltungen, gezielter
+Frequenz- und Spannungsmanipulationen und folglich schwerer Störungen bis 
+hin zu großflächigen Netzüberlastungen und Ausfällen. Verschärfend kommt 
+der mutmaßliche Einsatz von Komponenten und Steuerungselektronik aus 
+Drittstaaten, deren Integrität und Missbrauchspotenzial wiederholt Gegenstand 
+von Sicherheitsbedenken waren, hinzu.
+Die Antwort wurde namens der Bundesregierung mit Schreiben des Bundesministeriums des Innern
+vom 2. Dezember 2026 übermittelt.
+Die Drucksache enthält zusätzlich – in kleinerer Schrifttype – den Fragetext.
+ 1. Wie viele Verwaltungssysteme, Leit- und Fernwirkschnittstellen von 
+Windenergieanlagen (Onshore und Offshore) sowie gewerblichen
+Photovoltaikanlagen (ab 100 Kilowatt [KW]) in Deutschland sind nach
+Kenntnis der Bundesregierung aktuell ungeschützt über das öffentliche Internet 
+erreichbar oder waren es in den vergangenen 24 Monaten?
+Die Bundesregierung nimmt die zitierte Berichterstattung zur Kenntnis. Der 
+Bundesregierung liegen hierzu keine eigenen Zahlen vor.
+ 2. Kennt und wie bewertet die Bundesregierung die konkreten Befunde der 
+in der Vorbemerkung der Fragesteller zitierten Sicherheitsforscher
+hinsichtlich der in Deutschland identifizierten 212 Windenergie- und 
+672 Solarpark-Verwaltungssysteme, und welche weitergehenden
+Erkenntnisse liegen dem Bundesamt für Sicherheit in der
+Informationstechnik (BSI) hierzu vor?
+Die Bundesregierung und seine Sicherheitsbehörden kennen die Befunde der 
+Sicherheitsforschenden. Ihnen ist die Problematik der aus dem Internet
+zugänglichen Systeme bei Energieanlagen bekannt. In der Kommunikation mit
+Anlagenbetreibern wird immer wieder auf das Risiko, das solche Systeme
+darstellen, hingewiesen. Das BSI veröffentlichte zu dem Thema u. a. eine
+Cybersicherheitsempfehlung mit dem Titel: „Gefährdung durch internet-verbundene 
+OT-Systeme“. Dem BSI liegen keine weiteren Erkenntnisse zum zitierten
+Bericht vor.
+ 3. Wurden die betroffenen Anlagenbetreiber über das BSI, das Nationale 
+Cyber-Abwehrzentrum (Cyber‑AZ) oder die zuständigen Computer 
+Emergency Response Teams (CERT) bereits identifiziert und über die
+Sicherheitslücken informiert, und wie viele Betreiber haben diese 
+Schwachstellen nach Kenntnis der Bundesregierung bislang
+nachweislich und mit welchen Maßnahmen geschlossen (bitte ausführen)?
+Das Nationale Cyber-Abwehrzentrum koordiniert die operativen Maßnahmen 
+der beteiligten Behörden und nimmt keinen Kontakt zu Unternehmen auf. Die 
+Unternehmen werden regelmäßig durch das BSI über die bekannten
+Angriffsvektoren auf verschiedenen Kanälen informiert. Mit der Veröffentlichung der 
+Cybersicherheitsempfehlung BSI-CS 154 („Gefährdung durch internet-
+verbundene OT-Systeme“) hat das BSI bereits auf die wachsende Angriffsfläche
+dezentraler Energieerzeuger reagiert. Der Bundesregierung liegen keine
+Informationen bezüglich der Kenntnisnahme und eventueller Maßnahmen von
+Betreibern vor.
+ 4. Welche konkreten gesetzlichen und regulatorischen Vorgaben
+(insbesondere nach dem BSI-Gesetz) gelten derzeit für die Absicherung von
+Verwaltungs-, Wartungs- und Fernsteuerungsschnittstellen bei Anlagen
+erneuerbarer Energien, und ab welchen Leistungsschwellen greifen diese 
+Pflichten im Einzelnen?
+In § 9 und in § 10b des Erneuerbare-Energien-Gesetzes sind Vorgaben für
+Anlagen aus erneuerbaren Energien insbesondere in Bezug auf die
+Fernsteuerbarkeit und die Anbindung an intelligente Messsysteme geregelt. Hierbei gelten in 
+Abhängigkeit der Anlagengröße sowie Vermarktungsform unterschiedliche 
+Vorgaben hinsichtlich der Fernsteuerbarkeit, der Ist-Einspeisemessung bzw. der 
+Steuerbarkeit in der Direktvermarktung. Relevante kW-Schwellwerte sind: 2, 
+2–7, 25–100, >100.
+Die §§ 22, 23, 25 des Messstellenbetriebsgesetzes (MsbG) enthalten Vorgaben 
+für die sichere Anbindung an das Smart-Meter-Gateway und dessen
+Zertifizierung. Smart-Meter-Gateways müssen demnach vor Inbetriebnahme nach den 
+Technischen Richtlinien bzw. den Common Criteria des BSI zertifiziert
+werden.
+§ 19 Absatz 2 MsbG ermächtigt das Bundesministerium für Wirtschaft und 
+Energie, im Einvernehmen mit dem Bundesministerium des Innern, durch 
+Rechtsverordnung Anforderungen an die Internetanbindung von Erzeugungs- 
+und Speicheranlagen sowie steuerbaren Verbrauchseinrichtungen festzulegen, 
+um die Verlässlichkeit der Datenverarbeitung, den Schutz vor unbefugtem
+Datenabfluss und Fremdkontrolle sicherzustellen, einschließlich der Möglichkeit, 
+unabhängige Weitverkehrsnetzverbindungen in bestimmten Fällen zu
+untersagen oder eine Anbindung ausschließlich über ein Smart-Meter-Gateway
+vorzuschreiben.
+Darüber hinaus definiert das BSI-Gesetz nach § 28 BSIG wichtige Einrichtung 
+(§ 28 Absatz 2) und besonders wichtige Einrichtungen (§ 28 Absatz 1). Zu 
+Letzterem gehören auch Betreiber kritischer Anlagen. Die BSI-
+Kritisverordnung (BSI-KritisV) legt hierzu in Anlage 1 Teil 3 die relevanten
+Schwellenwerte fest. Diese liegen für Betreiber von Energieanlagen und Betreiber digitaler 
+Energiedienste regelmäßig bei einer installierten Nettonennleistung von
+mindestens 104 MW, bei Anlagen für die Erbringung von Regelleistung bei 
+36 MW und bei Schwarzstartanlagen bei 0 MW.
+Gemäß § 5c Absatz 1 des Energiewirtschaftsgesetzes (EnWG) sind Betreiber 
+von Energieversorgungsnetzen, Betreiber von Energieanlagen und
+Energiediensten, die wichtige oder besonderes wichtige Einrichtungen nach § 28 BSIG 
+sind und an ein Energieversorgungsnetz angeschlossen sind bzw. ihren Dienst 
+an einer netzgebundenen Energieanlage erbringen, verpflichtet, den IT-
+Sicherheitskatalog der Bundesnetzagentur einzuhalten. Der IT-Sicherheitskatalog
+verpflichtet die Betreiber, einen angemessenen Schutz gegen Bedrohungen für die 
+Telekommunikationssysteme und elektronischen Datenverarbeitungssysteme zu 
+gewährleisten, die für den Betrieb der Anlagen notwendig sind.
+Die Bundesnetzagentur hat einen Entwurf für die Festlegung des neuen IT-
+Sicherheitskatalogs gemäß § 5c Absatz 2 EnWG für Betreiber von
+Energieversorgungsnetzen, Energieanlagen sowie digitalen Energiediensten erstellt, der die 
+Vorgaben für Betreiber vereinheitlicht und entsprechend der NIS2-Vorgaben 
+aktualisiert. Derzeit stimmen sich die Bundesnetzagentur und das Bundesamt 
+für Sicherheit in der Informationstechnik dazu ab, eine einvernehmliche
+Regelung zu finden. Im Anschluss ist die Konsultation der Branche geplant.
+ 5. Welche behördlichen Kontroll-, Prüf- oder Sanktionsmechanismen
+existieren seitens der Bundesnetzagentur oder des BSI, um sicherzustellen, 
+dass Betreiber von Wind- und Solarparks administrative
+Steuerungsschnittstellen nicht fahrlässig oder gar vorschriftswidrig im öffentlichen 
+Internet exponieren?
+Derzeit müssen Betreiber von Wind- und Solarparks, die kritische Anlagen im 
+Sinne der BSI-KritisV betreiben, die Einhaltung der Vorgaben des IT-
+Sicherheitskatalogs der Bundesnetzagentur per Zertifikat einer unabhängigen von der 
+Deutschen Akkreditierungsstelle GmbH (DAkkS) akkreditierten
+Zertifizierungsstellen nachweisen. Erfolgt der Nachweis nicht oder nicht fristgerecht, 
+kann die Bundesnetzagentur Zwangs- und Bußgeldverfahren gemäß den §§ 94, 
+95 EnWG gegen die Betreiber einleiten.
+Mit Geltung des überarbeiteten IT-Sicherheitskatalogs werden darüber hinaus 
+Nachweispflichten für Betreiber von besonders wichtigen Einrichtungen gelten.
+Darüber hinaus kann die Bundesnetzagentur von betroffenen Betreibern einen 
+Mängelbeseitigungsplan verlangen, § 5d Absatz 1 EnWG. Ergeben sich aus 
+dem Mängelbeseitigungsplan Sicherheitsmängel, so kann die
+Bundesnetzagentur von dem Betreiber die Beseitigung dieser Mängel innerhalb einer gesetzten 
+Frist verlangen. Der Betreiber hat der Bundesnetzagentur und den in deren
+Auftrag handelnden Personen zum Zweck der Überprüfung der Einhaltung des IT-
+Sicherheitskatalogs das Betreten der Geschäfts- und Betriebsräume während 
+der üblichen Betriebszeiten zu gestatten und auf Verlangen die in Betracht 
+kommenden Aufzeichnungen, Schriftstücke und sonstigen Unterlagen in
+geeigneter Weise vorzulegen. Er hat Auskunft zu erteilen und die erforderliche
+Unterstützung zu gewähren.
+ 6. Plant die Bundesregierung Maßnahmen, um bestehende
+Regulierungslücken bei kleineren und mittleren Erzeugungsanlagen zu schließen, die 
+formell nicht unter den Schwellenwert Kritischer Infrastrukturen 
+(KRITIS) fallen, in ihrer Summe jedoch netzrelevante
+Gesamtkapazitäten steuern (bitte ausführen)?
+Mit dem aktuell in Überarbeitung befindlichen IT Sicherheitskatalog werden 
+Cybersicherheitsvorgaben zum Schutz vor Hacking auch auf Betreiber von
+digitalen Energiediensten ausgeweitet. Unter die digitalen Energiedienstleister 
+fallen grundsätzlich auch Hersteller von vernetzten Komponenten/Software, die 
+etwa über eine Cloud-Anbindung die Möglichkeit einer zentralisierten
+Steuerung von Energieanlagen haben. Die Bundesregierung prüft darüber hinaus
+derzeit Optionen, um Risiken durch Komponenten von nicht vertrauenswürdigen 
+Herstellern auch im Bereich kleinerer Energieanlagen zu begegnen. Die
+Gespräche innerhalb der Bundesregierung sind dazu noch nicht abgeschlossen.
+ 7. Welche Erkenntnisse liegen der Bundesregierung über die Hersteller, 
+Fabrikate und Herkunftsländer (insbesondere der Volksrepublik China) 
+der in deutschen Wind- und Solarparks verbauten Wechselrichter,
+Fernwirkeinheiten (RTU), SCADA-Systeme und Speichersteuerungen vor 
+(bitte ausführen und auflisten)?
+Der Bundesregierung liegen keine Informationen zu den verbauten Fabrikaten 
+vor. Die Bundesregierung schätzt jedoch den Marktanteil chinesischer
+Hersteller bei PV-Wechselrichtern in Europa auf etwa 70 bis 80 Prozent. Im Übrigen 
+wird auf die Antwort der Bundesregierung auf die Kleine Anfrage der Fraktion 
+BÜNDNIS 90/DIE GRÜNEN auf Bundestagsdrucksache 21/6433 verwiesen.
+ 8. Sieht die Bundesregierung ein abstraktes oder konkretes
+Sicherheitsrisiko darin, dass Komponenten aus Drittstaaten über integrierte
+Mobilfunkoder Cloud-Schnittstellen durch ausländische Akteure manipuliert oder 
+aus der Ferne abgeschaltet werden könnten, und wenn ja, wie wird dieses 
+Risiko operativ überwacht (bitte ausführen)?
+Generell gilt, dass kein IT-System absolut ohne Sicherheitsrisiken betrieben 
+werden kann. Dies gilt erst recht für mit dem Internet verbundene Geräte (egal 
+über welche Schnittstellen / oder über Cloud-Dienste). Soweit die betroffenen 
+Systeme als kritische Anlagen nach dem BSIG einzuordnen sind, greifen die 
+einschlägigen Sicherheitsanforderungen des BSIG, welche u. a. auch
+Meldepflichten zu Sicherheitsvorfällen umfassen.
+Ein koordinierter Zugriff auf große Mengen gleichartiger, zentral
+administrierbarer Anlagen kann die Stabilität der Stromversorgung beeinträchtigen. Vor
+diesem Hintergrund werden derzeit durch die zuständigen Aufsichtsbehörden 
+Handlungsoptionen geprüft.
+Die Bundesregierung und seine Sicherheitsbehörden bewerten das
+Sicherheitsrisiko einer Manipulation oder Fernabschaltung von Komponenten aus
+Drittstaaten als abstrakt. Aktivitäten ausländischer Nachrichtendienste, wie etwa 
+Angriffe gegen OT-Systeme, sind Gegenstand der sicherheitsbehördlichen
+Aufklärungsarbeit. Eine technische Überwachung von Energieerzeugungsanlagen 
+findet durch die Sicherheitsbehörden nicht statt.
+ 9. Prüft die Bundesregierung die Einführung verbindlicher
+Zertifizierungsstandards oder den Ausschluss nicht vertrauenswürdiger Hersteller bei 
+kritischen IT- und Steuerungskomponenten für Anlagen erneuerbarer 
+Energien (bitte ausführen)?
+Derzeit besteht keine generelle Komponenten-bezogene IT-Sicherheits
+Zertifizierungspflicht für Steuerungskomponenten in für Anlagen Erneuerbarer
+Energien. Zu möglichen Prüfungen nach § 41 BSIG:
+Die Bundesnetzagentur hat am 25. Juni 2025 im Einvernehmen mit dem
+Bundesamt für Sicherheit in der Informationstechnik per Festlegung kritische
+Funktionen für den Betrieb von Energieversorgungsnetzen und Energieanlagen
+bestimmt (Festlegung kritischer Funktionen) und im Amtsblatt 12/2025
+veröffentlicht.
+Die Festlegung kritischer Funktionen wirkt in zwei Stufen:
+Mit Wirkung zum 25. Dezember 2025 werden für die
+Übertragungsnetzbetreiber (ÜNB) die Funktionen der Netz- und Systemsteuerung (Steuerung,
+Leittechnik und Netzschutz) von Hochspannungs-Gleichstrom-Übertragungs-
+(HGÜ)-Verbindungen sowie für die Betreiber von Offshore-
+Windenergieanlagen alle im Katalog kritischer Funktionen genannten als kritische Funktionen 
+festgelegt.
+Mit Wirkung zum 6. Dezember 2025, d. h. ab dem Zeitpunkt des Wegfalls der 
+Anzeigepflicht nach § 9b Absatz 1 Satz 1 BSIG in der Fassung vom 28. Mai 
+2021, werden die im Katalog kritischer Funktionen genannten Funktionen für 
+Betreiber von Energieversorgungsnetzen und von Energieanlagen, die durch 
+Rechtsverordnung als Kritische Infrastruktur bestimmt wurden, als kritische 
+Funktionen bestimmt.
+Seit dem Inkrafttreten des NIS-2-Umsetzungsgesetzes kann das
+Bundesministerium des Innern im Einvernehmen mit dem Bundesministerium für Wirtschaft 
+und Energie den Einsatz dieser kritischen Komponenten auf dieser Basis gemäß 
+§ 41 BSIG untersagen, soweit die gesetzlichen Voraussetzungen dazu
+vorliegen.
+10. Wie viele Cyberangriffe, unbefugte Fernzugriffe oder gravierende
+Sicherheitsvorfälle auf Wind- und Solarparks beziehungsweise deren
+Betreibergesellschaften wurden seit 2022 beim BSI oder bei weiteren
+Sicherheitsbehörden des Bundes registriert (bitte nach Jahren,
+Energieträger und Art des Vorfalls aufschlüsseln)?
+Der Bundesregierung und seinen Sicherheitsbehörden sind aufgeschlüsselt nach 
+Zahlen folgende gravierende Sicherheitsvorfälle aus der Branche „Elektrizität“ 
+des Energiesektors bekannt. Explizite Zahlen zu Wind- und Solarparks sowie 
+deren Betreibergesellschaften liegen nicht vor.
+Jahr Vorfälle
+2022 57
+2023 68
+2024 136
+2025 107
+2026 142
+Der Bundesregierung und seinen Sicherheitsbehörden ist darüber hinaus
+bekannt, dass seit Juli 2024 sogenannte pro-russische Hacktivistengruppierungen 
+Cyberangriffe auf schlecht gesicherte OT-Systeme in beispielsweise kleinen 
+Wasserkraftanlagen für sich reklamieren. Diese teils tatsächlich, teils
+vorgeblichen Angriffe erzielen bislang vor allem im Informationsraum eine intendierte 
+Wirkung durch eine in erster Linie propagandistische Nutzung.
+11. Welche konkreten Erkenntnisse besitzt die Bundesregierung über
+erfolgreiche Sabotageversuche oder Ransomware-Angriffe auf deutsche
+Anlagenbetreiber oder deren Zulieferer (wie beispielsweise
+Fernwartungsdienstleister oder Satellitenkommunikationssysteme) seit 2022, und zu 
+welchen Schäden inklusive eines Datenabflusses ist es dabei im
+Einzelnen gegebenenfalls gekommen?
+In den vergangenen Jahren kam es auch in der Branche Elektrizität, zu denen 
+die Wind- und Solarparks gehören, zu erfolgreichen Ransomware Angriffen 
+und Sabotage.
+Die entstandenen Schäden sind stark einzelfallabhängig. Allgemein kam es zu 
+Abflüssen von Daten, Kontrollverlust über die eigenen IT-Systeme,
+Veröffentlichung von Geschäftsgeheimnissen oder personenbezogenen Daten im Zuge 
+abgeflossener Daten, Imageverlusten und nicht konkret betitelten finanziellen 
+Schäden.
+Darüber hinaus kam es zu Beginn des völkerrechtswidrigen russischen
+Angriffskriegs gegen die Ukraine infolge eines Cybersabotageangriffs auf das
+Satellitenkommunikationssystem Viasat zu einer mittelbaren Betroffenheit in 
+Deutschland. Im Rahmen eines Spill-over-Effekts war u. a. die Fernwartung 
+von Windkraftanlagen betroffen. Dieser Umstand hatte damals jedoch keine 
+Auswirkungen auf die Versorgungssicherheit in Deutschland.
+12. Sind der Bundesregierung Fälle bekannt, bei denen es infolge von IT-
+Sicherheitsvorfällen an Anlagen erneuerbarer Energien zu tatsächlichen 
+Einspeiseunterbrechungen, Netzinstabilitäten oder Fehlschaltungen kam 
+(bitte ausführen)?
+Der Bundesregierung sind keine Fälle im Sinne der Fragestellung bekannt.
+13. Welche Anforderungen stellt die Bundesregierung an die Notfall- und 
+Schwarzstartkonzepte der Übertragungs- und Verteilnetzbetreiber für den 
+Fall, dass eine erhebliche Anzahl dezentraler Erzeugungsanlagen durch 
+einen koordinierten Cyberangriff zeitgleich vom Netz getrennt oder
+unkontrolliert hochgefahren wird?
+Für den Netz- und Versorgungswiederaufbau nach einem großflächigen 
+Schwarzfall gibt es verschiedene Vorgaben, u. a. in der Verordnung (EU) 
+2017/2196 zur Festlegung eines Netzkodex über den Notzustand und den
+Netzwiederaufbau des Übertragungsnetzes. Darauf basierend gibt es auf nationaler 
+Ebene in Deutschland den Netzwiederaufbauplan der vier
+Übertragungsnetzbetreiber. Dieser enthält auch Vorgaben für die Verteilnetzbetreiber. Darüber
+hinaus finden sich Vorgaben zum Netz- und Versorgungswiederaufbau im VDE 
+FNN-Hinweis zum Netz- und Versorgungswiederaufbau. Die Netzbetreiber 
+werden von der Bundesnetzagentur als zuständige Regulierungsbehörde
+überwacht.
+14. In welchem Umfang sind Betreiber von Windparks und Solaranlagen 
+verpflichtet, autarke Notabschaltmechanismen und manuelle
+Steuerungsfähigkeiten vorzuhalten, die im Falle eines Cyberangriffs unabhängig 
+von Internet- und Cloud-Verbindungen vor Ort bedient werden könnten 
+(bitte ausführen)?
+IT-Sicherheitskatalog zertifizierte Betreiber haben Notfall- und
+Krisenhandbücher als Teil ihres ISMS, in denen die konkreten Rückfallmechanismen
+beschrieben sind, z. B. manuelle Vor-Ort-Schaltung von Anlagen durch
+ortsansässige Fachbetriebe und Entstörungsdienstleister. Pauschale Vorgaben für alle
+Betreiber existieren außerhalb der normgerechten Umsetzung (ISO27001) nicht.
+15. Welche behördlichen Vorgaben existieren für den Einsatz und die
+Überwachung von Standard-Zugangsdaten, und wie will die Bundesregierung 
+das fortgesetzte Inverkehrbringen von Anlagen mit unsicheren
+Werkseinstellungen unterbinden?
+Das BSI empfiehlt Zugangsdaten wie Passwörter anlassbezogen zu ändern und 
+sichere Passwörter sowie bei Möglichkeit MFA einzusetzen. Außerdem spricht 
+sich das BSI bei Softwareentwicklung für das Prinzip von Security by Design 
+bzw. Security by Default aus. Für Betreiber kritischer Anlagen fordert das BSI 
+darüber hinaus einen risikoorientierten Ansatz, durch den Betreiber bezogen 
+auf ihre erbrachte Dienstleistung angemessene Maßnahmen zur Absicherung 
+ableiten müssen.
+Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
+Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
+ISSN 0722-8333
