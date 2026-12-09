@@ -23,8 +23,8 @@ jedoch Anlass, die entsprechenden Schutzmechanismen innerhalb der
 Bundesverwaltung zu untersuchen (www.berlin.de/cyberangriff/informationen-fuer-buerg
 erinnen-und-buerger/).
 Das IT-Grundschutz-Kompendium des Bundesamtes für Sicherheit in der
-Informationstechnik behandelt das Identitäts- und Berechtigungsmanagement als 
-eigenen Baustein. Ziel ist danach, den Zugriff auf diejenigen IT-Ressourcen 
+Informationstechnik (BSI) behandelt das Identitäts- und Berechtigungsmanagement 
+als eigenen Baustein. Ziel ist danach, den Zugriff auf diejenigen IT-Ressourcen 
 und Informationen zu beschränken, die für die jeweilige Tätigkeit benötigt
 werden und für die eine Autorisierung vorliegt. Hierzu gehören Prozesse zur
 Vergabe, Änderung, Kontrolle und zum Entzug von Berechtigungen. Damit wird 
@@ -34,7 +34,7 @@ ompendium/IT_Grundschutz_Kompendium_Edition2023.pdf?__blob=publicati
 onFile&v=4).
 Das im Juli 2026 beschlossene Programm „CyberGovSecure“ enthält für den 
 Bereich „Daten- und Zugriffsschutz“ ausdrücklich die Verschlüsselung, ein 
-zentrales Identity and Access Management sowie die zentrale Bereitstellung 
+zentrales Identity-and-Access-Management sowie die zentrale Bereitstellung 
 einer Lösung für Mehrfaktorauthentisierung. Daneben sollen einheitliche
 Sicherheitsrichtlinien für Clients, Server und Active Directory die Möglichkeit 
 lateraler Bewegungen eines Angreifers begrenzen. Für die einzelnen
@@ -42,14 +42,12 @@ Maßnahmen soll die Koordinatorin oder der Koordinator der Bundesregierung für
 Informationssicherheit im Benehmen mit den Ressorts Zielwerte festlegen 
 (https://bmds.bund.de/aktuelles/pressemitteilungen/detail/digitale-wehrhaftigke
 it-des-staates-staerken).
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
-Nach § 43 des BSI-Gesetzes trägt die jeweilige Einrichtungsleitung die
+Nach § 43 des BSI-Gesetzes (BSIG) trägt die jeweilige Einrichtungsleitung die 
 Verantwortung dafür, die Voraussetzungen zur Gewährleistung der
-Informationssicherheit zu schaffen. Nach § 45 haben die Informationssicherheitsbeauftragten 
-der Einrichtungen ein Informationssicherheitskonzept zu erstellen, das
-mindestens die Vorgaben des Bundesamtes erfüllt; sie wirken auf dessen operative 
-Umsetzung hin und kontrollieren diese.
+Informationssicherheit zu schaffen. Nach § 45 BSIG haben die
+Informationssicherheitsbeauftragten der Einrichtungen ein Informationssicherheitskonzept zu erstellen, 
+das mindestens die Vorgaben des Bundesamtes erfüllt; sie wirken auf dessen 
+operative Umsetzung hin und kontrollieren diese.
 Von besonderer Bedeutung sind privilegierte Konten. Mit administrativen 
 Rechten lassen sich Konfigurationen ändern, weitere Benutzerkonten anlegen 
 oder Zugriffsrechte erweitern. Eine Sicherheitsarchitektur muss deshalb neben 
@@ -64,27 +62,28 @@ können nach der Kompromittierung eines Systems den Zugriff auf weitere
 Ressourcen ermöglichen. Für die parlamentarische Kontrolle ist deshalb relevant, 
 ob der Bund über technische oder organisatorische Verfahren verfügt, solche 
 Ablagen systematisch zu erkennen und zu beseitigen.
-Die Bundesregierung hat in Bundestagsdrucksache 21/7929 bereits allgemein 
-erklärt, Zero-Trust-Ansätze würden ergänzend in Regierungsnetzen eingesetzt. 
-Die Antwort lässt jedoch offen, in welchem Umfang konkrete
-identitätsbezogene Schutzmaßnahmen bereits flächendeckend umgesetzt sind und welche
-verbindlichen Zielwerte hierfür bestehen.
+Die Bundesregierung hat in ihrer Antwort auf die Kleine Anfrage auf
+Bundestagsdrucksache 21/7929 bereits allgemein erklärt, Zero-Trust-Ansätze würden 
+ergänzend in Regierungsnetzen eingesetzt. Die Antwort lässt jedoch offen, in 
+welchem Umfang konkrete identitätsbezogene Schutzmaßnahmen bereits
+flächendeckend umgesetzt sind und welche verbindlichen Zielwerte hierfür
+bestehen.
 Wir fragen die Bundesregierung:
  1. Welche quantifizierten Zielwerte und Umsetzungsfristen wurden im
 Rahmen von „CyberGovSecure“ für ein zentrales Identitäts- und
 Berechtigungsmanagement sowie für die zentrale Bereitstellung einer
 Mehrfaktorauthentisierung in der Bundesverwaltung festgelegt?
  2. Bei welchem Anteil der Einrichtungen der Bundesverwaltung ist
-Mehrfaktorauthentisierung mit Stand 30. September 2026 für sämtliche extern 
-erreichbaren administrativen Zugänge und für sämtliche privilegierten 
-Fernzugriffe technisch verpflichtend umgesetzt?
+Mehrfaktorauthentisierung mit Stand vom 30. September 2026 für sämtliche 
+extern erreichbaren administrativen Zugänge und für sämtliche
+privilegierten Fernzugriffe technisch verpflichtend umgesetzt?
  3. In wie vielen Einrichtungen bestehen für die in Frage 2 genannten
 Zugänge noch Ausnahmen von einer verpflichtenden
 Mehrfaktorauthentisierung, auf welchen Kategorien technischer oder organisatorischer Gründe 
 beruhen diese Ausnahmen, und bis wann sollen sie jeweils entfallen?
  4. Bei welchem Anteil der Einrichtungen der Bundesverwaltung sind
 gewöhnliche Benutzerkonten und administrative Konten technisch getrennt, 
-so dass dauerhaftes Arbeiten mit privilegierten Rechten vermieden wird?
+sodass dauerhaftes Arbeiten mit privilegierten Rechten vermieden wird?
  5. In welchem Umfang werden für privilegierte Zugänge in der
 Bundesverwaltung Lösungen eingesetzt, die Administrationsrechte bedarfsbezogen, 
 zeitlich begrenzt und protokolliert bereitstellen, und welchen Zielwert
@@ -94,8 +93,6 @@ Benutzer- und Administrationsberechtigungen, und bei wie vielen
 Einrichtungen wurden im Rahmen der jüngsten Basisdatenerhebung Defizite 
 beim zeitgerechten Entzug nicht mehr erforderlicher Berechtigungen
 festgestellt?
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
  7. Welche technischen oder organisatorischen Verfahren bestehen in der 
 Bundesverwaltung, um ungeschützt in Dokumenten, Skripten,
 Konfigurationsdateien oder vergleichbaren Ablagen gespeicherte Passwörter, 
@@ -117,10 +114,6 @@ nicht fristgerecht überprüfter Zugriffsrechte zu erfassen, und welche
 aggregierten Ausgangswerte liegen ihr hierzu für 2026 vor?
 Berlin, den 25. November 2026
 Dr. Alice Weidel, Tino Chrupalla und Fraktion
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
 Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
 Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
 ISSN 0722-8333
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.

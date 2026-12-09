@@ -1,0 +1,164 @@
+Deutscher Bundestag Drucksache 21/9587
+21. Wahlperiode 08.12.2026
+Kleine Anfrage
+der Abgeordneten Enrico Komning, Dr. Malte Kaufmann, Uwe Schulz, Bernd 
+Schattner und der Fraktion der AfD
+Regulatorische Ursachen der Chipkrise
+Die deutsche Automobilindustrie sieht sich mit einer neuen, gravierenden 
+Halbleiterkrise konfrontiert, die zu drastischen Kostensteigerungen bei
+Vorprodukten wie Wafern, Fotolacken, Reinstchemikalien sowie bei Endprodukten 
+wie NOR‑Flash- und NAND-Speichern zu Lieferzeiten von bis zu einem
+halben Jahr führt (www.merkur.de/wirtschaft/wegen-ki-boom-der-autobranche-dr
+oht-die-nachste-chipkrise-94572824.html). Aus Sicht der Fragesteller bleibt ein 
+entscheidender struktureller Treiber für die Krise im Schatten der Debatte: die 
+zunehmende staatliche Regulierung.
+Über das unmittelbar geltende harmonisierte europäische
+Typgenehmigungsrecht – insbesondere die EU-Verordnungen 2018/858 und 2019/2144 (General 
+Safety Regulation II/GSR II) –, das in Deutschland mit Hilfe der Fahrzeug-
+Genehmigungs-und-Marktüberwachungs-Verordnung (FGMV) und noch
+teilweise der EG-Fahrzeuggenehmigungsverordnung (EGFGV) umgesetzt wird, 
+wurden in den vergangenen Jahren zahlreiche Assistenz- und
+Sicherheitssysteme mit hoher Rechenleistung gesetzlich verpflichtend vorgeschrieben. Systeme 
+wie der intelligente Geschwindigkeitsassistent (ISA), Unfalldatenspeicher 
+(EDR), Notbrems- und Spurhalteassistenten oder erweiterte Systeme zur
+Überwachung der Ablenkung des Fahrers lassen sich technologisch ausschließlich 
+über komplexe elektronische Steuergeräte, Sensoriken und
+Halbleiterarchitekturen realisieren.
+Durch diese Regulierungskaskade wurde der Bedarf an Mikrochips pro
+Fahrzeug drastisch in die Höhe getrieben. Da jedoch auf Europa nur rund 8 Prozent 
+des gesamten weltweiten Halbleitermarktes entfallen und rund 68 Prozent der 
+Halbleiterimporte der EU-Staaten von außerhalb der EU stammen (www.wirtsc
+haftsdienst.eu/inhalt/jahr/2026/heft/1/beitrag/wie-abhaengig-sind-deutschland-u
+nd-die-eu-von-chipimporten.html), hat die regulatorische Praxis der EU und 
+der Bundesrepublik Deutschland aus Sicht der Fragesteller eine künstliche
+Importabhängigkeit geschaffen. Es besteht in ihren Augen die Gefahr, dass eine 
+europäische Schlüsselindustrie somit per Gesetz in eine geopolitische und
+logistische Sackgasse manövriert wird, in der die physische Verfügbarkeit
+zwingend vorgeschriebener Bauteile zum existentiellen Risiko wird.
+Wir fragen die Bundesregierung:
+ 1. Wie hat sich nach Kenntnis (oder Schätzung) der Bundesregierung die 
+durchschnittliche Anzahl verbauter Halbleiterbauelemente pro in
+Deutschland neu zugelassenem Pkw (differenziert nach Verbrennungsmotoren und 
+Elektrofahrzeugen) seit dem Jahr 2015 entwickelt?
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+ 2. Wie hat sich nach Kenntnis (oder Schätzung) der Bundesregierung die 
+durchschnittliche Anzahl der integrierten Schaltkreise (Mikrochips) pro in 
+Deutschland neu zugelassenem Pkw (differenziert nach
+Verbrennungsmotoren und Elektrofahrzeugen) seit dem Jahr 2015 entwickelt?
+ 3. Wie hat sich nach Kenntnis der Bundesregierung die durchschnittliche 
+Anzahl der durch europäische oder nationale Regulierung
+vorgeschriebenen Halbleiterbauelemente pro in Deutschland neu zugelassenem Pkw 
+(differenziert nach Verbrennungsmotoren und Elektrofahrzeugen) seit dem 
+Jahr 2015 entwickelt?
+ 4. Wie hat sich nach Kenntnis der Bundesregierung die durchschnittliche 
+Anzahl der durch europäische oder nationale Regulierung
+vorgeschriebenen integrierten Schaltkreise (Mikrochips) pro in Deutschland neu
+zugelassenem Pkw (differenziert nach Verbrennungsmotoren und
+Elektrofahrzeugen) seit dem Jahr 2015 entwickelt?
+ 5. In welchen konkreten Gesetzen, Verordnungen oder technischen
+Richtlinien des Bundes (z. B. im Rahmen der Straßenverkehrs-Zulassungs-
+Ordnung – StVZO, des Energiewirtschaftsgesetzes, des Mess- und
+Eichrechts, des Messstellenbetriebsgesetzes oder bei Vorgaben des
+Bundesamtes für Sicherheit in der Informationstechnik – BSI) gehen nationale 
+Anforderungen an elektronische Systeme, Steuergeräte, Sensorik oder 
+Kommunikationsschnittstellen in Kraftfahrzeugen und der dazugehörigen 
+Ladeinfrastruktur nach Kenntnis der Bundesregierung über die
+zwingenden Mindestanforderungen des Rechts der Europäischen Union hinaus 
+(sogenanntes Gold-Plating)?
+a) Aus welchen Gründen werden, vor dem Hintergrund der von der
+Bundesregierung angestrebten Vermeidung von Übererfüllung, nach
+Einschätzung der Bundesregierung diese EU-rechtlichen
+Mindestanforderungen übererfüllt?
+b) In welchem Umfang führt diese Übererfüllung nach Einschätzung der 
+Bundesregierung zu einem zusätzlichen Bedarf an
+Halbleiterbauelementen und integrierten Schaltkreisen?
+c) Erwägt die Bundesregierung angesichts der wiederholten
+„Chipkrisen“, Initiativen, um die Übererfüllung regulatorischer Vorgaben im 
+Bereich der Autoindustrie zurückzufahren, und wenn ja, welche?
+ 6. Welche konkreten technischen Ausstattungs- oder Nachrüstpflichten für 
+Fahrzeuge (Pkw, Nutzfahrzeuge und Busse) und die Ladeinfrastruktur 
+wurden seit dem Jahr 2015 nach Kenntnis der Bundesregierung auf
+nationaler Ebene eingeführt oder verschärft, die den Einbau zusätzlicher
+halbleiterbasierter Elektronik erfordern, ohne dass hierfür eine unmittelbare 
+Verpflichtung durch EU-Verordnungen oder über EU-Richtlinien bestand 
+(bitte unter Angabe der jeweiligen Rechtsgrundlage und des geschätzten 
+Mehrbedarfs an elektronischen Komponenten auflisten)?
+ 7. Wie hoch ist nach Kenntnis der Bundesregierung der durchschnittliche 
+Anteil (in Prozent) an Halbleiterkomponenten in einem in Deutschland 
+neu zugelassenen Pkw, der allein durch verbindliche gesetzliche Vorgaben 
+der Europäischen Union und des Bundes (wie etwa General Safety
+Regulation II) erforderlich wird?
+a) Wie unterscheidet sich dieser regulatorisch bedingte Bedarf nach 
+Kenntnis der Bundesregierung nach Fahrzeugsegmenten
+(insbesondere Klein- und Kompaktwagen im Vergleich zu SUVs und
+Oberklassefahrzeugen) sowie nach Antriebsarten (Verbrennungsmotor vs.
+Elektrofahrzeug)?
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+b) Wie unterscheidet sich der Kostenanteil dieses regulatorisch bedingten 
+Bedarfs an den Gesamtkosten eines PKW zwischen den einzelnen 
+Fahrzeugsegmenten (insbesondere Kleinst- und Kleinwagen im
+Vergleich zu SUVs und Oberklassefahrzeugen) sowie nach Antriebsarten 
+(Verbrennungsmotor vs. Elektrofahrzeug)?“
+ 8. Welche Erkenntnisse liegen der Bundesregierung gegebenenfalls darüber 
+vor, inwieweit sich regulatorisch bedingte Anforderungen an sicherheits- 
+und software-relevante Halbleiterkomponenten in Neufahrzeugen jeweils 
+zwischen dem chinesischen und dem US-amerikanischen Markt einerseits 
+und dem europäischen Markt andererseits unterscheiden?
+ 9. Welche konkreten technischen Anpassungen oder Nachrüstungen sind 
+nach Kenntnis der Bundesregierung (insbesondere des Kraftfahrt-
+Bundesamtes) regelmäßig erforderlich, damit in China für den dortigen 
+Heimatmarkt entwickelte Fahrzeuge eine Typgenehmigung für den
+europäischen Markt erhalten?
+10. Wie viele Rückrufe, Nachrüstungsanordnungen oder Beanstandungen im 
+Rahmen der Marktüberwachung gab es durch das Kraftfahrt-Bundesamt 
+seit 2015 bei Fahrzeugen chinesischer Hersteller, und welche technischen 
+Bereiche (z. B. Software, Assistenzsysteme, Cybersicherheit) waren
+hiervon hauptsächlich betroffen?
+11. Erkennt die Bundesregierung Auswirkungen des Europäischen Chip-
+Gesetzes (Verordnung (EU) 2023/1781) auf die Versorgungssicherheit der 
+deutschen Automobil- und Zulieferindustrie – insbesondere im Bereich
+älterer Strukturgrößen („Mature Nodes“), von Mikrocontrollern,
+Leistungshalbleitern und Kfz-Speicherchips?
+a) Wenn ja, welche?
+b) Wenn ja, welche konkreten Fördervorhaben in Deutschland
+(einschließlich IPCEI Mikroelektronik und Kommunikationstechnologie) 
+adressieren gezielt diesen Bedarf (bitte begründen)?
+12. Welchen zusätzlichen Bedarf an Halbleiterkomponenten, Kryptografie-
+Hardware und elektronischen Steuergeräten löst nach Einschätzung der 
+Bundesregierung die kumulative Anwendung neuerer EU-Rechtsakte – 
+insbesondere des Cyber Resilience Act (Verordnung (EU) 2024/2847), des 
+Data Act (Verordnung (EU) 2023/2854) sowie der Verordnung über den 
+Aufbau der Infrastruktur für alternative Kraftstoffe (AFIR, Verordnung 
+(EU) 2023/1804) – bei Fahrzeugen und Ladeinfrastruktur aus und welche 
+neuen Rahmenbedingungen setzt die Bundesregierung um, diesen zu
+decken?
+13. Setzt sich die Bundesregierung auf Ebene der Europäischen Union –
+insbesondere im Rahmen der Überprüfungs- und Berichtspflichten zur
+Verordnung (EU) 2019/2144, der Verordnung (EU) 2024/1257 (Euro 7) sowie 
+laufender EU-Initiativen zum Bürokratieabbau – für eine Verschiebung, 
+Vereinfachung oder Rücknahme einzelner verpflichtender Assistenz-, 
+Sensorik- oder Cybersicherheitsvorgaben ein?
+a) Wenn nein, warum nicht?
+b) Wenn ja, wie und für welche konkreten Vorschriften (bitte
+begründen)?
+14. Stehen nach Kenntnis der Bundesregierung Vorgaben des EU-Beihilfe- 
+und Kartellrechts einer staatlich geförderten oder branchenübergreifend 
+koordinierten Bevorratung sicherheitskritischer Kfz-Halbleiter sowie einer 
+gezielten Unterstützung mittelständischer Automobilzulieferer bei der 
+Umstellung auf europäische Halbleiterquellen entgegen?
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+a) Wenn ja, welche?
+b) Wenn ja, setzt sich die Bundesregierung gegenüber der Europäischen 
+Kommission für entsprechende Ausnahmen oder Anpassungen ein, 
+welche Maßnahmen ergreift sie zu diesem Zweck gegebenenfalls und 
+wie begründet sie gegebenenfalls, wenn sie sich nicht dafür einsetzt?
+Berlin, den 3. Dezember 2026
+Dr. Alice Weidel, Tino Chrupalla und Fraktion
+Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
+Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
+ISSN 0722-8333
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.

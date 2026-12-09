@@ -1,0 +1,558 @@
+Deutscher Bundestag Drucksache 21/9586
+21. Wahlperiode 07.12.2026
+Große Anfrage
+der Abgeordneten Ruben Rupp, Robin Jünger, Alexander Arpaschi, Sebastian 
+Maack, Tobias Ebenberger, Lars Haise, Edgar Naujok, Steffen Janich, Dr. Michael 
+Kaufmann, Thomas Ladzinski, Beatrix von Storch, Micha Fehre, Peter Bohnhof, 
+Ronald Gläser, Dr. Malte Kaufmann, René Springer, Gerrit Huy, Ulrike Schielke-
+Ziesing, Lukas Rehm, Robert Teske, Hans-Jürgen Goßner, Thomas Stephan, 
+Carsten Becker, Arne Raue und der Fraktion der AfD
+Hindernisse auf dem Weg zur digitalen Souveränität – Zu bestehenden 
+Abhängigkeiten deutscher Unternehmen, Behörden und Bürger von der Software 
+und Hardware US-amerikanischer Anbieter
+Im Zeitalter der Digitalisierung und der Künstlichen Intelligenz ist es für die 
+Gesellschaft erstrebenswert, die in verschiedenen Systemen wie der Politik, der 
+Wirtschaft, der Wissenschaft, dem Recht und der Kultur erzeugten und
+verarbeiteten Daten zu schützen und technologieoffen zu nutzen, ohne von
+ausländischen Mächten abhängig zu sein. In einer Zeit geopolitischer Spannungen – 
+von der US-Handelspolitik über die Kriege im Nahen Osten bis zum Streit um 
+unverzichtbare Rohstoffe der Datenindustrie – ist dies für Deutschland
+essenziell. Für das selbstbestimmte Agieren in einer datengetriebenen Welt scheint aus 
+Sicht der Fragesteller der Begriff der digitalen Souveränität gut zu passen. 
+Seine Kehrseite ist gleichsam eine digitale Abhängigkeit von Hardware und 
+Software ausländischer Anbieter, die mit dem Risiko des Kontrollverlustes im 
+Konfliktfall einhergeht.
+In Deutschland importieren nach Angaben des Branchenverbands Bitkom rund 
+95 Prozent der Unternehmen digitale Technologien (www.bitkom.org/Presse/Pr
+esseinformation/Souveraenitaet-Abhaengigkeit-Digitalimporten-waechst).  
+Laut BSI-Lagebericht 2025 sind digitale Dienste vielfältig auf US-
+Betriebssysteme, Cloud-Dienste und Hardware angewiesen (medien.bsi.bun
+d.de/lagebericht/de/digitale-souveraenitaet/). DAX-Konzerne greifen auf 
+Cloudlösungen von Amazon oder Google zurück, während Bürger privat 
+Gmail, Google Drive oder Microsoft 365 verwenden. Eine adesso Studie von 
+2025 schätzt den Reifegrad der digitalen Souveränität in Deutschland auf nur 
+66 Prozent, mit starker Abhängigkeit bei Cloud und Software (www.adesso.de/
+de/news/presse/erster-index-digitale-souveraenitaet-von-adesso-zeigt-vier-von-
+fuenf-unternehmen-ohne-strategie.jsp, siehe auch www.bitkom.org/sites/main/f
+iles/2025-02/2025-bitkom-studienbericht-digitale-souveraenitaet.pdf).
+Der US-CLOUD-Act (vgl. www.justice.gov/criminal/cloud-act-resources) 
+erlaubt US-Behörden unter bestimmten Voraussetzungen den Zugriff auf
+gespeicherte Daten von Hyperscalern, die ihren Stammsitz in den USA haben, 
+egal, wo deren Server stehen und wo deren Kunden siedeln. Dabei existieren 
+im Cloudbereich deutsche Optionen, ohne sich den Risiken des US-Cloud-Acts 
+auszusetzen (european-alternatives.eu/alternative-to/aws-amazon-web-
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+services). Auch für Alltagsanwendungen gibt es Alternativen zu den
+dominanten US-Services: Ubuntu statt Windows, LibreOffice statt Office, Nextcloud 
+statt Drive/Teams oder Thunderbird statt Outlook.
+Auf der Webseite des Bundesministeriums für Digitales und
+Staatsmodernisierung (BMDS) gilt „Digitale Souveränität“ als eines der wichtigen Themen (vgl. 
+www.bmds.bund.de/themen/digitale-souveraenitaet). An einer Stelle wird unter 
+digitaler Souveränität in der Wirtschaft verstanden, „dass wir die Spielregeln 
+der Zukunft technologisch und wirtschaftlich mitgestalten. Es geht nicht um 
+Abschottung, sondern um eigene Stärke“ (www.bmds.bund.de/themen/
+digitalesouveraenitaet/digitale-souveraenitaet-in-der-wirtschaft). An anderer Stelle 
+werden unter digitaler Souveränität in der Verwaltung „die Fähigkeiten und 
+Möglichkeiten von Individuen und Institutionen, ihre Rolle(n) in der digitalen 
+Welt selbstständig, selbstbestimmt und sicher ausüben zu können (www.bmds.
+bund.de/themen/digitale-souveraenitaet/digitale-souveraenitaet-in-der-oeffentli
+chen-verwaltung)“, verstanden.
+Die Fragesteller sind der Auffassung, dass, wer von digitaler Souveränität
+sprechen möchte, zu bestehenden digitalen Abhängigkeiten bei Hardware- und 
+Softwarelösungen nicht schweigen darf. Sie attestieren dabei, dass die
+Bundesregierung sich nicht nur um ein Problembewusstsein bemüht, sondern auch 
+konkrete Verbesserungen der Lage anstrebt. Allerdings muss sie diesbezüglich 
+schmerzhafte Rückschläge verkraften: So wollte die Bundesregierung einen 
+Auftrag für eine souveräne Cloudlösung an die deutschen Unternehmen SAP 
+und Deutsche Telekom vergeben. Ein Konsortium um den US-Konzern Google 
+hat nun gegen die Entscheidung der Bundesregierung Beschwerde eingelegt, 
+womit das Vergabeverfahren verzögert wird (vgl. „Google grätscht Wildberger 
+dazwischen“, in: FAZ, 28. April 2026, Seite 15).
+Das Ziel der vorliegenden Initiative ist es, möglichst viele Informationen zu
+bestehenden digitalen Abhängigkeiten deutscher Behörden, Unternehmen und 
+Bürger von den Software- und Hardwarelösungen US-amerikanischer Anbieter 
+zu erhalten. Auf Grundlage der nachgefragten Informationen können in den 
+nächsten Schritten Maßnahmen zur Verringerung vorhandener Abhängigkeiten 
+erfolgen, in Richtung echter digitaler Souveränität.
+Wir fragen die Bundesregierung:
+ 1. Wie hoch ist nach Kenntnis der Bundesregierung der Marktanteil US-
+amerikanischer Cloud-Anbieter, wie beispielsweise Amazon Web
+Services, Microsoft Azure und Google Cloud in Deutschland (bitte nach 
+Wirtschaftssektoren und Anwendungsbereichen aufschlüsseln)?
+ 2. In welchem Umfang nutzen Bundesministerien, nachgeordnete Behörden, 
+sonstige staatliche Stellen und Unternehmen konkret Dienstleistungen der 
+unter Frage 1 genannten US-amerikanischen Cloud-Anbieter (bitte nach 
+Ressorts, Nutzungsarten und Umfang aufschlüsseln)?
+ 3. Inwieweit unterliegen nach Kenntnis der Bundesregierung bei der
+Nutzung von Cloud-Diensten US-amerikanischer Anbieter die dort
+verarbeiteten oder gespeicherten Daten Zugriffsmöglichkeiten nach dem 
+US CLOUD Act (Clarifying Lawful Overseas Use of Data Act, vgl.
+Vorbemerkung) oder vergleichbaren US-Rechtsnormen, und welche
+konkreten Datenkategorien, insbesondere sensibler und personenbezogene Daten, 
+vertrauliche Verwaltungsdaten, sicherheitsrelevante Informationen sowie 
+Daten aus kritischen Infrastrukturen werden dabei verarbeitet oder
+gespeichert?
+ 4. Welche Möglichkeiten bestehen für Unternehmen, Bundesministerien und 
+nachgeordnete Behörden in Deutschland, gegebenenfalls vorhandene Ab-
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+hängigkeiten von US-amerikanischen Cloud-Anbietern zu beenden oder 
+auf alternative Systeme umzusteigen, insbesondere im Falle eines
+plötzlichen Ausfalls?
+ 5. Hat sich die Bundesregierung zum Risiko von Lock-in-Effekten bei US-
+amerikanischen Cloud-Anbietern, insbesondere im Hinblick auf
+technische, vertragliche und wirtschaftliche Abhängigkeiten, eine eigene
+Auffassung erarbeitet und wenn ja, welche?
+ 6. Verfolgt die Bundesregierung Maßnahmen oder Projekte, um die
+Abhängigkeiten von US-Cloud-Anbietern zu reduzieren (bitte jeweils nach
+Projekttitel, Zweck, beteiligten Partnern, Fördersummen und Zeitplan
+aufschlüsseln) und wenn nein, aus welchen Gründen nicht?
+ 7. Welche Unternehmen, Bundesministerien, nachgeordnete Behörden und 
+sonstige staatlichen Stellen nutzen nach Kenntnis oder Einschätzung der 
+Bundesregierung das Bürosoftwarepaket Microsoft 365 (bitte nach
+Nutzerzahlen und Einsatzbereichen aufschlüsseln)?
+ 8. Erfolgt bei der Nutzung von Microsoft 365 in Unternehmen,
+Bundesministerien, nachgeordneten Behörden und sonstigen staatlichen Stellen 
+nach Kenntnis oder Einschätzung der Bundesregierung eine Speicherung 
+oder Verarbeitung von Daten außerhalb Deutschlands?
+a) Wenn ja, welche konkreten Datenkategorien sind hiervon betroffen?
+b) Wenn ja, welche datenschutz- und sicherheitsrechtlichen Bewertungen 
+zur Nutzung dieser Systeme liegen vor?
+c) Wenn ja, welche Risiken sieht die Bundesregierung insbesondere im 
+Hinblick auf Datenhoheit und Zugriffsmöglichkeiten durch Dritte?
+ 9. Welcher Anteil der in Unternehmen, Bundesministerien, nachgeordneten 
+Behörden und sonstigen staatlichen Stellen eingesetzten IT-Systeme
+basiert nach Kenntnis der Bundesregierung auf Betriebssystemen US-
+amerikanischer Anbieter, insbesondere Windows und macOS (bitte nach 
+Ressorts und Einsatzbereichen aufschlüsseln)?
+10. In welchen sicherheitskritischen Bereichen der Bundesverwaltung
+kommen die in Frage 9 genannten Betriebssysteme zum Einsatz, und welche 
+Risiken sieht die Bundesregierung im Falle von Einschränkungen durch 
+die US-amerikanischen Anbieter (wie zum Beispiel Update-Stopps,
+Lizenzentzug oder technische Zugriffsmöglichkeiten)?
+11. Verfolgt die Bundesregierung konkrete Maßnahmen, um die Abhängigkeit 
+von Betriebssystemen US-amerikanischer Anbieter zu reduzieren (bitte
+jeweils nach Projekttitel, Zweck, beteiligten Partnern, Fördersummen und 
+Zeitplan aufschlüsseln) und wenn nein, aus welchen Gründen nicht?
+12. Welche Abhängigkeiten bestehen nach Kenntnis oder Einschätzung der 
+Bundesregierung in Deutschland insgesamt von Internetdiensten US-
+amerikanischer Anbieter im Bereich Suchmaschinen, wie zum Beispiel 
+von Google (bitte Marktanteile sowie Nutzung durch private Haushalte, 
+Unternehmen und öffentliche Stellen aufschlüsseln)?
+13. Welche Daten werden nach Kenntnis der Bundesregierung bei der
+Nutzung solcher Suchmaschinen (vgl. Vorfrage) durch Nutzer in Deutschland 
+an US-amerikanische Anbieter übertragen, und welche Risiken sieht die 
+Bundesregierung im Hinblick auf Datenschutz, Profilbildung und
+wirtschaftliche Abhängigkeiten?
+14. Wie hoch ist nach Kenntnis der Bundesregierung der Anteil von
+Betriebssystemen US-amerikanischer Anbieter (zum Beispiel Android oder iOS)
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+auf mobilen Endgeräten in Deutschland (bitte Marktanteile im privaten 
+und gewerblichen Bereich angeben)?
+15. Welche Abhängigkeiten ergeben sich nach Kenntnis der Bundesregierung 
+aus der Stellung der in Frage 14 genannten Betriebssysteme im Hinblick 
+auf App-Ökosysteme, Datenzugriff und Kontrolle über digitale
+Infrastrukturen?
+16. Welche Verbreitung hat der Messenger-Dienst WhatsApp nach Kenntnis 
+der Bundesregierung in Deutschland (bitte nach Nutzerzahlen sowie
+Nutzung im privaten, geschäftlichen und behördlichen Kontext
+aufschlüsseln)?
+17. Welche konkreten Datenkategorien, insbesondere
+Kommunikationsinhalte, Metadaten, Kontakt- sowie Nutzungsdaten werden bei der Nutzung 
+von Messenger-Diensten US-amerikanischer Anbieter nach Kenntnis der 
+Bundesregierung verarbeitet oder übertragen und inwieweit erfolgt nach 
+Kenntnis der Bundesregierung dabei eine Speicherung oder Verarbeitung 
+außerhalb Deutschlands?
+18. Wie hoch ist nach Kenntnis oder Einschätzung der Bundesregierung der 
+Marktanteil US-amerikanischer E‑Mail-Dienste im privaten und
+geschäftlichen Bereich in Deutschland?
+19. Welche Risiken im Hinblick auf Datenschutz, IT-Sicherheit und
+wirtschaftliche Abhängigkeit ergeben sich nach Einschätzung der
+Bundesregierung aus der Nutzung von E‑Mail- und Kommunikationsdiensten 
+US-amerikanischer Anbieter, insbesondere im Zusammenspiel mit
+weiteren digitalen Diensten derselben Anbieter?
+20. Welcher Anteil der Softwarekomponenten, die bei der Entwicklung,
+Steuerung und dem Betrieb von Fahrzeugen deutscher Hersteller eingesetzt 
+werden, entfällt nach Kenntnis oder Einschätzung der Bundesregierung 
+auf US-amerikanische Anbieter (bitte nach Fahrzeugklassen und
+Funktionsbereichen aufschlüsseln)?
+21. Welche konkreten Softwarekomponenten und Entwicklungsplattformen 
+US-amerikanischer Anbieter werden nach Kenntnis der Bundesregierung 
+in der Automobilindustrie in Deutschland eingesetzt, insbesondere im
+Bereich Fahrzeugsteuerung, Assistenzsysteme und Infotainment?
+22. In welchem Umfang sind Fahrzeuge deutscher Hersteller in ihren
+sicherheitsrelevanten Funktionen nach Kenntnis der Bundesregierung von
+Software, Cloud-Diensten oder Entwicklungsumgebungen US-amerikanischer 
+Anbieter abhängig?
+23. In welchem Umfang werden nach Kenntnis der Bundesregierung US-
+amerikanische Software-Dienste bei der Entwicklung, dem Training und 
+dem Betrieb von Systemen für autonomes Fahren eingesetzt (bitte
+gegebenenfalls nach Entwicklungs-, Test- und Betriebsphase unterscheiden)?
+24. Sieht die Bundesregierung konkrete Risiken hinsichtlich möglicher
+externer Zugriffe, Manipulationen oder Einschränkungen von
+Fahrzeugfunktionen, die auf US-amerikanischer Software oder Cloud-Infrastruktur
+basieren (bitte ausführen)?
+25. In welchem Umfang werden nach Kenntnis der Bundesregierung
+Trainingsdaten für autonome Fahrfunktionen auf Infrastruktur US-
+amerikanischer Anbieter verarbeitet oder gespeichert, und welche 
+datenschutz- und sicherheitsrechtlichen Bewertungen liegen hierzu
+gegebenenfalls vor?
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+26. Wie hoch ist nach Kenntnis der Bundesregierung der Marktanteil von 
+Geodaten- und Kartendiensten US-amerikanischer Anbieter in
+Deutschland (bitte nach Anbieter, Nutzergruppen und Anwendungsbereichen
+aufschlüsseln)?
+27. Welche Datenkategorien, wie beispielsweise Standortdaten,
+Bewegungsprofile und nutzungsbezogene Metadaten werden bei der Verwendung
+solcher Dienste nach Kenntnis der Bundesregierung erhoben, verarbeitet 
+oder gespeichert, und in welchem Umfang erfolgt nach Kenntnis der
+Bundesregierung eine Verarbeitung außerhalb Deutschlands?
+28. Welche Rolle spielen nach Kenntnis der Bundesregierung Wetterdaten und 
+meteorologische Dienste US-amerikanischer Anbieter in Deutschland, 
+insbesondere im Vergleich zu nationalen Angeboten, und in welchem
+Umfang werden diese Dienste von staatlichen Stellen, Unternehmen und
+Verbrauchern genutzt?
+29. In welchem Umfang werden nach Kenntnis der Bundesregierung
+Softwarelösungen und Plattformen US-amerikanischer Anbieter im Rahmen von 
+Smart-City-Projekten in Deutschland eingesetzt (bitte nach
+Anwendungsbereichen wie Verkehr, Energie, Sicherheit und Verwaltung
+aufschlüsseln)?
+30. Sieht die Bundesregierung konkrete Risiken bei der Integration von US-
+amerikanischer Software in kommunale und urbane Infrastrukturen,
+insbesondere im Hinblick auf Steuerungsfähigkeit, Datensicherheit und
+mögliche externe Einflussnahme (bitte ausführen)?
+31. Verfolgt die Bundesregierung Maßnahmen, um eine mögliche
+Abhängigkeit von US-amerikanischen Anbietern im Bereich Geodaten, Wetterdaten 
+sowie Smart-City-Infrastrukturen zu reduzieren (bitte jeweils nach
+Projekttitel, Zweck, beteiligten Partnern, Fördersummen und Zeitplan
+aufschlüsseln), und wenn nein, aus welchen Gründen nicht?
+32. Wie hoch ist nach Kenntnis der Bundesregierung der Marktanteil von 
+Kreditkarten- und Zahlungsnetzwerken US-amerikanischer Anbieter, wie 
+beispielsweise Visa und Mastercard in Deutschland (bitte nach
+Transaktionsvolumen, Nutzerzahlen und Einsatzbereichen aufschlüsseln)?
+33. Welche Rolle spielen nach Kenntnis der Bundesregierung US-
+amerikanische Anbieter bei der Verarbeitung und Abwicklung von 
+Kreditkarten- und Zahlungsinformationen in Deutschland, und in
+welchem Umfang sind nach Kenntnis der Bundesregierung deutsche Banken 
+und Finanzdienstleister in ihre Systeme eingebunden?
+34. Welche Datenkategorien, wie Transaktionsdaten, personenbezogene
+Finanzdaten sowie Verhaltens- und Nutzungsdaten werden bei der
+Verwendung solcher Zahlungsdienste nach Kenntnis der Bundesregierung
+verarbeitet oder übertragen, und in welchem Umfang erfolgt nach Kenntnis der 
+Bundesregierung eine Verarbeitung außerhalb Deutschlands?
+35. Welche Abhängigkeiten bestehen nach Kenntnis der Bundesregierung im 
+deutschen Finanzsystem von Softwarelösungen US-amerikanischer
+Anbieter im Backend von Banken und Zahlungsdiensten (bitte nach
+Funktionsbereichen wie Zahlungsabwicklung, Risikobewertung und
+Datenanalyse aufschlüsseln)?
+36. Bestehen aus Sicht der Bundesregierung konkrete Risiken im Falle
+geopolitischer Spannungen oder Sanktionen, insbesondere im Hinblick auf
+mögliche Einschränkungen oder Unterbrechungen von Zahlungsströmen?
+37. Bestehen nach Kenntnis der Bundesregierung Notfall- oder
+Alternativmechanismen, um die Funktionsfähigkeit des Zahlungsverkehrs in Deutsch-
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+land auch bei einem Ausfall oder einer Einschränkung US-amerikanischer 
+Anbieter sicherzustellen (bitte ausführen)?
+38. Verfolgt die Bundesregierung Maßnahmen, um eine mögliche
+Abhängigkeit von US-amerikanischen Zahlungsdienstleistern und Finanzsoftware 
+zu reduzieren und welche Rolle spielen dabei gegebenenfalls deutsche 
+oder europäische Alternativen wie beispielsweise EPI (European
+Payments Inititative) oder wero (bitte gegebenenfalls jeweils nach
+Projekttitel, Zweck, beteiligten Partnern, Fördersummen und Zeitplan
+aufschlüsseln) und wenn nein, aus welchen Gründen nicht?
+39. Wie hoch ist nach Kenntnis der Bundesregierung der Marktanteil von 
+Einkaufs- und E‑Commerce-Plattformen US-amerikanischer Anbieter in 
+Deutschland (bitte nach Umsatz, Nutzerzahlen und Marktsegmenten
+aufschlüsseln)?
+40. Welche Abhängigkeiten bestehen nach Kenntnis der Bundesregierung für 
+Händler in Deutschland von Einkaufsportalen US-amerikanischer
+Anbieter, insbesondere im Hinblick auf Vertrieb, Logistik, Zahlungsabwicklung 
+und Sichtbarkeit (bitte nach Unternehmensgrößen und Branchen
+differenzieren)?
+41. Welche Datenkategorien, wie zum Beispiel Kaufverhalten,
+Zahlungsinformationen sowie Nutzungsdaten werden bei der Verwendung solcher
+Plattformen außerhalb Deutschlands nach Kenntnis der Bundesregierung
+erhoben und verarbeiten?
+42. Wie hoch ist nach Kenntnis der Bundesregierung der Marktanteil von 
+Reise- und Mobilitätsplattformen US-amerikanischer Anbieter in 
+Deutschland (bitte nach Anbietern, Buchungsvolumen, Nutzerzahlen und 
+Marktsegmenten aufschlüsseln)?
+43. Welche möglichen Abhängigkeiten bestehen nach Kenntnis der
+Bundesregierung für Anbieter von Reise- und Mobilitätsdienstleistungen in 
+Deutschland von Plattformen US-amerikanischer Anbieter, insbesondere 
+im Hinblick auf Vermittlung, Preisgestaltung, Datenzugang und
+Sichtbarkeit?
+44. Welche Datenkategorien, wie Standortdaten, Bewegungsprofile, 
+Buchungs- sowie Zahlungsdaten werden bei der Nutzung solcher
+Plattformen (vgl. Vorfrage) nach Kenntnis der Bundesregierung erhoben oder
+verarbeitet, und in welchem Umfang erfolgt nach Kenntnis der
+Bundesregierung eine Verarbeitung außerhalb Deutschlands?
+45. Sieht die Bundesregierung mögliche Risiken bei der Nutzung von Reise- 
+und Mobilitätsplattformen US-amerikanischer Anbieter in Hinblick auf 
+Datenschutz, Marktstruktur sowie mögliche Einschränkungen durch
+Plattformregeln oder Änderungen von Geschäftsbedingungen (bitte
+ausführen)?
+46. In welchem Umfang wird nach Kenntnis der Bundesregierung Software 
+US-amerikanischer Anbieter zum Betrieb von CCTV-
+Videoüberwachungssystemen im öffentlichen Raum in Deutschland
+eingesetzt (bitte nach Einsatzorten sowie zuständigen Betrieben
+aufschlüsseln)?
+47. Welche konkreten Softwarefunktionen US-amerikanischer Anbieter
+werden nach Kenntnis der Bundesregierung in solchen Systemen (vgl.
+Vorfrage) genutzt, insbesondere im Bereich Videoanalyse, Gesichtserkennung, 
+Mustererkennung und Datenauswertung?
+48. Welche Datenkategorien, wie Bild- und Videodaten, biometrische Daten 
+sowie Bewegungsprofile werden nach Kenntnis der Bundesregierung
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+durch die CCTV-Systeme erhoben, verarbeitet oder gespeichert, und in 
+welchem Umfang erfolgt nach Kenntnis der Bundesregierung eine
+Verarbeitung außerhalb Deutschlands?
+49. Sieht die Bundesregierung konkrete Risiken beim Einsatz von Software 
+US-amerikanischer Anbieter im Bereich der Videoüberwachung im
+Hinblick auf Datenschutz, IT-Sicherheit, mögliche externe
+Zugriffsmöglichkeiten sowie gesellschaftliche Auswirkungen (bitte ausführen)?
+50. Welche Softwarelösungen und IT-Systeme US-amerikanischer Anbieter 
+werden nach Kenntnis der Bundesregierung in kritischen Infrastrukturen 
+in Deutschland eingesetzt, und zwar insbesondere in den Bereichen
+a) Energieversorgung?
+b) Wasserversorgung?
+c) Gesundheitswesen?
+d) Logistik- und Transportinfrastruktur?
+e) Lebensmittelversorgung?
+51. Welche Erkenntnisse liegen der Bundesregierung zum Einsatz von
+Softwarelösungen und IT-Systemen US-amerikanischer Anbieter in kritischen 
+Infrastrukturen in Deutschland, insbesondere in den in Frage 50 genannten 
+Sektoren, dazu vor,
+a) in welchen zentralen Steuerungs- und Kontrollsystemen (z. B.
+industrielle Leitsysteme, Netzsteuerung, Krankenhausinformationssysteme) 
+solche Softwarelösungen zum Einsatz kommen und welche
+Funktionen darüber konkret gesteuert oder überwacht werden?
+b) in welchem Umfang Abhängigkeiten von Software-Updates,
+Fernwartung oder Cloud-Anbindungen US-amerikanischer Anbieter bestehen?
+c) welche Datenkategorien dabei verarbeitet werden, insbesondere 
+Betriebs-, Steuerungs- sowie sicherheitsrelevante Daten und in
+welchem Umfang eine Verarbeitung oder Speicherung außerhalb
+Deutschlands erfolgt?
+d) welche Risiken im Hinblick auf Ausfälle, Cyberangriffe,
+Manipulationen oder externe Zugriffsmöglichkeiten bestehen?
+e) welche konkreten Notfall- und Redundanzkonzepte für den Fall eines 
+Ausfalls oder einer Einschränkung dieser Systeme bestehen?
+f) welche konkreten Maßnahmen seitens der Bundesregierung umgesetzt 
+werden, um die Abhängigkeit kritischer Infrastrukturen von US-
+amerikanischer Software langfristig zu reduzieren (bitte ausführen)?
+52. Welche Software US-amerikanischer Anbieter wird nach Kenntnis der 
+Bundesregierung in Deutschland im Bereich der Medizintechnik
+eingesetzt, insbesondere in medizinischen Geräten, Diagnosesystemen und
+digitaler Bildgebung (bitte nach Anwendungsbereichen aufschlüsseln)?
+53. Welche US-amerikanischen Softwarelösungen werden nach Kenntnis der 
+Bundesregierung in Krankenhausinformationssystemen und digitalen 
+Verwaltungs- und Dokumentationssystemen im Gesundheitswesen in 
+Deutschland genutzt?
+54. Welche Datenkategorien, wie Patientenakten, Diagnosedaten sowie
+Bildgebungsdaten werden bei der Nutzung solcher Systeme (vgl. Vorfrage) 
+nach Kenntnis der Bundesregierung verarbeitet oder gespeichert und in 
+welchem Umfang erfolgt nach Kenntnis der Bundesregierung eine
+Verarbeitung außerhalb Deutschlands?
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+55. Sieht die Bundesregierung konkrete Abhängigkeiten und Risiken im
+Bereich der Medizintechnik und digitalen Gesundheitssysteme in
+Deutschland im Hinblick auf IT-Sicherheit, Datenschutz, Systemverfügbarkeit
+sowie mögliche externe Zugriffsmöglichkeiten durch US-amerikanische
+Anbieter (bitte ausführen)?
+56. In welchem Umfang kommen nach Kenntnis der Bundesregierung
+Softwarelösungen und Analyseplattformen US-amerikanischer Anbieter bei 
+Sicherheitsbehörden, insbesondere bei Polizei und Bundeswehr, zum
+Einsatz (bitte nach Einsatzbereichen aufschlüsseln)?
+57. Wie erfolgt der Einsatz von Softwarelösungen US-amerikanischer
+Anbieter zur Analyse, Auswertung und Verknüpfung von Daten im Bereich der 
+inneren und äußeren Sicherheit Deutschlands?
+58. Welche Datenkategorien, wie personenbezogene Daten, Bewegungsdaten, 
+Kommunikationsdaten sowie sicherheitsrelevante Informationen, werden 
+nach Kenntnis der Bundesregierung in Sicherheitsbehörden in
+Deutschland durch Softwarelösungen US-amerikanischer Anbieter verarbeitet 
+oder ausgewertet und in welchem Umfang erfolgt dabei eine Speicherung 
+oder Verarbeitung außerhalb Deutschlands?
+59. Welche Bedeutung kommen Softwarelösungen US-amerikanischer
+Anbieter im Bereich der Grenzsicherungssysteme zu, und wie bewertet die
+Bundesregierung damit unter Umständen verbundene Risiken im Hinblick auf 
+Datenschutz, staatliche Souveränität und operative Sicherheit?
+60. Wie hoch ist nach Kenntnis der Bundesregierung der Anteil der Nutzung 
+von Large Language Models (LLM) US-amerikanischer Anbieter in 
+Deutschland durch Bundesministerien, nachgeordneten Behörden und
+Unternehmen (bitte nach Anwendungsbereichen aufschlüsseln)?
+61. Welche Datenkategorien werden bei der Nutzung von LLMs und darauf 
+aufbauenden KI-Systemen nach Kenntnis der Bundesregierung verarbeitet 
+oder an Anbieter übermittelt, insbesondere Eingabedaten,
+personenbezogene Daten, Betriebsdaten oder vertrauliche Informationen, und in
+welchem Umfang erfolgt nach Kenntnis der Bundesregierung eine
+Verarbeitung außerhalb Deutschlands?
+62. Welche Abhängigkeiten bestehen nach Kenntnis der Bundesregierung 
+beim Einsatz von LLMs und darauf aufbauenden KI-Systemen US-
+amerikanischer Anbieter in Deutschland im Hinblick auf Modellzugang, 
+Infrastruktur, Trainingsdaten sowie Schnittstellen und welche Risiken 
+werden von der Bundesregierung insbesondere für Datenschutz, IT-
+Sicherheit und digitale Souveränität gesehen?
+63. Welche Maßnahmen ergreift die Bundesregierung gegebenenfalls, um den 
+Einsatz von Künstlicher Intelligenz in Verwaltung und öffentlichen
+Institutionen sowie für Unternehmen und Privatpersonen unabhängig von
+ausländischen Anbietern zu gestalten und bestehende Abhängigkeiten zu
+reduzieren (bitte gegebenenfalls unter Angabe von Projekttiteln, beteiligen 
+Partnern, Fördersummen und Zeitrahmen aufschlüsseln)?
+64. In welchem Umfang werden nach Kenntnis der Bundesregierung in 
+Deutschland Softwarelösungen US-amerikanischer Anbieter zur
+statistischen Analyse, Strukturierung und Interpretation heterogener Daten
+eingesetzt, insbesondere in den Bereichen Verwaltung, Wirtschaft und
+Forschung (bitte nach Anwendungsbereichen aufschlüsseln)?
+65. Welche konkreten Softwareprodukte US-amerikanischer Anbieter werden 
+nach Kenntnis der Bundesregierung in Deutschland für statistische Analy-
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+se, Data-Mining, Datenverarbeitung und Visualisierung eingesetzt und in 
+welchen Bereichen kommen diese jeweils zum Einsatz?
+66. Welche Arten von Daten werden nach Kenntnis der Bundesregierung mit 
+US-amerikanischen Statistik- und Analysewerkzeugen insbesondere aus 
+Verwaltung, Wirtschaft und Wissenschaft verarbeitet, und in welchem 
+Umfang erfolgt dabei eine Verarbeitung außerhalb Deutschlands?
+67. Inwieweit bestehen nach Kenntnis der Bundesregierung im Bereich
+statistischer Analyse- und Datenverarbeitungssoftware Abhängigkeiten von 
+US-amerikanischen Anbietern, insbesondere durch Lizenzmodelle, Cloud-
+Anbindungen, Schnittstellen oder proprietäre Dateiformate, und hat sich 
+die Bundesregierung zu der daraus resultierenden
+Wechselbeziehungsweise Ablösbarkeit dieser Systeme eine eigene Auffassung 
+erarbeitet (bitte gegebenenfalls ausführen)?
+68. Sieht die Bundesregierung mögliche Risiken im Hinblick auf Datenhoheit, 
+wissenschaftliche Unabhängigkeit und staatliche Steuerungsfähigkeit 
+durch den Einsatz US-amerikanischer Statistik- und Analysesoftware in 
+Deutschland?
+69. In welchem Umfang werden nach Kenntnis der Bundesregierung 
+Kommunikations- und Kollaborationssysteme US-amerikanischer
+Anbieter in Deutschland
+a) in Medienunternehmen, insbesondere für interne Kommunikation,
+redaktionelle Zusammenarbeit und externe Kommunikation,
+b) in wissenschaftlichen Einrichtungen, wie Universitäten,
+Forschungsinstitute sowie wissenschaftlichen Kooperationen,
+c) in kulturellen Institutionen, insbesondere Museen, Theater und
+kulturelle Netzwerke
+genutzt?
+70. Welche Datenkategorien, insbesondere Kommunikationsinhalte,
+Metadaten, Nutzungsdaten sowie Forschungs- oder Inhaltsdaten werden bei der 
+Nutzung solcher Systeme (vgl. Vorfrage) verarbeitet, und in welchem
+Umfang erfolgt nach Kenntnis der Bundesregierung eine Speicherung oder 
+Verarbeitung außerhalb Deutschlands?
+71. Welche Abhängigkeiten entstehen nach Kenntnis der Bundesregierung in 
+den Bereichen Medien, Wissenschaft sowie Kultur durch die Nutzung US-
+amerikanischer Kommunikations- und Kollaborationssysteme in Hinblick 
+auf Plattformzugang, Reichweite, technische Infrastruktur und
+Nutzungsbedingungen der Anbieter?
+72. Welche strategischen Alternativen oder nationale Lösungen stehen nach 
+Kenntnis der Bundesregierung für zentrale US-amerikanische
+Softwaredienste derzeit zur Verfügung oder befinden sich in Entwicklung?
+73. Welche Maßnahmen ergreift die Bundesregierung gegebenenfalls zur 
+Stärkung digitaler Souveränität und zur Reduzierung von Abhängigkeiten 
+von US-amerikanischen Softwareanbietern in Deutschland (bitte
+gegebenenfalls unter Angabe von Projekttiteln, beteiligten Partnern,
+Fördersummen und Zeitrahmen aufschlüsseln)?
+74. Wie bewertet die Bundesregierung den bisherigen Stand der Umsetzung 
+von Strategien, Programmen und Fördermaßnahmen zur Stärkung
+digitaler Souveränität in Deutschland?
+75. Welchen Begriff „digitaler Souveränität“ verwendet die Bundesregierung 
+für ihre Kommunikation und für ihr politisches Vorgehen?
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+76. Welchen Begriff von „Abhängigkeit“ von Softwareprodukten
+ausländischer Anbieter verwendet die Bundesregierung für ihre Kommunikation 
+und für ihr politisches Vorgehen?
+77. Wie hoch ist nach Kenntnis der Bundesregierung der Anteil mobiler
+Endgeräte inklusive mobiler Telefone US-amerikanischer Anbieter in 
+Deutschland, insbesondere im privaten, gewerblichen sowie öffentlichen 
+Bereich (bitte nach Geräteklassen und Nutzergruppen aufschlüsseln)?
+78. Wie hoch ist nach Kenntnis der Bundesregierung der Anteil von
+Computerhardware US-amerikanischer Anbieter in Deutschland, insbesondere im 
+privaten, gewerblichen sowie öffentlichen Bereich (bitte nach
+Geräteklassen und Nutzergruppen aufschlüsseln)?
+79. In welchem Umfang werden Netzwerktechnik und
+Telekommunikationshardware US-amerikanischer Anbieter in Deutschland eingesetzt,
+insbesondere in Behörden, Unternehmen, Rechenzentren, Mobilfunkmasten 
+und kritischen Infrastrukturen?
+80. Wie hoch ist nach Kenntnis der Bundesregierung die Verbreitung von 
+Smart-Home- und IoT-Systemen US-amerikanischer Anbieter (bitte nach 
+Geräteklassen, Anwendungsbereichen und Nutzergruppen aufschlüsseln)?
+81. Welche Risiken sieht die Bundesregierung gegebenenfalls bei der
+Nutzung von Smart-Home- und IoT-Systemen US-amerikanischer Anbieter 
+insbesondere im Hinblick auf Datenschutz, IT-Sicherheit, externe
+Zugriffsmöglichkeiten sowie mögliche Abhängigkeiten von digitalen 
+Plattform- und Cloudinfrastrukturen?
+82. In welchem Umfang werden nach Kenntnis der Bundesregierung Server-, 
+Speicher- und Netzwerklösungen US-amerikanischer Anbieter in
+Rechenzentren und Cloud-Infrastrukturen in Deutschland eingesetzt (bitte
+gegebenenfalls nach Einsatzbereichen und Nutzergruppen aufschlüsseln)?
+83. Welche Rolle spielen nach Kenntnis der Bundesregierung Halbleiter,
+Mikroprozessoren und spezialisierte Chips US-amerikanischer Unternehmen 
+in zentralen Wirtschafts- und Infrastrukturbereichen Deutschlands (bitte 
+gegebenenfalls nach Einsatzbereichen wie Industrie, Künstlicher
+Intelligenz, Telekommunikation, Fahrzeugtechnik und Rechenzentren
+aufschlüsseln)?
+84. In welchem Umfang bestehen nach Kenntnis der Bundesregierung
+Abhängigkeiten von US-amerikanischen Hardwareherstellern im Bereich KI-
+Recheninfrastrukturen, insbesondere bei Grafikprozessoren, KI-
+Beschleunigern, Hochleistungsrechnern und Serverhardware?
+85. Welche Hardware-, Sensor- und Steuerungssysteme US-amerikanischer 
+Anbieter werden nach Kenntnis der Bundesregierung in kritischen
+Infrastrukturen in Deutschland eingesetzt, insbesondere in den Bereichen
+a) Energieversorgung?
+b) Wasserversorgung?
+c) Gesundheitswesen?
+d) Logistik- und Transportinfrastruktur?
+e) Lebensmittelversorgung?
+86. Welche Hardwarelösungen US-amerikanischer Anbieter werden nach 
+Kenntnis der Bundesregierung im Bereich der Medizintechnik in
+Deutschland eingesetzt, insbesondere in medizinischen Geräten,
+Diagnosesystemen und digitaler Bildgebung (bitte gegebenenfalls nach
+Anwendungsbereichen aufschlüsseln)?
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+87. In welchem Umfang werden nach Kenntnis der Bundesregierung Sensor-, 
+Netzwerk- und Steuerungshardware US-amerikanischer Anbieter in 
+Smart-City- sowie kommunalen Infrastrukturen in Deutschland eingesetzt 
+(bitte gegebenenfalls nach Anwendungsbereichen wie Verkehr, Energie, 
+Sicherheit und Verwaltung aufschlüsseln)?
+88. Welche Abhängigkeiten bestehen nach Kenntnis der Bundesregierung von 
+US-amerikanischen Satelliten-, Navigations- und weltraumgestützten 
+Infrastrukturen?
+89. Welche Kamera-, Sensor- und biometrischen Erkennungssysteme US-
+amerikanischer Anbieter werden nach Kenntnis der Bundesregierung im 
+öffentlichen Raum in Deutschland eingesetzt (bitte gegebenenfalls nach 
+Einsatzbereichen und zuständigen Stellen aufschlüsseln)?
+90. Welche Risiken sieht die Bundesregierung beim Einsatz von Kamera-, 
+Sensor- und biometrischen Erkennungssystemen US-amerikanischer
+Anbieter insbesondere im Hinblick auf Datenschutz, IT-Sicherheit, externe 
+Zugriffsmöglichkeiten sowie mögliche Einschränkungen staatlicher
+Kontrolle über sicherheitsrelevante Infrastruktur?
+91. Welche Risiken sieht die Bundesregierung im Hinblick auf
+Abhängigkeiten von Hardware-, Chip- und Infrastrukturherstellern US-amerikanischer 
+Anbieter, insbesondere im Falle geopolitischer Spannungen,
+Lieferengpässen, technischer Einschränkungen oder externer
+Zugriffsmöglichkeiten?
+92. Welche Maßnahmen verfolgt die Bundesregierung gegebenenfalls, um 
+Abhängigkeiten von US-amerikanischen Hardware-, Chip- und
+Infrastrukturherstellern zu reduzieren (bitte gegebenenfalls jeweils nach Projekttitel, 
+beteiligten Partnern, Fördersummen und Zeitplan aufschlüsseln), und 
+wenn nein, aus welchen Gründen nicht?
+93. Welchen Begriff von „Abhängigkeit“ von Hardwareprodukten
+ausländischer Anbieter verwendet die Bundesregierung für ihre Kommunikation 
+und für ihr politisches Vorgehen?
+Berlin, den 20. November 2026
+Dr. Alice Weidel, Tino Chrupalla und Fraktion
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
+Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
+ISSN 0722-8333
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.

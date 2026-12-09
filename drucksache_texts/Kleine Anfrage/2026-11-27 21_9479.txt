@@ -40,34 +40,33 @@ Sicherheitsvorfällen (www.bsi.bund.de/DE/Themen/Oeffentliche-Verwaltung/Mindest
 dards/PDCA/PDCA.html).
 Ein funktionsfähiger Incident-Response-Prozess erfordert darüber hinaus
 geklärte Entscheidungsbefugnisse. Im Fall eines laufenden Datenabflusses kann 
-es erforderlich sein, Benutzerkonten zu sperren, Netzwerkverbindungen zu un-
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
-terbrechen, einzelne Endgeräte oder Server zu isolieren oder ganze Dienste
+es erforderlich sein, Benutzerkonten zu sperren, Netzwerkverbindungen zu
+unterbrechen, einzelne Endgeräte oder Server zu isolieren oder ganze Dienste
 vorübergehend vom Netz zu nehmen. Solche Eingriffe können erhebliche
 Auswirkungen auf die Arbeitsfähigkeit einer Behörde haben. Die Entscheidung
 darüber muss deshalb vorbereitet, technisch umsetzbar und auch außerhalb
-regulärer Dienstzeiten möglich sein. Nach Angaben des BSI bestehen für
-Einrichtungen des Bundes gesetzliche Meldepflichten gegenüber dem Bundesamt. Die 
-Meldestelle Bund und die jährliche Basisdatenerhebung sollen zugleich
-Informationen für Lagebild und strategische Steuerung liefern (https://mip2.bsi.bun
-d.de/de/meldestellen-uebersicht/).
-CyberGovSecure sieht übergreifende Prozesse und Werkzeuge zur
-fortlaufenden Gewährleistung der Cybersicherheit sowie klare Vorgaben für
-Regelkommunikation, Austauschprozesse und gemeinsame Übungen vor. Das BSI hatte 
-zuvor im Rahmen seines Vorschlags für das Programm regelmäßige
-Sicherheitsübungen sowie Backup- und Wiederherstellungssysteme als wichtige
-Resilienzmaßnahmen genannt (www.bundestag.de/resource/blob/1114918/21-4-06
-9-Stellungnahme-BSI-NIS-2-Richtlinie-21-1501.pdf; und https://bmds.bund.de/
-aktuelles/pressemitteilungen/detail/digitale-wehrhaftigkeit-des-staates-stae
-rken).
+regulärer Dienstzeiten möglich sein. Nach Angaben des Bundesamts für Sicherheit in 
+der Informationstechnik (BSI) bestehen für Einrichtungen des Bundes
+gesetzliche Meldepflichten gegenüber dem Bundesamt. Die Meldestelle Bund und die 
+jährliche Basisdatenerhebung sollen zugleich Informationen für Lagebild und 
+strategische Steuerung liefern (https://mip2.bsi.bund.de/de/meldestellen-uebersi
+cht/).
+Das Programm „CyberGovSecure“ sieht übergreifende Prozesse und
+Werkzeuge zur fortlaufenden Gewährleistung der Cybersicherheit sowie klare Vorgaben 
+für Regelkommunikation, Austauschprozesse und gemeinsame Übungen vor. 
+Das BSI hatte zuvor im Rahmen seines Vorschlags für das Programm
+regelmäßige Sicherheitsübungen sowie Backup- und Wiederherstellungssysteme als 
+wichtige Resilienzmaßnahmen genannt (www.bundestag.de/resource/blob/1114
+918/21-4-069-Stellungnahme-BSI-NIS-2-Richtlinie-21-1501.pdf; und https://b
+mds.bund.de/aktuelles/pressemitteilungen/detail/digitale-wehrhaftigkeit-des-sta
+ates-staerken).
 Zur forensischen Aufarbeitung gehört aus Sicht der Fragesteller auch die
-Fähigkeit festzustellen, welche Daten tatsächlich betroffen sind. Nur wenn Zugriffe 
+Fähigkeit, festzustellen, welche Daten tatsächlich betroffen sind. Nur wenn Zugriffe 
 und Datenbewegungen hinreichend nachvollzogen werden können, lassen sich 
 ein möglicher Verlust schutzbedürftiger Informationen, betroffene Personen 
 und erforderliche Folge- oder Benachrichtigungsmaßnahmen zuverlässig
-bestimmen. Die Anfrage berührt dabei nicht die unabhängige Aufsicht der
-Bundesbeauftragten für den Datenschutz und die Informationsfreiheit, sondern
+bestimmen. Die Kleine Anfrage berührt dabei nicht die unabhängige Aufsicht der 
+Bundesbeauftragten für den Datenschutz und die Informationsfreiheit, sondern 
 ausschließlich die technischen und organisatorischen Fähigkeiten der
 Bundesverwaltung selbst.
 Wir fragen die Bundesregierung:
@@ -94,9 +93,7 @@ nachträglich feststellbarem Angriffsbeginn, erstmaliger Detektion und
 technischer Eindämmung erheblicher Cybervorfälle in der Bundesverwaltung 
 vor?
  6. In wie vielen untersuchten erheblichen Sicherheitsvorfällen konnte der
-genaue Angriffszeitraum, der Umfang betroffener Systeme oder der Umfang
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
+genaue Angriffszeitraum, der Umfang betroffener Systeme oder der Umfang 
 eines möglichen Datenabflusses aufgrund fehlender, unvollständiger oder 
 nicht mehr verfügbarer Protokoll- beziehungsweise Telemetriedaten nicht 
 vollständig rekonstruiert werden?
@@ -121,10 +118,6 @@ Datenexfiltration wurden seit dem 1. Januar 2025 durchgeführt, welche
 noch nicht vollständig behoben?
 Berlin, den 24. November 2026
 Dr. Alice Weidel, Tino Chrupalla und Fraktion
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
 Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
 Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
 ISSN 0722-8333
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
