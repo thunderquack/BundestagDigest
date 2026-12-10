@@ -17,11 +17,11 @@ US-Konzerns Google aufzubauen. Er erklärte, europäische Souveränität sei
 auch mit einem amerikanischen Anbieter möglich (www.bundesregierung.de/br
 eg-de/aktuelles/digital-gipfel-pk-merz-2459634). Es handle sich nicht um eine 
 voll integrierte, sondern um eine europäische Infrastruktur. Zur Begründung 
-verwies Merz auf Googles Investitionen in Deutschland und Europa. Zugleich 
-äußerte er großes Vertrauen darin, dass die Daten der Nachrichtendienste bei 
-einer von einem amerikanischen Anbieter errichteten Cloud-Infrastruktur sicher 
-und geschützt seien (www.bundesregierung.de/breg-de/aktuelles/digital-
-gipfelpk-merz-2459634).
+verwies Friedrich Merz auf Googles Investitionen in Deutschland und Europa. 
+Zugleich äußerte er großes Vertrauen darin, dass die Daten der
+Nachrichtendienste bei einer von einem amerikanischen Anbieter errichteten Cloud-
+Infrastruktur sicher und geschützt seien (www.bundesregierung.de/breg-de/aktu
+elles/digital-gipfel-pk-merz-2459634).
 Der Bundesnachrichtendienst (BND), das Bundesamt für Verfassungsschutz 
 (BfV) und der Militärische Abschirmdienst (MAD) sollen diese „ND-Cloud“ 
 gemeinsam nutzen (www.tagesschau.de/investigativ/ndr-wdr/nachrichtendiens
@@ -41,10 +41,8 @@ Bekenntnissen der Bundesregierung zu strategischer Unabhängigkeit und
 digitaler Souveränität. Der Bundeskanzler erklärte in der Pressekonferenz, Europa 
 dürfe die technologische Gestaltungsmacht nicht anderen überlassen, zudem 
 setze die Bundesregierung auf eine souveräne digitale Verwaltung. Kritiker
-bezeichnen diesen Kurs als Umdeutung des Souveränitätsbegriffs, bei dem tat-
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
-sächliche technologische Kontrolle auf den bloßen physischen Standort der 
+bezeichnen diesen Kurs als Umdeutung des Souveränitätsbegriffs, bei dem
+tatsächliche technologische Kontrolle auf den bloßen physischen Standort der 
 Server verengt werde (www.heise.de/meinung/Kommentar-Merz-hohles-Souve
 raenitaetsversprechen-11510653.html).
 Aus Sicht der Fragesteller birgt der Einsatz proprietärer US-Technologie in
@@ -55,11 +53,11 @@ Cloud eines US-Hyperscalers kann nicht dauerhaft autark ohne Software- und
 Sicherheitsupdates des Herstellers betrieben werden (www.golem.de/news/digit
 algipfel-geheimdienste-bauen-auf-google-merz-nennt-das-europaeisch-2611-21
 4779.html). Sollten infolge veränderter US-Sicherheitsinteressen oder
-Sanktionen notwendige Software-Aktualisierungen ausbleiben, entstünde ein hohes
+Sanktionen notwendige Softwareaktualisierungen ausbleiben, entstünde ein hohes
 Sicherheitsrisiko, das die Unabhängigkeit und Handlungsfähigkeit der deutschen 
 Sicherheitsbehörden gefährdet. Zudem droht der Bund durch solche
-Beschaffungsentscheidungen heimischen und europäischen IT-Anbietern die
-notwendige Nachfrage zu entziehen und verfestigt so den Rückstand gegenüber
+Beschaffungsentscheidungen, heimischen und europäischen IT-Anbietern die
+notwendige Nachfrage zu entziehen, und verfestigt so den Rückstand gegenüber
 außereuropäischen Technologiekonzernen.
 Vor diesem Hintergrund besteht aus Sicht der Fragesteller ein erhebliches
 parlamentarisches Informationsbedürfnis zur Sicherheitsarchitektur des Projekts, 
@@ -69,8 +67,8 @@ Deutschland.
 Wir fragen die Bundesregierung:
  1. Welche konkreten Bundesbehörden und Nachrichtendienste des Bundes 
 sollen nach den aktuellen Planungen der Bundesregierung die sogenannte 
-„ND-Cloud“ nutzen, und welche Stelle innerhalb der Bundesregierung 
-trägt die Gesamtverantwortung und Federführung für dieses
+ND-Cloud nutzen, und welche Stelle innerhalb der Bundesregierung trägt 
+die Gesamtverantwortung und Federführung für dieses
 Beschaffungsvorhaben?
  2. Zu welchem konkreten Zeitpunkt fiel die grundsätzliche Entscheidung, für 
 die gemeinsame Cloud-Infrastruktur der Nachrichtendienste auf die
@@ -93,10 +91,8 @@ Infrastruktur abgewickelt?
 Haushaltsmittel für das Projekt „ND‑Cloud“ über die geplante Gesamtlaufzeit?
  6. Wie wird das Konzept der physischen Netztrennung („Air-Gapped“) bei 
 der ND-Cloud technisch realisiert, und wie stellt die Bundesregierung 
-sicher, dass zu keinem Zeitpunkt eine direkte oder verdeckte Datenverbin-
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
-dung zu Servern von Google oder ins öffentliche Internet aufgebaut
+sicher, dass zu keinem Zeitpunkt eine direkte oder verdeckte
+Datenverbindung zu Servern von Google oder ins öffentliche Internet aufgebaut
 werden kann?
  7. Aus welchen Herstellerländern stammt die für die ND-Cloud vorgesehene 
 Server-Hardware, und welche Vorkehrungen trifft die Bundesregierung, 
@@ -118,7 +114,7 @@ b) Aus welchen Gründen verzögert sich der ursprünglich für Anfang
 Einspielung in die Produktivumgebung einer vollständigen Quellcode- und
 Sicherheitsanalyse durch das BSI oder eine andere deutsche
 Sicherheitsbehörde unterzogen, wenn ja, mit welchen personellen sowie technischen 
-Kapazitäten wird diese Prüfung sichergestellt und wenn nein, auf welcher 
+Kapazitäten wird diese Prüfung sichergestellt, und wenn nein, auf welcher 
 methodischen Grundlage erfolgt die Risikobewertung eingespielter
 Aktualisierungen?
 11. Wie lange kann die geplante ND-Cloud nach Einschätzung der
@@ -145,17 +141,15 @@ schließen einen Zugriff US-amerikanischer Behörden auf Metadaten,
 Telemetriedaten oder Konfigurationen rechtssicher aus?
 14. Auf welche konkreten Kriterien stützte Bundeskanzler Friedrich Merz 
 seine Aussage, bei der auf Google-Technologie basierenden ND-Cloud 
-handle es sich um eine „europäische Infrastruktur“, und inwiefern unter-
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
-scheidet sich diese Begriffsdefinition von bisherigen Standards der
+handle es sich um eine „europäische Infrastruktur“, und inwiefern
+unterscheidet sich diese Begriffsdefinition von bisherigen Standards der
 Bundesverwaltung zur digitalen Souveränität?
 15. Welche konkreten Unternehmen und Vorhaben meinte Bundeskanzler 
 Friedrich Merz mit seiner Aussage, dass parallel deutsche Unternehmen 
 entsprechende Cloud-Infrastrukturen für den Bund errichten (www.bunde
 sregierung.de/breg-de/aktuelles/digital-gipfel-pk-merz-2459634) (bitte 
 unter Nennung der beauftragten Unternehmen, der jeweiligen
-Bundesbehörden, der Projektlaufzeiten und der veranschlagten Budgets)?
+Bundesbehörden, der Projektlaufzeiten und der veranschlagten Budgets angeben)?
 16. Inwieweit ist der Einsatz der Google Distributed Cloud nach Kenntnis der 
 Bundesregierung auch für weitere Bundesministerien, Bundesbehörden 
 oder Einrichtungen der kritischen Infrastruktur außerhalb der
@@ -170,5 +164,3 @@ Dr. Alice Weidel, Tino Chrupalla und Fraktion
 Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
 Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
 ISSN 0722-8333
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.

@@ -36,14 +36,12 @@ entsprechender Prozess gemäß BSI-Gesetz in den Einrichtungen der
 Bundesverwaltung aufgebaut werden, einschließlich behördeninterner
 Schwachstellenscans (https://bmds.bund.de/aktuelles/pressemitteilungen/detail/digitale-weh
 rhaftigkeit-des-staates-staerken).
-Das geltende BSI-Gesetz (§ 15 BSI-Gesetz – BSIG) eröffnet dem Bundesamt 
+Das geltende BSI-Gesetz (§ 15 BSI-Gesetz (BSIG)) eröffnet dem Bundesamt 
 darüber hinaus Möglichkeiten, bestimmte öffentlich erreichbare
 informationstechnische Systeme auf bekannte Schwachstellen oder andere
 Sicherheitsrisiken zu überprüfen. Erkennt das Bundesamt dabei bei einer Einrichtung der 
 Bundesverwaltung ein Risiko, sind die Verantwortlichen sowie die zuständigen 
 Informationssicherheitsbeauftragten zu informieren.
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
 Ein Schwachstellenmanagement setzt ein belastbares Inventar der eingesetzten 
 Komponenten voraus. Nur wenn bekannt ist, wo eine bestimmte
 Softwareversion, ein bestimmtes Gerät oder ein externer Dienst eingesetzt wird, kann eine 
@@ -54,12 +52,13 @@ verschiedener Komponenten aufdecken. Entscheidend ist dabei die
 Nachverfolgung der Befunde. Ein festgestellter kritischer oder hoher Befund erhöht die 
 Sicherheit erst dann, wenn er beseitigt oder durch nachweislich wirksame
 Ersatzmaßnahmen kompensiert wurde.
-Nach § 45 BSI-Gesetz haben Informationssicherheitsbeauftragte der
-Einrichtungen ein Sicherheitskonzept zu erstellen und auf dessen operative Umsetzung 
-hinzuwirken. Das Bundesamt ist nach § 7 BSI-Gesetz berechtigt, den Stand der 
-Informationssicherheit in der Bundesverwaltung zu erheben und zu bewerten. 
-Die Ergebnisse der jährlichen Basisdatenerhebung werden nach Angaben des 
-BSI validiert und fließen in die strategische Steuerung ein.
+Nach § 45 des BSI-Gesetzes haben Informationssicherheitsbeauftragte der
+Einrichtungen ein Sicherheitskonzept zu erstellen und auf dessen operative
+Umsetzung hinzuwirken. Das Bundesamt ist nach § 7 des BSI-Gesetzes berechtigt, 
+den Stand der Informationssicherheit in der Bundesverwaltung zu erheben und 
+zu bewerten. Die Ergebnisse der jährlichen Basisdatenerhebung werden nach 
+Angaben des Bundesamts für Sicherheit in der Informationstechnik (BSI)
+validiert und fließen in die strategische Steuerung ein.
 Wir fragen die Bundesregierung:
 1. Bei welchem Anteil der Einrichtungen der Bundesverwaltung liegt nach 
 der jüngsten Basisdatenerhebung ein nach den Vorgaben des Bundesamtes 
@@ -93,9 +92,7 @@ BSI-Gesetzes erfassten IT-Dienstleister wurde mindestens ein
 unabhängiger Penetrationstest wesentlicher produktiver IT-Infrastrukturen
 durchgeführt?
 8. Wie viele kritische oder hohe Feststellungen aus Penetrationstests,
-Standardrevisionen oder vergleichbaren Sicherheitsprüfungen sind noch nicht
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
+Standardrevisionen oder vergleichbaren Sicherheitsprüfungen sind noch nicht 
 abschließend beseitigt, obwohl die für ihre Behandlung festgelegte Frist 
 bereits abgelaufen war?
 9. Bei wie vielen Einrichtungen bestehen nach den jüngsten der
@@ -110,10 +107,6 @@ Bundesregierung jeweils eingeleitet, um diese systematischen
 Wiederholungsbefunde zu beseitigen?
 Berlin, den 24. November 2026
 Dr. Alice Weidel, Tino Chrupalla und Fraktion
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
 Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
 Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
 ISSN 0722-8333
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.

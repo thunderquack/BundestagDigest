@@ -24,11 +24,11 @@ beschlossenen Änderungen der ambulanten Vergütung, die zum 1. Januar 2027
 wirksam werden, darauf einstellen müssten, Behandlungen auch aus eigener 
 Tasche zu bezahlen. Wörtlich sagte er, er gehe davon aus, dass es Angebote in 
 der Privatsprechstunde geben werde, „da wird ja jeder Termin vergütet“. Nach 
-seinen Angaben sind von den Änderungen insbesondere die Fachgebiete HNO, 
-Orthopädie, Kardiologie, Radiologie und Rheumatologie betroffen, in denen es 
-weniger Termine für gesetzlich Versicherte geben werde (u. a. www.zeit.de/ges
-undheit/2026-11/honorarkuerzungen-aerzte-kassenarztliche-bundesvereinigun
-g-andreas-gassen-gkv-gxe).
+seinen Angaben sind von den Änderungen insbesondere die Fachgebiete Hals-
+Nasen-Ohrenheilkunde (HNO), Orthopädie, Kardiologie, Radiologie und
+Rheumatologie betroffen, in denen es weniger Termine für gesetzlich Versicherte
+geben werde (u. a. www.zeit.de/gesundheit/2026-11/honorarkuerzungen-aerzte-ka
+ssenarztliche-bundesvereinigung-andreas-gassen-gkv-gxe).
 Die fragestellende Fraktion sieht die Gefahr, dass sich neben den bestehenden 
 Unterschieden bei den Wartezeiten von gesetzlich und privat Versicherten ein 
 weiterer Unterschied entwickelt. Nach vielfach berichteten Erfahrungen warten 
@@ -42,14 +42,13 @@ selben Tag ein Selbstzahlertermin angeboten wird (vgl. zu Hinweisen auf
 Plattformen auch Marktcheck Arztterminportale des Verbraucherzentrale
 Bundesverbands, April 2025). Würden Praxen ihr Angebot für gesetzlich Versicherte auf 
 den Mindestumfang von 25 Wochenstunden bei vollem Versorgungsauftrag 
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
-(§ 19a Absatz 1 Satz 2 Ärzte‑ZV) beschränken und die übrige Zeit für
-Privatversicherte und Selbstzahlerinnen und Selbstzahler nutzen, stünden diese 
-Termin- und Behandlungskapazitäten den rund 75 Millionen gesetzlich
-Versicherten nicht mehr zur Verfügung. Ärzteverbände und Kassenärztliche
-Vereinigungen haben wiederholt angekündigt, auf die Änderungen bei der Vergütung 
-mit einer Verringerung des Angebots für gesetzlich Versicherte zu reagieren.
+(§ 19a Absatz 1 Satz 2 der Zulassungsverordnung für Vertragsärzte [Ärzte‑ZV]) 
+beschränken und die übrige Zeit für Privatversicherte und Selbstzahlerinnen 
+und Selbstzahler nutzen, stünden diese Termin- und Behandlungskapazitäten 
+den rund 75 Millionen gesetzlich Versicherten nicht mehr zur Verfügung.
+Ärzteverbände und Kassenärztliche Vereinigungen haben wiederholt angekündigt, 
+auf die Änderungen bei der Vergütung mit einer Verringerung des Angebots für 
+gesetzlich Versicherte zu reagieren.
 Schon zuvor deuteten diverse Presseberichte nachdrücklich darauf hin, dass
 gesetzlich Versicherte in manchen Arztpraxen offenbar erst dann zeitnah einen 
 Behandlungstermin erhalten, wenn sie bereit sind, die Kosten der Behandlung 
@@ -58,16 +57,17 @@ herer-arzttermin-gegen-geld,arzttermine-fuer-selbstzahler-100.html; www.b
 r.de/nachrichten/bayern/kassenpatient-vsselbstzahler-der-kampf-um-arzttermin
 e,UVyKFKF). Zugleich hat der Markt für Selbstzahlerleistungen im
 ambulanten Bereich eine erhebliche wirtschaftliche Bedeutung erlangt. Der IGeL-
-Report 2024 (https://igelmonitor.de/fileadmin/Downloads/Presse/2024_12_03_
-PK_IGeL_Report_2024/IGeL-Report_2024.pdf) dokumentiert die Verbreitung 
-und Inanspruchnahme solcher Leistungen und macht deutlich, dass
-Transparenz, Aufklärung und der Schutz von Patientinnen und Patienten in Sachen 
-Selbstzahlerleistungen von erheblicher Relevanz sind.
+Report 2024 (IGeL = individuelle Gesundheitsleistungen; https://igelmonito
+r.de/fileadmin/Downloads/Presse/2024_12_03_PK_IGeL_Report_2024/IGeL-
+Report_2024.pdf) dokumentiert die Verbreitung und Inanspruchnahme solcher 
+Leistungen und macht deutlich, dass Transparenz, Aufklärung und der Schutz 
+von Patientinnen und Patienten in Sachen Selbstzahlerleistungen von
+erheblicher Relevanz sind.
 Dies wirft erhebliche Fragen hinsichtlich der vertragsärztlichen Versorgung und 
 der Einhaltung der bestehenden Pflichten durch die behandelnden Ärztinnen 
 und Ärzte auf. Unabhängig von der berufs- und vertragsarztrechtlichen
 Bewertung kann eine solche Entwicklung das Vertrauen der Patientinnen und
-Patienten in die Verlässlichkeit der Gesetzlichen Krankenversicherung und in die 
+Patienten in die Verlässlichkeit der gesetzlichen Krankenversicherung und in die 
 staatlich gewährleistete medizinische Daseinsvorsorge stark beeinträchtigen. 
 Denn Versicherte müssen darauf vertrauen können, dass die ihnen zustehenden 
 Leistungen tatsächlich als Kassenleistungen zugänglich sind und sie nicht
@@ -82,12 +82,12 @@ der Zugang zur medizinischen Versorgung zunehmend vom individuellen
 Einkommen abhängig zu werden, anstatt sich am medizinischen Bedarf zu
 orientieren. Eine solche Entwicklung würde dem Anspruch einer bedarfsgerechten 
 und solidarisch finanzierten Gesundheitsversorgung widersprechen. Hinzu 
-kommt: werden notwendige Untersuchungen aus finanziellen Gründen
+kommt: Werden notwendige Untersuchungen aus finanziellen Gründen
 aufgeschoben, können Erkrankungen später erkannt und Behandlungen verzögert 
 werden, was die Krankheitsfolgekosten erhöhen würde.
 Nach Berichten aus der Ärzteschaft und von Patientinnen und Patienten kommt 
 es vor, dass innerhalb der Sprechstundenzeiten für gesetzlich Versicherte
-zunächst nur eine Sichtung oder Ersteinschätzung erfolgt und weitergehende 
+zunächst nur eine Sichtung oder Ersteinschätzung erfolgt und eine weitergehende 
 Anamnese, Diagnostik, Beratung oder Therapie unter Verweis auf fehlende 
 Vergütung als Selbstzahlerleistung angeboten werden. Sollen Versicherte
 zusätzlich zu ihren Beiträgen für Leistungen zahlen, die möglicherweise zum 
@@ -96,27 +96,25 @@ Untersuchungen aufschieben oder sich nicht bedarfsgerecht an andere
 Versorgungsebenen wenden. Nach Einschätzung der Fragesteller kann dies zu einer 
 vermehrten Inanspruchnahme von Notaufnahmen führen und die mit der
 Reform der Notfallversorgung angestrebte Entlastung der Notaufnahmen
-beeinträchtigen. Hinzu kommt, dass mit der Krankenhausreform und der Reform der 
+beeinträchtigen. Hinzu kommt, dass mit der Krankenhausreform und der Reform der
 Notfallversorgung Leistungen verstärkt in den ambulanten Bereich verlagert 
-werden sollen. Nach Auffassung der Fragesteller ist offen, ob die ambulante
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
+werden sollen. Nach Auffassung der Fragesteller ist offen, ob die ambulante 
 Versorgung für gesetzlich Versicherte die dafür erforderlichen Termin- und
 Behandlungskapazitäten vorhalten kann.
-Vertragsärztinnen und Vertragsärzte sind nach § 95 Absatz 3 SGB V
-verpflichtet, im Umfang ihres Versorgungsauftrags an der vertragsärztlichen Versorgung 
-teilzunehmen. Nach Auffassung der Bundesregierung in ihrer Antwort auf
-Bundestagsdrucksache 21/1124 verstößt gegen diese Pflicht, wer die notwendige 
-Behandlung nur als Selbstzahlerleistung anbietet oder Versicherte zu einer
-privatärztlichen Leistung anstelle der GKV-Leistung beeinflusst. Erschwerend 
-kommt hinzu, dass bundesweit keine belastbare Datengrundlage zu Umfang 
-und Entwicklung von Selbstzahlerangeboten für gesetzlich Versicherte und zu 
-möglichen Verdrängungseffekten besteht. Da Selbstzahlerleistungen weder
-gegenüber der gesetzlichen noch gegenüber der privaten Krankenversicherung
-abgerechnet werden, werden sie in der Versorgungsdokumentation nicht erfasst. 
-Bereits in ihrer Antwort auf Bundestagsdrucksache 21/1124 hatte die
-Bundesregierung mitgeteilt, ihr lägen keine validen Erkenntnisse zu einem
-flächendeckenden Fehlverhalten vor.
+Vertragsärztinnen und Vertragsärzte sind nach § 95 Absatz 3 des Fünften
+Buches Sozialgesetzbuch (SGB V) verpflichtet, im Umfang ihres
+Versorgungsauftrags an der vertragsärztlichen Versorgung teilzunehmen. Nach Auffassung der 
+Bundesregierung in ihrer Antwort auf Bundestagsdrucksache 21/1124 verstößt 
+gegen diese Pflicht, wer die notwendige Behandlung nur als
+Selbstzahlerleistung anbietet oder Versicherte zu einer privatärztlichen Leistung anstelle der 
+GKV-Leistung beeinflusst. Erschwerend kommt hinzu, dass bundesweit keine 
+belastbare Datengrundlage zu Umfang und Entwicklung von
+Selbstzahlerangeboten für gesetzlich Versicherte und zu möglichen Verdrängungseffekten
+besteht. Da Selbstzahlerleistungen weder gegenüber der gesetzlichen noch
+gegenüber der privaten Krankenversicherung abgerechnet werden, werden sie in der 
+Versorgungsdokumentation nicht erfasst. Bereits in ihrer Antwort auf
+Bundestagsdrucksache 21/1124 hatte die Bundesregierung mitgeteilt, ihr lägen keine 
+validen Erkenntnisse zu einem flächendeckenden Fehlverhalten vor.
 Die Kassenärztlichen Vereinigungen sind Körperschaften des öffentlichen 
 Rechts, denen gemeinsam mit der KBV der Sicherstellungsauftrag nach § 75 
 Absatz 1 SGB V obliegt. Beschreibt ihr Spitzenverband Selbstzahlung als 
@@ -132,19 +130,19 @@ lung-ausschliesslich-auf-Rechnung-droht-Zulassungsentzug--465053.html).
 Die Bundesregierung hatte bereits in ihrer Antwort auf die Kleine Anfrage der 
 Fraktion BÜNDNIS 90/DIE GRÜNEN auf Bundestagsdrucksache 21/1124
 geschildert, dass sie die mediale Berichterstattung zum Thema
-Selbstzahlersprechstunden und individuelle Gesundheitsleistungen (IGeL) zur Kenntnis
-genommen habe und angekündigt, mit der Kassenärztlichen Bundesvereinigung, 
-der Kassenzahnärztlichen Bundesvereinigung sowie den zuständigen
-Aufsichtsbehörden der Länder in den Austausch zu gehen und auf Grundlage der 
-Ergebnisse gegebenenfalls gesetzgeberische Maßnahmen zu prüfen. Zugleich 
-hat die Koalition mit dem GKV-BStabG die Vergütung der ambulanten
-Versorgung neu geregelt; nach Auffassung der Fragesteller können sich dadurch
-Anreize zur Verlagerung von Kassenleistungen in Selbstzahlerangebote
-verstärken.
+Selbstzahlersprechstunden und individuelle Gesundheitsleistungen zur Kenntnis genommen 
+habe und angekündigt, mit der Kassenärztlichen Bundesvereinigung, der
+Kassenzahnärztlichen Bundesvereinigung sowie den zuständigen
+Aufsichtsbehörden der Länder in den Austausch zu gehen und auf Grundlage der Ergebnisse 
+gegebenenfalls gesetzgeberische Maßnahmen zu prüfen. Zugleich hat die
+Koalition der Fraktionen der CDU/CSU und SPD mit dem GKV-BStabG die
+Vergütung der ambulanten Versorgung neu geregelt; nach Auffassung der Fragesteller 
+können sich dadurch Anreize zur Verlagerung von Kassenleistungen in
+Selbstzahlerangebote verstärken.
 Vor diesem Hintergrund stellen sich Fragen nach den Ergebnissen dieser
 Gespräche und Prüfungen, nach möglichen Verstößen gegen vertragsärztliche 
 Pflichten, nach den Auswirkungen des GKV-BStabG auf das Terminangebot 
-für gesetzlich Versicherte, nach der Rolle der Kassenärztlichen
+für gesetzlich Versicherte, nach der Rolle der kassenärztlichen
 Selbstverwaltung und nach den konkreten Konsequenzen, die die Bundesregierung daraus 
 zieht.
 Wir fragen die Bundesregierung:
@@ -152,14 +150,14 @@ Wir fragen die Bundesregierung:
 Wartezeiten auf einen Termin im ambulanten ärztlichen
 Versorgungsbereich
 a) für gesetzlich Krankenversicherte und
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
-b) für Selbstzahler*innen (bitte um Angaben insgesamt und aufgegliedert 
-nach Fachgebieten und nach Bundesländern oder KV-Bereichen)?
- 2. Wie haben sich die Wartezeiten nach Frage 1 bundesweit für
-a) Selbstzahler*innen und
-b) für gesetzlich Versicherte in den letzten 10 Jahren entwickelt (bitte um 
-Angaben insgesamt und nach einzelnen Fachgebieten)?
+b) für Selbstzahlerinnen und Selbstzahler
+(bitte insgesamt und aufgegliedert nach Fachgebieten und nach
+Bundesländern oder KV-Bereichen angeben)?
+ 2. Wie haben sich die Wartezeiten in Frage 1 bundesweit für
+a) Selbstzahlerinnen und Selbstzahler und
+b) für gesetzlich Versicherte
+in den letzten zehn Jahren entwickelt (bitte insgesamt und nach einzelnen 
+Fachgebieten angeben)?
  3. Wie beurteilt die Bundesregierung die Wartezeiten je nach
 Versicherungsstatus in den Fragen 1 und 2?
  4. Welchen Einfluss wird das GKV-Beitragssatzstabilisierungsgesetz nach 
@@ -169,48 +167,46 @@ Krankenversicherte haben?
  5. Welche Kenntnisse hat die Bundesregierung davon, dass in Arztpraxen 
 gesetzlich Krankenversicherten vermehrt Termine auf Selbstzahlerbasis 
 angeboten werden, obwohl die nachgefragten Leistungen im
-Leistungskatalog der Gesetzlichen Krankenversicherung enthalten sind?
+Leistungskatalog der gesetzlichen Krankenversicherung enthalten sind?
 a) Welche Fachgebiete betrifft dieses vermehrte Angebot als
 Selbstzahlerleistung vor allem?
 b) Welche Bundesländer bzw. KV-Regionen sind von solchen Angeboten 
 vor allem betroffen?
-c) Wie beurteilt die Bundesregierung die in Frage 5 sowie den
-Unterfragen a und b beschriebenen Entwicklungen, und welche
-Gegenmaßnahmen plant sie hierzu?
+c) Wie beurteilt die Bundesregierung die in den Fragen 5a und 5b
+beschriebenen Entwicklungen, und welche Gegenmaßnahmen plant sie 
+hierzu?
 d) Wie stellt die Bundesregierung sicher, dass Patientinnen und Patienten 
 bei der Terminvergabe rechtzeitig und verständlich darüber informiert 
 werden, wenn ihnen eine grundsätzlich von der gesetzlichen
 Krankenversicherung abgedeckte Leistung als kostenpflichtige
 Selbstzahlerleistung angeboten wird, und sieht sie diesbezüglich zusätzlichen
 Regelungsbedarf zum Schutz der Patientinnen und Patienten?
-e) Inwiefern fanden oder finden Gespräche von Seiten der
+e) Inwiefern fanden oder finden Gespräche vonseiten der
 Bundesregierung oder einzelner Landesregierungen mit der Kassenärztlichen
 Bundesvereinigung oder mit den Kassenärztlichen Vereinigungen der
-Länder statt mit dem Ziel, darauf hinzuwirken, dass die KVen ihrer
+Länder statt mit dem Ziel, darauf hinzuwirken, dass die KVs ihrer
 Verpflichtung einer Sicherstellung der ausreichenden Versorgung von 
-GKV-Versicherten auch tatsächlich nachkommen?
-Falls keine Gespräche dieser Art stattfinden, warum nicht?
+GKV-Versicherten auch tatsächlich nachkommen, und wenn keine
+Gespräche dieser Art stattfinden, warum nicht?
  6. Welche der in ihrer Antwort auf Bundestagsdrucksache 21/1124
 angekündigten Gespräche mit der Kassenärztlichen Bundesvereinigung, der
 Kassenzahnärztlichen Bundesvereinigung und den zuständigen
 Aufsichtsbehörden der Länder haben seitdem tatsächlich stattgefunden (bitte jeweils 
 Datum, beteiligte Institutionen, Gegenstand und konkrete Ergebnisse
-angeben), welche Überprüfungen wurden daraufhin veranlasst und welche 
+angeben), welche Überprüfungen wurden daraufhin veranlasst, und welche 
 konkreten Maßnahmen hat die Bundesregierung aus den Ergebnissen
 abgeleitet?
 a) Hat die Bundesregierung Hinweise dafür, dass Ärztinnen und Ärzte 
 bzw. Zahnärztinnen und Zahnärzte gegen ihre vertragsärztlichen 
-Pflichten verstoßen haben, und wenn ja, wie häufig ist dies der Fall 
-und welche Fachgruppen betreffen solche Verstöße vor allem?
+Pflichten verstoßen haben, wenn ja, wie häufig ist dies der Fall, und 
+welche Fachgruppen betreffen solche Verstöße vor allem?
 b) Hat die Bundesregierung Hinweise darauf, dass die
-Landesärztekammern und die Aufsichtsbehörden der Länder ihren Aufsichtspflichten
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
-jeweils nachgekommen sind und wo sieht die Bundesregierung
+Landesärztekammern und die Aufsichtsbehörden der Länder ihren Aufsichtspflichten 
+jeweils nachgekommen sind, und wo sieht die Bundesregierung
 diesbezüglich Defizite?
-c) Sind der Bundesregierung Fälle bekannt, in denen die KVen oder 
-KZVen Disziplinarmaßnahmen in diesem Zusammenhang ergriffen 
-oder die Zulassungsausschüsse die Zulassung entzogen haben?
+c) Sind der Bundesregierung Fälle bekannt, in denen die KVs oder KZVs 
+Disziplinarmaßnahmen in diesem Zusammenhang ergriffen oder die 
+Zulassungsausschüsse die Zulassung entzogen haben?
 d) Welche gesetzgeberischen Maßnahmen hat die Bundesregierung auf 
 Grundlage der angekündigten Gespräche und Überprüfungen seit ihrer 
 Antwort auf Bundestagsdrucksache 21/1124 initiiert, welche weiteren 
@@ -257,9 +253,7 @@ Regelungsbedarf, um eine nicht medizinisch begründete Bevorzugung einzelner
 Patientengruppen zu verhindern?
 14. Wie bewertet die Bundesregierung die öffentlichen Äußerungen des
 Vorstandsvorsitzenden der Kassenärztlichen Bundesvereinigung, Dr. Andreas 
-Gassen, wonach gesetzlich Versicherte infolge der Vergütungsänderungen
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
+Gassen, wonach gesetzlich Versicherte infolge der Vergütungsänderungen 
 mit längeren Wartezeiten und der Möglichkeit einer Behandlung in
 Privatsprechstunden gegen Selbstzahlung rechnen müssten, insbesondere im 
 Hinblick auf den Sicherstellungsauftrag nach § 75 Absatz 1 SGB V?
@@ -269,8 +263,8 @@ gesetzlich Versicherte reduziert werden, während dieselben Leistungen
 in denselben Praxen kurzfristig gegen Selbstzahlung angeboten
 werden?
 b) Hat das Bundesministerium für Gesundheit die KBV nach diesen
-Äußerungen um eine Stellungnahme oder Erläuterung gebeten, und wenn 
-ja, wann und mit welchem Ergebnis?
+Äußerungen um eine Stellungnahme oder Erläuterung gebeten, wenn ja, 
+wann, und mit welchem Ergebnis?
 15. Ist der Bundesregierung das Urteil des Sozialgerichts München vom 
 18. November 2026 (Az. S 49 KA 5066/25) bekannt, das den
 Zulassungsentzug gegenüber einem Vertragszahnarzt bestätigt hat, der gesetzlich
@@ -280,10 +274,10 @@ Selbstzahlerangeboten für gesetzlich Versicherte in der vertragsärztlichen und
 vertragszahnärztlichen Versorgung?
 a) Wie viele Verfahren zur Entziehung der Zulassung (§ 95 Absatz 6 
 SGB V) oder Disziplinarverfahren (§ 81 Absatz 5 SGB V) wegen des 
-Drängens von Versicherten in Selbstzahlung, Kostenerstattung oder 
-Privatliquidation hat es nach Kenntnis der Bundesregierung seit 2020 
-gegeben (bitte nach Ärztinnen und Ärzten sowie Zahnärztinnen und 
-Zahnärzten, nach Ländern und nach Ausgang des Verfahrens
+Drängens von Versicherten in die Selbstzahlung, Kostenerstattung 
+oder Privatliquidation hat es nach Kenntnis der Bundesregierung seit 
+2020 gegeben (bitte nach Ärztinnen und Ärzten sowie Zahnärztinnen 
+und Zahnärzten, nach Ländern und nach Ausgang des Verfahrens
 aufschlüsseln)?
 b) Sieht die Bundesregierung Anlass, die Kassenärztlichen und
 Kassenzahnärztlichen Vereinigungen, die Zulassungsausschüsse und die 
@@ -292,7 +286,7 @@ und plant sie weitere Klarstellungen?
 16. Wie wird nach Kenntnis der Bundesregierung die Einhaltung der Pflichten 
 aus dem Versorgungsauftrag durch die Kassenärztlichen Vereinigungen 
 überprüft?
-a) wie häufig und mit welchem Ergebnis haben die Kassenärztlichen
+a) Wie häufig und mit welchem Ergebnis haben die Kassenärztlichen 
 Vereinigungen seit 2020 die Einhaltung des
 Mindestsprechstundenumfangs, des Angebots offener Sprechstunden und der zeitlichen und
 organisatorischen Trennung von Sprechstunden für gesetzlich
@@ -312,8 +306,6 @@ Privatversicherte und Selbstzahlerinnen und Selbstzahler nutzen?
 a) Wie bewertet die Bundesregierung ein solches Vorgehen im Hinblick 
 auf § 95 Absatz 3 SGB V sowie § 19a und § 20 Absatz 1 der
 Zulassungsverordnung für Vertragsärzte?
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
 b) Welche Erkenntnisse hat die Bundesregierung, ob und in welchem 
 Umfang Selbstzahlertermine für gesetzlich Versicherte auch von
 investorengetragenen Medizinischen Versorgungszentren, Praxisketten 
@@ -321,33 +313,33 @@ oder Plattformbetreibern angeboten werden?
 18. Wie hoch ist nach Berechnungen der Bundesregierung der Gesamteffekt 
 des GKV-BStabG auf die Vergütung der ambulanten ärztlichen
 Versorgung im Jahr 2027 (bitte den Zuwachs, etwa durch die Erhöhung des
-Orientierungswerts, und die begrenzten oder gestrichenen Zusatzvergütungen 
-gegenüberstellen, insgesamt und für die Fachgebiete HNO, Orthopädie, 
-Kardiologie, Radiologie und Rheumatologie), und wie bewertet die
-Bundesregierung die Angaben der KBV, wonach die Kürzungen rund drei 
-Milliarden Euro betragen und in diesen Fachgebieten zu weniger
-Terminen führen werden?
+Orientierungswerts, und die begrenzten oder gestrichenen
+Zusatzvergütungen, insgesamt und für die Fachgebiete HNO, Orthopädie, Kardiologie, 
+Radiologie und Rheumatologie, gegenüberstellen), und wie bewertet die 
+Bundesregierung die Angaben der KBV, wonach die Kürzungen rund 
+3 Mrd. Euro betragen und in diesen Fachgebieten zu weniger Terminen 
+führen werden?
 a) Trifft es zu, dass auch Vorsorgeuntersuchungen, Schutzimpfungen und 
 das Zweitmeinungsverfahren nach § 27b SGB V der Budgetierung
 unterliegen, und wie bewertet die Bundesregierung dies im Hinblick auf 
-Prävention und Früherkennung?
+die Prävention und Früherkennung?
 b) Plant die Bundesregierung, diese Leistungen von der Budgetierung 
 auszunehmen, und wenn nein, warum nicht?
 c) Welche quantitativen Abschätzungen zu den Auswirkungen der
 Vergütungsänderungen auf die Zahl der für gesetzlich Versicherte
 verfügbaren Behandlungstermine, die Wartezeiten und die ambulanten
-Behandlungskapazitäten hat die Bundesregierung vor Beschlussfassung des 
-Gesetzes vorgenommen, auf welchen Daten und Annahmen beruhen 
-diese, und falls entsprechende Abschätzungen nicht vorgenommen 
-wurden, warum nicht?
+Behandlungskapazitäten hat die Bundesregierung vor der Beschlussfassung 
+des Gesetzes vorgenommen, auf welchen Daten und Annahmen
+beruhen diese, und wenn entsprechende Abschätzungen nicht
+vorgenommen wurden, warum nicht?
 19. Zu welchen der folgenden Sachverhalte liegen der Bundesregierung
 derzeit bundesweit belastbare Daten vor und zu welchen nicht: Anzahl und 
 Entwicklung der Selbstzahlertermine für gesetzlich Versicherte,
 Wartezeitunterschiede zwischen Kassen- und Selbstzahlerterminen innerhalb
 derselben Praxen, Umfang der Verlagerung medizinisch notwendiger GKV-
 Leistungen in Selbstzahlerangebote sowie Zahl der hierauf bezogenen
-Beschwerden und festgestellten vertragsärztlichen Pflichtverletzungen?
-Welche Maßnahmen hat die Bundesregierung seit ihrer Antwort auf
+Beschwerden und festgestellten vertragsärztlichen Pflichtverletzungen, 
+welche Maßnahmen hat die Bundesregierung seit ihrer Antwort auf
 Bundestagsdrucksache 21/1124 ergriffen, um bestehende Datenlücken zu 
 schließen, und bis wann rechnet sie jeweils mit belastbaren Ergebnissen?
 20. In welchen Fällen wurde nach Kenntnis der Bundesregierung seit 2020 
@@ -365,8 +357,6 @@ offenen Sprechstunden entfällt, während die gesetzliche Pflicht zur Vorhaltung
 von mindestens fünf Stunden pro Woche bestehen bleibt, und welche
 Auswirkungen hat dies nach ihrer Einschätzung auf das Terminangebot für
 gesetzlich Versicherte?
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
 22. Inwieweit soll die im Zusammenhang mit der Reform der
 Notfallversorgung vorgesehene Änderung der Terminmeldepflicht verhindern, dass
 Termine aus dem Angebot für gesetzlich Versicherte in Selbstzahler- oder 
@@ -376,17 +366,17 @@ Praxis von der Meldepflicht erfasst, und wie soll die Einhaltung
 kontrolliert werden?
 b) Wie bewertet die Bundesregierung die Ankündigung ärztlicher
 Verbände, die Regelung verfassungsrechtlich überprüfen zu lassen?
-23. Wann will die Bundesregierung den im Koalitionsvertrag angekündigten 
-Gesetzentwurf zu einem verbindlichen Primärversorgungssystem
-vorlegen, und wie sollen darin die Termingarantie und der Umgang mit
-Selbstzahlerterminen geregelt werden (vgl. die Antwort der Bundesregierung 
-auf Bundestagsdrucksache 21/1124, wonach mögliche Schritte im
-Erarbeitungsprozess mitgeprüft werden)?
+23. Wann will die Bundesregierung den im Koalitionsvertrag zwischen CDU, 
+CSU und SPD angekündigten Gesetzentwurf zu einem verbindlichen
+Primärversorgungssystem vorlegen, und wie sollen darin die Termingarantie 
+und der Umgang mit Selbstzahlerterminen geregelt werden (vgl. die
+Antwort der Bundesregierung auf Bundestagsdrucksache 21/1124, wonach 
+mögliche Schritte im Erarbeitungsprozess mitgeprüft werden)?
 24. Welche Erkenntnisse hat die Bundesregierung darüber, dass eine
 Verringerung des ambulanten Angebots für gesetzlich Versicherte zu einer
 vermehrten Inanspruchnahme von Notaufnahmen und zu vermeidbaren 
-(kurz-)stationären Aufnahmen führt, und wie berücksichtigt sie dies bei 
-der Finanzierung ambulanter Leistungen in Notaufnahmen im Rahmen der 
+(kurz)stationären Aufnahmen führt, und wie berücksichtigt sie dies bei der 
+Finanzierung ambulanter Leistungen in Notaufnahmen im Rahmen der 
 Reform der Notfallversorgung?
 25. Sieht die Bundesregierung Regelungsbedarf, damit Patientinnen und
 Patienten erkennen können, ob eine Praxis einen vollen oder einen hälftigen 
@@ -403,5 +393,3 @@ Katharina Dröge, Britta Haßelmann und Fraktion
 Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
 Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
 ISSN 0722-8333
-Vorabfassung - w
-ird durch die lektorierte Version ersetzt.
