@@ -1,0 +1,226 @@
+Deutscher Bundestag Drucksache 21/9764
+21. Wahlperiode 11.12.2026
+Antwort 
+der Bundesregierung 
+auf die Kleine Anfrage der Abgeordneten Robin Jünger, Ruben Rupp, 
+Alexander Arpaschi, weiterer Abgeordneter und der Fraktion der AfD 
+– Drucksache 21/9478 –
+Identitäts- und Berechtigungsmanagement in der Bundesverwaltung
+V o r b e m e r k u n g  d e r  F r a g e s t e l l e r
+Ein erfolgreicher Cyberangriff setzt nicht zwingend voraus, dass ein Angreifer 
+fortlaufend technische Schutzmechanismen überwindet. Nach einem initialen 
+Zugang können kompromittierte Benutzerkonten, übermäßige Zugriffsrechte, 
+dauerhaft vorhandene Administrationsrechte oder unzureichend geschützte 
+technische Konten dazu führen, dass weitere Systeme und Daten erreichbar 
+werden. Für die Begrenzung eines bereits erfolgten Eindringens sind daher das 
+Identitäts- und Berechtigungsmanagement, die Mehrfaktorauthentisierung und 
+die Kontrolle privilegierter Zugänge von besonderer Bedeutung.
+Der Cyberangriff auf die Berliner Landesverwaltung verdeutlicht allgemein, 
+welche Folgen entstehen können, wenn ein Angreifer über einen längeren 
+Zeitraum Datenbestände erreicht. Öffentlich ist bislang nicht abschließend
+geklärt, welche konkreten Berechtigungen bei diesem Angriff kompromittiert 
+wurden. Die Fragesteller treffen hierzu keine Tatsachenfeststellung. Der
+Vorfall gibt jedoch Anlass, die entsprechenden Schutzmechanismen innerhalb der 
+Bundesverwaltung zu untersuchen (www.berlin.de/cyberangriff/informatione
+n-fuer-buergerinnen-und-buerger/).
+Das IT-Grundschutz-Kompendium des Bundesamtes für Sicherheit in der 
+Informationstechnik (BSI) behandelt das Identitäts- und
+Berechtigungsmanagement als eigenen Baustein. Ziel ist danach, den Zugriff auf diejenigen IT-
+Ressourcen und Informationen zu beschränken, die für die jeweilige Tätigkeit 
+benötigt werden und für die eine Autorisierung vorliegt. Hierzu gehören
+Prozesse zur Vergabe, Änderung, Kontrolle und zum Entzug von Berechtigungen. 
+Damit wird zugleich das Prinzip unterstützt, Rechte auf das erforderliche Maß 
+zu begrenzen (www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Grundschut
+z/IT-GS-Kompendium/IT_Grundschutz_Kompendium_Edition2023.pdf?__bl
+ob=publicationFile&v=4).
+Das im Juli 2026 beschlossene Programm „CyberGovSecure“ enthält für den 
+Bereich „Daten- und Zugriffsschutz“ ausdrücklich die Verschlüsselung, ein 
+zentrales Identity-and-Access-Management sowie die zentrale Bereitstellung 
+einer Lösung für Mehrfaktorauthentisierung. Daneben sollen einheitliche
+Sicherheitsrichtlinien für Clients, Server und Active Directory die Möglichkeit 
+lateraler Bewegungen eines Angreifers begrenzen. Für die einzelnen
+Maßnahmen soll die Koordinatorin oder der Koordinator der Bundesregierung für In-
+Die Antwort wurde namens der Bundesregierung mit Schreiben des Bundesministeriums für Digitales und
+Staatsmordernisierung vom 11. Dezember 2026 übermittelt.
+Die Drucksache enthält zusätzlich – in kleinerer Schrifttype – den Fragetext.
+formationssicherheit im Benehmen mit den Ressorts Zielwerte festlegen 
+(https://bmds.bund.de/aktuelles/pressemitteilungen/detail/digitale-wehrhaftigk
+eit-des-staates-staerken).
+Nach § 43 des BSI-Gesetzes (BSIG) trägt die jeweilige Einrichtungsleitung 
+die Verantwortung dafür, die Voraussetzungen zur Gewährleistung der
+Informationssicherheit zu schaffen. Nach § 45 BSIG haben die
+Informationssicherheitsbeauftragten der Einrichtungen ein Informationssicherheitskonzept zu
+erstellen, das mindestens die Vorgaben des Bundesamtes erfüllt; sie wirken auf 
+dessen operative Umsetzung hin und kontrollieren diese.
+Von besonderer Bedeutung sind privilegierte Konten. Mit administrativen 
+Rechten lassen sich Konfigurationen ändern, weitere Benutzerkonten anlegen 
+oder Zugriffsrechte erweitern. Eine Sicherheitsarchitektur muss deshalb neben 
+der Zahl solcher Konten auch deren Nutzung, Trennung von gewöhnlichen 
+Benutzerkonten, zeitliche Begrenzung und Protokollierung betrachten.
+Privileged-Access-Management-Systeme können dazu dienen, privilegierte
+Berechtigungen bedarfsbezogen und kontrolliert bereitzustellen. Ein weiteres Risiko 
+entsteht durch gespeicherte Zugangsdaten und sogenannte Secrets. Passwörter, 
+Zugangstoken, Schlüssel oder sonstige Authentisierungsinformationen, die in 
+Dokumenten, Skripten oder Konfigurationsdateien ungeschützt abgelegt
+werden, können nach der Kompromittierung eines Systems den Zugriff auf
+weitere Ressourcen ermöglichen. Für die parlamentarische Kontrolle ist deshalb 
+relevant, ob der Bund über technische oder organisatorische Verfahren
+verfügt, solche Ablagen systematisch zu erkennen und zu beseitigen.
+Die Bundesregierung hat in ihrer Antwort auf die Kleine Anfrage auf
+Bundestagsdrucksache 21/7929 bereits allgemein erklärt, Zero-Trust-Ansätze würden 
+ergänzend in Regierungsnetzen eingesetzt. Die Antwort lässt jedoch offen, in 
+welchem Umfang konkrete identitätsbezogene Schutzmaßnahmen bereits
+flächendeckend umgesetzt sind und welche verbindlichen Zielwerte hierfür
+bestehen.
+V o r b e m e r k u n g  d e r  B u n d e s r e g i e r u n g
+Die Bundesregierung misst dem Schutz der Informations- und
+Kommunikationstechnik des Bundes vor Cyberangriffen sowie der kontinuierlichen Härtung 
+der Regierungsnetze – insbesondere auch im Rahmen des am 22. Juli 2026
+beschlossenen Programms „CyberGovSecure“ – höchste Bedeutung bei. Die
+verbindlichen fachlichen und technischen Sicherheitsanforderungen für die
+Einrichtungen der Bundesverwaltung ergeben sich aus den Vorgaben des
+Bundesamtes für Sicherheit in der Informationstechnik (BSI), insbesondere dem IT-
+Grundschutz-Kompendium. Die operative Umsetzung, Überwachung und
+Risikobewertung obliegen im Rahmen der Ressortverantwortung nach § 43 und 
+§ 45 des BSI-Gesetzes (BSIG) den jeweiligen Einrichtungsleitungen.
+Soweit in den nachfolgenden Fragen um Auskunft zu konkreten statistischen 
+Umsetzungsquoten, Fallzahlen bestehender Ausnahmen oder Defizite,
+Kennzahlen aus dem Informationssicherheitscontrolling sowie zu konkreten
+technischen Details der Netzsegmentierung, Virtualisierungsinfrastruktur und 
+Schwachstellenbehebung, zu Ergebnissen von Sicherheitsprüfungen und
+Penetrationstests oder zu spezifischen Detektions-, Schutz- und Reaktionsabläufen, 
+Reaktionszeiten, Vorfallsanalysen und Übungserkenntnissen in der
+Bundesverwaltung ersucht wird, ist die Bundesregierung nach sorgfältiger Abwägung mit 
+dem parlamentarischen Informationsrecht zu dem Ergebnis gelangt, dass eine 
+Beantwortung dieser Fragen aus Gründen des Staatswohls nicht, auch nicht in 
+eingestufter Form, erfolgen kann.
+Eine Beantwortung der Fragen würde Erkenntnisse in einem solchen Umfang 
+darlegen, dass daraus unmittelbar oder mittelbar Rückschlüsse auf etwaige
+Verwundbarkeiten der IT-Infrastruktur des Bundes sowie auf Aufklärungs-,
+Detektions- und Reaktionsfähigkeiten sowie die Einsatzbereitschaft der Cyberabwehr 
+der Bundesverwaltung gezogen werden können. Eine Preisgabe dieser
+Informationen könnte schwerwiegende Nachteile bei der Aufklärung und Abwehr von 
+Cyberspionage und -sabotage mit sich bringen. Unbefugte Dritte –
+insbesondere staatlich gesteuerte Akteure und Cyberkriminelle – könnten daran ihre
+eigenen Maßnahmen zum Nachteil der Bundesrepublik Deutschland ausrichten. 
+Solche Informationen könnten gegebenenfalls auch zur Aufdeckung von 
+Schwachstellen der Cyberabwehr und der staatlichen Informations- und
+Kommunikationstechnik verwendet werden, die Cyberakteure gezielt für zukünftige 
+Angriffsoperationen ausnutzen können. Daraus können erhebliche negative 
+Folgewirkungen für die Funktionsfähigkeit der Bundesverwaltung und die
+Sicherheitslage in der Bundesrepublik Deutschland entstehen.
+ 1. Welche quantifizierten Zielwerte und Umsetzungsfristen wurden im
+Rahmen von „CyberGovSecure“ für ein zentrales Identitäts- und
+Berechtigungsmanagement sowie für die zentrale Bereitstellung einer
+Mehrfaktorauthentisierung in der Bundesverwaltung festgelegt?
+Das Programm „CyberGovSecure“ dient der strategischen Weiterentwicklung 
+und Härtung der Informationssicherheit in der Bundesverwaltung auf
+Grundlage der Vorgaben des Bundesamtes für Sicherheit in der
+Informationstechnik (BSI). Unter Steuerung des Lenkungskreises beim Bundesministerium für 
+Digitales und Staatsmodernisierung (BMDS) sowie unter Koordination des 
+Chief Information Security Officer Bund (CISO Bund) werden konkrete
+operative Maßnahmen in Jahreszyklen geplant, einrichtungsspezifisch analysiert und 
+umgesetzt; starre, anwendungsbereichsunabhängige Gesamt-Zielwerte werden 
+hierbei nicht festgelegt. Im Übrigen wird auf die Vorbemerkung der
+Bundesregierung verwiesen.
+ 2. Bei welchem Anteil der Einrichtungen der Bundesverwaltung ist
+Mehrfaktorauthentisierung mit Stand vom 30. September 2026 für sämtliche 
+extern erreichbaren administrativen Zugänge und für sämtliche
+privilegierten Fernzugriffe technisch verpflichtend umgesetzt?
+ 3. In wie vielen Einrichtungen bestehen für die in Frage 2 genannten
+Zugänge noch Ausnahmen von einer verpflichtenden
+Mehrfaktorauthentisierung, auf welchen Kategorien technischer oder organisatorischer 
+Gründe beruhen diese Ausnahmen, und bis wann sollen sie jeweils
+entfallen?
+Die Fragen 2 und 3 werden aufgrund des Sachzusammenhangs gemeinsam
+beantwortet.
+Eine gesonderte statistische Erfassung darüber, in welchem prozentualen
+Umfang eine Mehrfaktorauthentisierung innerhalb der gesamten Bundesverwaltung 
+umgesetzt ist oder in wie vielen Einrichtungen gegebenenfalls Ausnahmen
+bestehen, findet nicht statt. Die verbindlichen Anforderungen an die
+Authentisierung ergeben sich aus dem IT-Grundschutz des BSI; die Umsetzung und
+Kontrolle obliegen im Rahmen der Ressortverantwortung den jeweiligen
+Einrichtungsleitungen (§§ 43, 45 BSIG). Im Übrigen wird auf die Vorbemerkung der 
+Bundesregierung verwiesen.
+ 4. Bei welchem Anteil der Einrichtungen der Bundesverwaltung sind
+gewöhnliche Benutzerkonten und administrative Konten technisch
+getrennt, sodass dauerhaftes Arbeiten mit privilegierten Rechten vermieden 
+wird?
+Es wird auf die Antwort zu den Fragen 2 und 3 verwiesen.
+Die technische Trennung von gewöhnlichen Benutzerkonten und
+administrativen Konten ist in den verbindlichen Vorgaben des IT-Grundschutzes
+verankert.
+Im Übrigen wird auf die Vorbemerkung der Bundesregierung verwiesen.
+ 5. In welchem Umfang werden für privilegierte Zugänge in der
+Bundesverwaltung Lösungen eingesetzt, die Administrationsrechte bedarfsbezogen, 
+zeitlich begrenzt und protokolliert bereitstellen, und welchen Zielwert 
+verfolgt die Bundesregierung hierfür bis Ende 2027?
+Zum konkreten Einsatzumfang entsprechender Lösungen liegen der
+Bundesregierung keine zentral erhobenen Daten vor. Die BSI-Standards legen jedoch 
+fest, dass geeignete Prozesse sowie eine Protokollierung für privilegierte
+Zugriffsrechte zu etablieren sind. Perspektivisch sollen die einschlägigen
+Anforderungen im Rahmen des Grundschutz++ verbindlich verankert werden. Eine 
+Vorgabe zum Einsatz bestimmter technischer Produkte oder spezifischer
+Lösungen ist nicht geplant.
+ 6. Welche Vorgaben bestehen zur regelmäßigen Rezertifizierung von
+Benutzer- und Administrationsberechtigungen, und bei wie vielen
+Einrichtungen wurden im Rahmen der jüngsten Basisdatenerhebung Defizite 
+beim zeitgerechten Entzug nicht mehr erforderlicher Berechtigungen 
+festgestellt?
+Verbindliche Vorgaben zur regelmäßigen Überprüfung von Benutzer- und
+Administrationsberechtigungen ergeben sich aus den Bausteinen ORP.4
+„Identitäts- und Berechtigungsmanagement“ und OPS. 1.1.2 „Ordnungsgemäße IT-
+Administration“ des IT-Grundschutz-Kompendiums sowie aus der Praktik
+„Berechtigung“ des Anwenderkatalogs Grundschutz++. Aussagen über die Anzahl 
+von Einrichtungen mit konkreten Defiziten beim zeitgerechten Entzug von
+Berechtigungen lassen sich aus der Basisdatenerhebung nicht ableiten. Im
+Übrigen wird auf die Vorbemerkung der Bundesregierung verwiesen.
+ 7. Welche technischen oder organisatorischen Verfahren bestehen in der 
+Bundesverwaltung, um ungeschützt in Dokumenten, Skripten,
+Konfigurationsdateien oder vergleichbaren Ablagen gespeicherte Passwörter, 
+Schlüssel, Zugangstoken oder sonstige Authentisierungsinformationen 
+zu erkennen und zu beseitigen?
+Eine zentrale Erfassung einzelner technischer oder organisatorischer Verfahren 
+erfolgt nicht; die Umsetzung obliegt den Einrichtungen der Bundesverwaltung 
+in eigener Zuständigkeit (§§ 43, 45 BSIG). Die maßgeblichen
+Sicherheitsanforderungen hierzu sind im IT-Grundschutz sowie im Grundschutz++ festgelegt.
+ 8. Welche Anforderungen gelten für technische Konten, Servicekonten
+sowie Zugänge externer IT-Dienstleister hinsichtlich
+Mehrfaktorauthentisierung, zeitlicher Begrenzung, zulässiger Berechtigungen und
+Protokollierung ihrer Nutzung?
+Die Sicherheitsanforderungen für technische Konten, Servicekonten sowie
+Zugänge externer IT-Dienstleister ergeben sich aus den Bausteinen ORP.4
+„Identitäts- und Berechtigungsmanagement“, OPS. 1.1.2 „Ordnungsgemäße IT-
+Administration“, OPS. 1.2.5 „Fernwartung“ und OPS. 1.1.5 „Protokollierung“ des 
+IT-Grundschutzes sowie aus den Praktiken „Berechtigung“ und „Detektion“ 
+des Anwenderkatalogs Grundschutz++. Die Umsetzung und Überwachung
+obliegen den jeweiligen Einrichtungen im Rahmen ihrer Ressortverantwortung.
+ 9. Welche Vorgaben bestehen nach einem erheblichen Sicherheitsvorfall für 
+den unverzüglichen Austausch kompromittierter oder möglicherweise 
+kompromittierter Passwörter, privilegierter Zugangsdaten, Token, 
+Schlüssel und Zertifikate, und wird die Durchführung dieser Maßnahmen 
+zentral nachverfolgt?
+Die einschlägigen Anforderungen nach einem Sicherheitsvorfall sind in den IT-
+Grundschutz-Bausteinen ORP.4 „Identitäts- und Berechtigungsmanagement“ 
+und DER.2.1 „Behandlung von Sicherheitsvorfällen“ sowie in der
+Grundschutz++-Praktik „Sicherheitsvorfallbehandlung“ verankert. Die operative 
+Empfehlung des BSI sieht vor, nach einem erheblichen Sicherheitsvorfall
+kompromittierte oder möglicherweise kompromittierte Zugangsdaten, Token, 
+Schlüssel und Zertifikate unverzüglich auszutauschen. Eine zentrale
+Nachverfolgung dieser Maßnahmen findet nicht statt; die Umsetzung, Nachverfolgung 
+und Kontrolle obliegen den jeweils betroffenen Einrichtungen und deren IT-
+Dienstleistern.
+10. Welche Kennzahlen verwendet die Bundesregierung im Rahmen des
+Informationssicherheitscontrollings, um die Zahl dauerhaft privilegierter 
+Konten, verwaister Benutzerkonten, übermäßiger Berechtigungen und 
+nicht fristgerecht überprüfter Zugriffsrechte zu erfassen, und welche
+aggregierten Ausgangswerte liegen ihr hierzu für 2026 vor?
+Im Jahr 2026 wurde die erste Phase des Informationssicherheitscontrollings 
+(IS-Controlling) mit dem Instrument der Basisdatenerhebung auf Grundlage 
+des IT-Grundschutz-Kompendiums umgesetzt. Eine schrittweise
+Weiterentwicklung des IS-Controllings um quantitative Messgrößen ist ab dem Jahr 2027 
+vorgesehen. Aggregierte Ausgangswerte für das Jahr 2026 liegen
+dementsprechend noch nicht vor.
+Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
+Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
+ISSN 0722-8333

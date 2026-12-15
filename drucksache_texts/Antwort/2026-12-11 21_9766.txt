@@ -1,0 +1,198 @@
+Deutscher Bundestag Drucksache 21/9766
+21. Wahlperiode 11.12.2026
+Antwort 
+der Bundesregierung 
+auf die Kleine Anfrage der Abgeordneten Robin Jünger, Ruben Rupp, 
+Alexander Arpaschi, weiterer Abgeordneter und der Fraktion der AfD 
+– Drucksache 21/9468 –
+Schwachstellenmanagement und Sicherheitsprüfungen in der Bundesverwaltung
+V o r b e m e r k u n g  d e r  F r a g e s t e l l e r
+Der initiale Zugang zu einem Informationssystem kann auf unterschiedlichen 
+technischen oder organisatorischen Ursachen beruhen. Dazu gehören unter
+anderem öffentlich erreichbare verwundbare Dienste, nicht rechtzeitig
+eingespielte Sicherheitsupdates, Fehlkonfigurationen, kompromittierte
+Zugangsdaten oder Schwachstellen in Komponenten und Dienstleistungen Dritter. Für 
+eine belastbare Sicherheitsarchitektur ist daher wesentlich, dass die
+Bundesverwaltung ihre eingesetzten Systeme und extern erreichbaren Angriffsflächen 
+kennt, Schwachstellen kontinuierlich bewertet und kritische Befunde
+innerhalb risikoadäquater Zeiträume beseitigt.
+Zum konkreten initialen Angriffsvektor des Cyberangriffs auf die Berliner 
+Verwaltung liegen öffentlich mit Stand der Fragesteller keine abschließend
+bestätigten Erkenntnisse vor. Der Fall unterstreicht aber die Bedeutung einer
+Sicherheitsarchitektur, die unterschiedliche Eintrittsmöglichkeiten berücksichtigt 
+und bekannte Schwachstellen systematisch reduziert. Das Bundesamt für
+Sicherheit in der Informationstechnik hat im Oktober 2025 auf erhebliche
+Defizite der Cybersicherheit in der Bundesverwaltung hingewiesen und dabei
+insbesondere zunehmende Digitalisierung mit nicht hinreichend geschützten
+Angriffsflächen als Problem benannt. Zudem verwies das Bundesamt darauf, 
+dass Einrichtungen des Bundes teilweise gemeinsame Netz- und
+Lieferstrukturen nutzen und eine nicht hinreichend geschützte Einrichtung dadurch ein 
+Einfallstor darstellen könne (www.bundestag.de/resource/blob/1114918/21-4-
+069-Stellungnahme-BSI-NIS-2-Richtlinie-21-1501.pdf).
+Das Kabinett hat mit „CyberGovSecure“ sowohl das Assetmanagement als 
+auch das Schwachstellenmanagement zu eigenen Handlungsfeldern erklärt. 
+Beim Assetmanagement sollen Risiken durch undokumentierte und veraltete 
+Komponenten identifiziert werden. Beim Schwachstellenmanagement soll ein 
+entsprechender Prozess gemäß BSI-Gesetz in den Einrichtungen der
+Bundesverwaltung aufgebaut werden, einschließlich behördeninterner
+Schwachstellenscans (https://bmds.bund.de/aktuelles/pressemitteilungen/detail/digitale-we
+hrhaftigkeit-des-staates-staerken).
+Das geltende BSI-Gesetz (§ 15 BSI-Gesetz (BSIG)) eröffnet dem Bundesamt 
+darüber hinaus Möglichkeiten, bestimmte öffentlich erreichbare
+informationstechnische Systeme auf bekannte Schwachstellen oder andere Sicherheitsrisi-
+Die Antwort wurde namens der Bundesregierung mit Schreiben des Bundesministeriums für Digitales und
+Staatsmodernisierung vom 11. Dezember 2026 übermittelt.
+Die Drucksache enthält zusätzlich – in kleinerer Schrifttype – den Fragetext.
+ken zu überprüfen. Erkennt das Bundesamt dabei bei einer Einrichtung der 
+Bundesverwaltung ein Risiko, sind die Verantwortlichen sowie die
+zuständigen Informationssicherheitsbeauftragten zu informieren.
+Ein Schwachstellenmanagement setzt ein belastbares Inventar der eingesetzten 
+Komponenten voraus. Nur wenn bekannt ist, wo eine bestimmte
+Softwareversion, ein bestimmtes Gerät oder ein externer Dienst eingesetzt wird, kann eine 
+neu bekannt gewordene kritische Schwachstelle vollständig bewertet werden. 
+Neben automatisierten Schwachstellenscans können unabhängige
+Penetrationstests Schwächen in Konfiguration, Zugriffssteuerung oder Zusammenspiel 
+verschiedener Komponenten aufdecken. Entscheidend ist dabei die
+Nachverfolgung der Befunde. Ein festgestellter kritischer oder hoher Befund erhöht 
+die Sicherheit erst dann, wenn er beseitigt oder durch nachweislich wirksame 
+Ersatzmaßnahmen kompensiert wurde.
+Nach § 45 des BSI-Gesetzes haben Informationssicherheitsbeauftragte der 
+Einrichtungen ein Sicherheitskonzept zu erstellen und auf dessen operative 
+Umsetzung hinzuwirken. Das Bundesamt ist nach § 7 des BSI-Gesetzes
+berechtigt, den Stand der Informationssicherheit in der Bundesverwaltung zu
+erheben und zu bewerten. Die Ergebnisse der jährlichen Basisdatenerhebung 
+werden nach Angaben des Bundesamts für Sicherheit in der
+Informationstechnik (BSI) validiert und fließen in die strategische Steuerung ein.
+V o r b e m e r k u n g  d e r  B u n d e s r e g i e r u n g
+Die Bundesregierung misst dem Schutz der Informations- und
+Kommunikationstechnik des Bundes vor Cyberangriffen sowie der kontinuierlichen Härtung 
+der Regierungsnetze – insbesondere auch im Rahmen des am 22. Juli 2026
+beschlossenen Programms „CyberGovSecure“ – höchste Bedeutung bei. Die
+verbindlichen fachlichen und technischen Sicherheitsanforderungen für die
+Einrichtungen der Bundesverwaltung ergeben sich aus den Vorgaben des
+Bundesamtes für Sicherheit in der Informationstechnik (BSI), insbesondere dem IT-
+Grundschutz-Kompendium. Die operative Umsetzung, Überwachung und
+Risikobewertung obliegen im Rahmen der Ressortverantwortung nach § 43 und 
+§ 45 des BSI-Gesetzes den jeweiligen Einrichtungsleitungen.
+Soweit in den nachfolgenden Fragen um Auskunft zu konkreten statistischen 
+Umsetzungsquoten, Fallzahlen bestehender Ausnahmen oder Defizite,
+Kennzahlen aus dem Informationssicherheitscontrolling sowie zu konkreten
+technischen Details der Netzsegmentierung, Virtualisierungsinfrastruktur und 
+Schwachstellenbehebung, zu Ergebnissen von Sicherheitsprüfungen und
+Penetrationstests oder zu spezifischen Detektions-, Schutz- und Reaktionsabläufen, 
+Reaktionszeiten, Vorfallsanalysen und Übungserkenntnissen in der
+Bundesverwaltung ersucht wird, ist die Bundesregierung nach sorgfältiger Abwägung mit 
+dem parlamentarischen Informationsrecht zu dem Ergebnis gelangt, dass eine 
+Beantwortung dieser Fragen aus Gründen des Staatswohls nicht, auch nicht in 
+eingestufter Form, erfolgen kann.
+Eine Beantwortung der Fragen würde Erkenntnisse in einem solchen Umfang 
+darlegen, dass daraus unmittelbar oder mittelbar Rückschlüsse auf etwaige
+Verwundbarkeiten der IT-Infrastruktur des Bundes sowie auf Aufklärungs-,
+Detektions- und Reaktionsfähigkeiten sowie die Einsatzbereitschaft der Cyberabwehr 
+der Bundesverwaltung gezogen werden können. Eine Preisgabe dieser
+Informationen könnte schwerwiegende Nachteile bei der Aufklärung und Abwehr von 
+Cyberspionage und -sabotage mit sich bringen. Unbefugte Dritte –
+insbesondere staatlich gesteuerte Akteure und Cyberkriminelle – könnten daran ihre
+eigenen Maßnahmen zum Nachteil der Bundesrepublik Deutschland ausrichten. 
+Solche Informationen könnten gegebenenfalls auch zur Aufdeckung von 
+Schwachstellen der Cyberabwehr und der staatlichen Informations- und
+Kommunikationstechnik verwendet werden, die Cyberakteure gezielt für zukünftige
+Angriffsoperationen ausnutzen können. Daraus können erhebliche negative 
+Folgewirkungen für die Funktionsfähigkeit der Bundesverwaltung und die
+Sicherheitslage in der Bundesrepublik Deutschland entstehen.
+1. Bei welchem Anteil der Einrichtungen der Bundesverwaltung liegt nach 
+der jüngsten Basisdatenerhebung ein nach den Vorgaben des Bundesamtes 
+für Sicherheit in der Informationstechnik vollständiges und hinreichend 
+aktuelles Inventar der für das Schwachstellenmanagement relevanten 
+Hardware-, Software-, Cloud- und sonstigen IT-Komponenten vor?
+Von einer Mitteilung konkreter statistischer Umsetzungsquoten aus der
+Basisdatenerhebung sieht die Bundesregierung aus den in der Vorbemerkung
+dargelegten Gründen des Staatswohls ab.
+2. Bei wie vielen Einrichtungen wurden im Jahr 2026 im Rahmen von
+Prüfungen des Bundesamtes für Sicherheit in der Informationstechnik
+öffentlich erreichbare Systeme oder Dienste festgestellt, die der jeweiligen
+Einrichtung zuvor nicht vollständig in ihrem Assetbestand oder ihrer
+dokumentierten externen Angriffsfläche zugeordnet waren?
+Von einer Mitteilung konkreter statistischer Umsetzungsquoten aus der
+Basisdatenerhebung sieht die Bundesregierung aus den in der Vorbemerkung
+dargelegten Gründen des Staatswohls ab.
+3. Welche Zielwerte und Fristen hat die Koordinatorin oder der Koordinator 
+der Bundesregierung für Informationssicherheit im Rahmen von „CyberG-
+ovSecure“ für den Aufbau eines kontinuierlichen
+Schwachstellenmanagements und regelmäßiger behördeninterner Schwachstellenscans festgelegt?
+Das Programm „CyberGovSecure“ dient der strategischen Weiterentwicklung 
+und Härtung der Informationssicherheit in der Bundesverwaltung auf
+Grundlage der Vorgaben des BSI. Unter Steuerung des Lenkungskreises beim
+Bundesministerium für Digitales und Staatsmodernisierung (BMDS) sowie unter 
+Koordination des Chief Information Security Officer Bund (CISO Bund)
+werden konkrete operative Maßnahmen – einschließlich solcher im Bereich des 
+Schwachstellenmanagements – in Jahreszyklen geplant, einrichtungsspezifisch 
+analysiert und umgesetzt; starr quantifizierte Gesamt-Zielwerte werden hierbei 
+nicht festgelegt.
+4. Nach welchen verbindlichen oder ressortübergreifend empfohlenen Fristen 
+müssen als kritisch oder hoch bewertete technische Schwachstellen in
+Einrichtungen der Bundesverwaltung behoben, kompensiert oder einer
+dokumentierten Risikoentscheidung zugeführt werden?
+Die Festlegung konkreter Fristen richtet sich nach dem jeweiligen Schutzbedarf 
+und der Risikobewertung und obliegt nach § 43 und § 45 des BSI-Gesetzes den 
+jeweiligen Einrichtungen.
+5. Wie viele als kritisch beziehungsweise hoch bewertete Schwachstellen 
+waren in Einrichtungen der Bundesverwaltung über die nach den jeweils 
+anzuwendenden Vorgaben vorgesehene Behebungsfrist hinaus offen, und 
+wie viele davon waren bereits länger als drei beziehungsweise sechs
+Monate offen?
+Von einer Mitteilung der Anzahl offener oder überfälliger technischer 
+Schwachstellen in Einrichtungen der Bundesverwaltung sieht die
+Bundesregierung aus den in der Vorbemerkung dargelegten Gründen des Staatswohls ab.
+6. Welche verbindlichen oder empfohlenen Vorgaben bestehen hinsichtlich 
+Häufigkeit, Umfang und Unabhängigkeit von Penetrationstests für
+besonders schutzbedürftige Informationssysteme der Bundesverwaltung?
+Die Anforderungen an die regelmäßige Überprüfung der
+Informationssicherheit – einschließlich der Durchführung von Audits, Revisionen und technischen 
+Sicherheitsprüfungen wie Penetrationstests für besonders schutzbedürftige
+Systeme – ergeben sich aus dem IT-Grundschutz des BSI, insbesondere den
+Bausteinen DER.3.1 „Audits und Revisionen“ und ISMS. 1
+„Sicherheitsmanagement“, sowie den einschlägigen Empfehlungen und Leitfäden des BSI. Die 
+konkrete Festlegung von Häufigkeit, Umfang und Durchführung obliegt nach 
+§ 43 und § 45 des BSI-Gesetzes den jeweiligen Einrichtungen.
+7. Bei welchem Anteil der obersten Bundesbehörden und der nach § 29 des 
+BSI-Gesetzes erfassten IT-Dienstleister wurde mindestens ein
+unabhängiger Penetrationstest wesentlicher produktiver IT-Infrastrukturen
+durchgeführt?
+Von einer Mitteilung konkreter statistischer Quoten zur Durchführung von
+Penetrationstests bei obersten Bundesbehörden und IT-Dienstleistern des Bundes 
+sieht die Bundesregierung aus den in der Vorbemerkung dargelegten Gründen 
+des Staatswohls ab.
+8. Wie viele kritische oder hohe Feststellungen aus Penetrationstests,
+Standardrevisionen oder vergleichbaren Sicherheitsprüfungen sind noch nicht 
+abschließend beseitigt, obwohl die für ihre Behandlung festgelegte Frist 
+bereits abgelaufen war?
+Von einer Mitteilung der Anzahl noch nicht abschließend beseitigter kritischer 
+oder hoher Feststellungen aus Penetrationstests, Standardrevisionen oder
+vergleichbaren Sicherheitsprüfungen sieht die Bundesregierung aus den in der
+Vorbemerkung dargelegten Gründen des Staatswohls ab.
+9. Bei wie vielen Einrichtungen bestehen nach den jüngsten der
+Bundesregierung vorliegenden Erhebungen noch wesentliche Abweichungen
+zwischen dem nach § 45 des BSI-Gesetzes erforderlichen
+Informationssicherheitskonzept und dessen tatsächlicher technischer oder organisatorischer 
+Umsetzung?
+Von einer Mitteilung der Anzahl von Einrichtungen mit festgestellten
+Abweichungen zwischen Informationssicherheitskonzept und operativer Umsetzung 
+sieht die Bundesregierung aus den in der Vorbemerkung dargelegten Gründen 
+des Staatswohls ab.
+10. Welche wiederkehrenden Kategorien von Sicherheitsmängeln wurden in 
+den Jahren 2025 und 2026 bei mehreren Einrichtungen der
+Bundesverwaltung festgestellt, und welche ressortübergreifenden Maßnahmen hat 
+die Bundesregierung jeweils eingeleitet, um diese systematischen
+Wiederholungsbefunde zu beseitigen?
+Die Bundesregierung greift ressortübergreifend relevante Erkenntnisse zur
+Informationssicherheit kontinuierlich im Rahmen der Weiterentwicklung der 
+BSI-Vorgaben, der Beratungstätigkeit des BSI sowie der strategischen
+Maßnahmensteuerung – insbesondere im Rahmen des Programms „CyberGovSecure“ – 
+auf. Von einer Mitteilung konkreter wiederkehrender Mängelkategorien oder 
+systematischer Befunde in den Einrichtungen der Bundesverwaltung sieht die 
+Bundesregierung aus den in der Vorbemerkung dargelegten Gründen des 
+Staatswohls ab.
+Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
+Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
+ISSN 0722-8333

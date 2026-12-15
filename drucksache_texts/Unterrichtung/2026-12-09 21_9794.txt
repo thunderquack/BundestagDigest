@@ -1,0 +1,774 @@
+Unterrichtung 
+durch die Bundesregierung 
+Bericht über die Datenverarbeitungen durch die Registermodernisierungsbehörde 
+Inhal tsverzeichnis  
+Seite 
+Abbildungsverzeichnis ................................................................................. 3 
+Tabellenverzeichnis ...................................................................................... 3 
+Abkürzungsverzeichnis ............................................................................... 4 
+Ausgangslage ................................................................................................ 5 
+Identitätsdatenabruf (Entwicklungsstand) ................................................ 6 
+Funktionsumfang des Fachverfahrens IDA ................................................... 6 
+Anwendungsfälle des Fachverfahrens IDA ................................................... 7 
+Technische Voraussetzungen für Datenabrufe über das Fachverfahren 
+IDA ................................................................................................................ 8 
+Anschlussvorhaben und Datenübermittlungen seit 2023 ......................... 9 
+Melderegister (IAV Hessen) .......................................................................... 11 
+Stammsatzdatei der Datenstelle der Rentenversicherung gemäß 
+§ 150 SGB VI und Versichertenkonten der Rentenversicherungsträger
+gemäß § 149 SGB VI ..................................................................................... 11 
+Bei der Bundesagentur für Arbeit systematisch geführte 
+personenbezogene Datenbestände nach SGB III und bei den Trägern 
+der Grundsicherung für Arbeitsuchende systematisch geführte 
+personenbezogene Datenbestände nach SGB II .............................................  12 
+Zentrales Unternehmerverzeichnis der gesetzlichen 
+Unfallversicherung .........................................................................................  13 
+Fahreignungsregister ......................................................................................  13 
+Zugeleitet mit Schreiben des Bundesministeriums für Digitales und Staatsmodernisierung vom 9. Dezember 2026 
+gemäß § 16 Absatz 1 des Identifikationsnummerngesetzes. 
+Deutscher Bundestag Drucksache 21/9794 
+21. Wahlperiode 09.12.2026 V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+ Seite 
+Nationales Waffenregister ..............................................................................  13 
+Bei den Wohngeldbehörden nach § 24 des Wohngeldgesetzes 
+systematisch geführte personenbezogene Datenbestände zu 
+Leistungsempfängern (IAV Hessen) ..............................................................  14 
+Anfragen nach Artikel 15 DSGVO .............................................................  15 
+Aufgetretene Dateninkonsistenzen .............................................................  16 
+Ausblick ........................................................................................................  17 
+Datenschutzrechtliche Prüfungen...................................................................  17 
+Weitere Anschlussvorhaben registerführender Stellen ..................................  17 
+Anschluss anderer öffentlicher Stellen über das Nationale Once-Only-
+Technical-System (NOOTS) ..........................................................................  18 
+Datenqualitätssicherungsprozesse nach § 10 Absatz 4 IDNrG ......................  18 
+ 
+Stand: September 2026 
+Kontakt: 
+Bundesverwaltungsamt,  
+Referat D III 2 – Registermodernisierung; Umsetzung IDNrG, DSC 
+ida@bva.bund.de 
+Disclaimer:  
+Finanziert durch die Europäische Union – NextGenerationEU. Die geäußerten Ansichten und Meinungen sind 
+ausschließlich die des Autors/der Autoren und spiegeln nicht unbedingt die Ansichten der Europäischen Union 
+oder der Europäischen Kommission wider. Weder die Europäische Union noch die Europäische Kommission 
+können für sie verantwortlich gemacht werden. 
+ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Abbildungsverzeichnis 
+ Seite 
+Abbildung:  Identitätsdatenabruf nach dem IDNrG ...................................  7 
+ 
+Tabellenverzeichnis 
+Tabelle 1:  Übersicht IDA-Anwendungsfälle ..........................................  7 
+Tabelle 2:  Register mit Echtdatenabruf über IDA ..................................  9 
+Tabelle 3:  Übersicht Anzahl der Echtdatenabrufe über IDA ..................  10 
+Tabelle 4:  Leistungsübersicht Register 1 Hessen....................................  11 
+Tabelle 5:  Leistungsübersicht Register 4/5 Rentenversicherung 
+Stammsatzdatei ......................................................................  11 
+Tabelle 6:  Leistungsübersicht Register 10 und 11A 
+Bundesagentur für Arbeit .......................................................  12 
+Tabelle 7:  Leistungsübersicht Register 14 DGUV..................................  13 
+Tabelle 8:  Leistungsübersicht Register 17 KBA .....................................  13 
+Tabelle 9:  Leistungsübersicht Register 28 BVA .....................................  13 
+Tabelle 10:  Leistungsübersicht Register 35 Hessen..................................  14 
+Tabelle 11:  Übersicht der laufenden Anschlussvorhaben an IDA ............  17 
+ 
+ 
+ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Abkürzungsverzeichnis 
+BA .................................................................................................................................... Bundesagentur für Arbeit 
+BVA .................................................................................................................................... Bundesverwaltungsamt 
+BZSt .......................................................................................................................... Bundeszentralamt für Steuern 
+DGUV ..................................................................................................... Deutsche Gesetzliche Unfallversicherung 
+DSC ........................................................................................................................................... Datenschutzcockpit 
+DSRV .............................................................................................................. Datenstelle der Rentenversicherung 
+DVDV .................................................................................................... Deutsches Verwaltungsdiensteverzeichnis 
+FAER ...................................................................................................................................... Fahreignungsregister 
+HMWEVW ................. Hessisches Ministerium für Wirtschaft, Energie, Verkehr, Wohnen und ländlichen Raum 
+HZD ....................................................................................................... Hessische Zentrale für Datenverarbeitung 
+IAV .............................................................................................................................. Initiales Anschlussvorhaben 
+IDA ........................................................................................................................................... Identitätsdatenabruf 
+IDNr .............................................................................. Identifikationsnummer nach § 139b der Abgabenordnung 
+IDNrG ...................................................................................................................... Identifikationsnummerngesetz 
+IZ Initiale Zuordnung 
+KBA ....................................................................................................................................... Kraftfahrt-Bundesamt 
+NdB .............................................................................................................................................. Netze des Bundes 
+NOOTS ................................................................................................... Nationales Once-Only-Technical-System 
+NWR ............................................................................................................................... Nationales Waffenregister 
+OSCI ............................................................................................................... Online Services Computer Interface 
+RegMoG .................................................................................................................. Registermodernisierungsgesetz 
+REST ....................................................................................................................... Representational State Transfer 
+RMB ..................................................................................................................... Registermodernisierungsbehörde 
+RS ...................................................................................................................................... Registerführende Stellen 
+Steuer-ID .................................................... Steuerliche Identifikationsnummer nach § 139b der Abgabenordnung 
+VN ............................................................................................................ Verbindungsnetz im Sinne des IT-NetzG 
+XTA2 ................................................................................................................................. XÖV Transport Adapter 
+ZUV ................................................................................................................... Zentrales Unternehmerverzeichnis 
+ 
+ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Mit diesem Bericht wird der Deutsche Bundestag über die Datenverarbeitungen durch die
+Registermodernisierungsbehörde (RMB) gemäß § 16 Absatz 1 des Identifikationsnummerngesetzes (IDNrG) informiert. Zunächst 
+wird der aktuelle Entwicklungsstand des Identitätsdatenabrufverfahrens dargestellt, anschließend werden die seit 
+2023 durchgeführten Datenübermittlungen bewertet. Zudem wird ein Überblick über den aktuellen Stand des 
+fortlaufend weiterzuentwickelnden Konzeptes für die datenschutzrechtlichen Prüfungen nach § 8 Absatz 4 
+IDNrG, die Planung der weiteren Anschlussvorhaben sowie den Entwicklungsstand von perspektivisch
+bereitzustellenden Schnittstellen und Komponenten gegeben. 
+Ausgangslage 
+Die deutsche Verwaltungslandschaft steht vor einer umfassenden Modernisierung. Das im April 2021
+verabschiedete Registermodernisierungsgesetz (RegMoG) schafft die rechtliche Grundlage für ein registerübergreifendes 
+Identitätsmanagement und ist damit ein zentraler Baustein der Registermodernisierung. Das Gesetz verfolgt unter 
+anderem das Ziel, die Verwaltung bürgernäher, effizienter und digitaltauglicher zu gestalten. 
+Wichtiges Kernstück der Registermodernisierung ist das Identifikationsnummerngesetz (IDNrG). Mit dem
+Identifikationsnummerngesetz werden drei zentrale Ziele verfolgt (§ 1 IDNrG):  
+1. Die Einführung einer Identifikationsnummer (IDNr) nach § 139b der Abgabenordnung als zusätzliches
+Ordnungsmerkmal in für die Umsetzung des Onlinezugangsgesetzes besonders relevante Register des Bundes 
+und der Länder. Diese Register sind in der Anlage zu § 1 IDNrG aufgeführt. Als zusätzliches
+Ordnungsmerkmal dient die veränderungsfeste steuerliche Identifikationsnummer nach § 139b der Abgabenordnung 
+(Steuer-ID), die durch das Bundeszentralamt für Steuern (BZSt) vergeben und bereitgestellt wird. Die IDNr 
+ist als „nicht-sprechendes“ Ordnungsmerkmal ausgestaltet, da sie weder Informationen über die betroffene 
+Person enthält, noch Rückschlüsse auf diese zulässt. Die Identifikationsnummer nach § 1 IDNrG ist in
+rechtlicher Hinsicht von der zu steuerlichen Zwecken vergebenen Identifikationsnummer nach § 139b AO zu 
+unterscheiden, auch wenn die Ziffernfolge, aus der beide Nummern zusammengesetzt sind, identisch ist. Das 
+IDNrG regelt die Nutzung der Identifikationsnummer nach § 1 IDNrG für außersteuerliche Zwecke, wie zum 
+Zwecke des Erbringens von Verwaltungsleistungen nach dem Onlinezugangsgesetz und für den
+Registerzensus. 
+2. Die Verbesserung der Datenqualität gespeicherter personenbezogener Daten in den in der Anlage zu 
+§ 1 IDNrG genannten Registern durch Abruf und Übernahme aktueller Personendaten (§ 4 Absatz 2 
+und 3 IDNrG) aus dem Datenbestand des BZSt. 
+3. Die Verringerung der Notwendigkeit einer erneuten Beibringung von Daten durch Bürgerinnen und Bürger, 
+die bereits bei öffentlichen Stellen vorhanden sind (Umsetzung des Once-Only-Prinzips).  
+Damit öffentliche Stellen, die Register gemäß Anlage zum IDNrG führen (registerführende Stellen – RS), in der 
+Lage sind, die IDNr sowie die weiteren Personendaten beim BZSt abzurufen, hat das Bundesverwaltungsamt das 
+Fachverfahren Identitätsdatenabruf (IDA) entwickelt. Es ermöglicht die automatisierte Abfrage und Übermittlung 
+von Personenstammdaten wie z.B. Name, Geburtsdatum, Anschrift und der IDNr an registerführende Stellen
+sowie an öffentliche Stellen, die Verwaltungsleistungen nach dem Onlinezugangsgesetz erbringen (§ 6 Absatz 2 
+IDNrG). Parallel dazu sorgt das Datenschutzcockpit (DSC), das im Auftrag des Bundesverwaltungsamts (BVA) 
+von der Freien Hansestadt Bremen betrieben wird, für Transparenz von Datenübermittlungen unter Nutzung der 
+IDNr. Beide Systeme schaffen die technischen Voraussetzungen für den registerübergreifenden Datenaustausch 
+unter Verwendung der IDNr.  
+Die seit 2023 durchgeführten Anschlussvorhaben weisen eine Trefferquote von bis zu 94 Prozent auf. Das
+bedeutet, die bisher angeschlossenen Register konnten zu den bei ihnen gespeicherten Personendaten die IDNr sowie 
+aktuelle Personendaten in bis zu 94 Prozent der Fälle im automatisierten Verfahren abrufen. Damit konnten für 
+die bisher angeschlossenen Register die zentralen Ziele – Ausrollen eines Ordnungsmerkmals sowie Steigerung 
+der Datenqualität – erreicht werden. Eine verbesserte Zuordnenbarkeit von Datensätzen zu Personen schafft eine 
+wichtige Voraussetzung für die Umsetzung des Once-Only-Prinzips, wonach Daten, die einmal erhoben wurden, 
+nach Wahl der betroffenen Personen nicht wiederholt angefordert werden müssen. Hierdurch kann die
+Notwendigkeit einer erneuten Beibringung von Daten durch Bürgerinnen und Bürger verringert werden. Der Roll-out und 
+die Speicherung der IDNr ist dabei eine zentrale Voraussetzung, um Personen im Rahmen der Übermittlung von 
+Nachweisen zwischen Registern und nachweisanfordernden Stellen eindeutig identifizieren zu können.  
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Identitätsdatenabruf (Entwicklungsstand)  
+Die Inbetriebnahme des Fachverfahrens Identitätsdatenabruf (IDA) erfolgte im September 2023 im Rahmen einer 
+technischen Erprobung mit dem Nationalen Waffenregister (NWR). Seitdem wurde das Fachverfahren
+kontinuierlich weiterentwickelt. Im Folgenden werden der Funktionsumfang, die Anwendungsfälle von IDA sowie die 
+technischen Voraussetzungen für die Durchführung eines Datenabrufs über IDA beschrieben.  
+Funktionsumfang des Fachverfahrens IDA 
+Registerführende Stellen rufen die IDNr sowie die weiteren Basisdaten über die Registermodernisierungsbehörde 
+aus dem Datenbestand des BZSt ab (§ 6 Absatz 1 Satz 1 IDNrG). Dieser Datenbestand des BZSt wird im
+Folgenden als Primärregister bezeichnet. Die Datenabrufersuchen werden gem. § 3 Absatz 2 IDNrG von der
+Registermodernisierungsbehörde an das BZSt weitergeleitet, sofern die Voraussetzungen zum Datenabruf gemäß § 6
+Absatz 4 IDNrG vorliegen. Das BZSt ordnet die über die Registermodernisierungsbehörde übermittelten Daten
+einem Datensatz zu und übermittelt die IDNr und aktuelle Personendaten gemäß § 4 Absatz 2 und 3 IDNrG. Für 
+diesen automatisierten Datenabruf hat die Registermodernisierungsbehörde das Fachverfahren IDA entwickelt, 
+damit registerführende Stellen ihren gesetzlichen Aufgaben nach § 2 IDNrG nachkommen können, die IDNr als 
+zusätzliches Ordnungsmerkmal zu Personendaten in ihre Register zu speichern, die in ihren Registern
+gespeicherten Daten (die den Datenkategorien des § 4 Absatz 2 und 3 IDNrG entsprechen) durch die beim BZSt
+gespeicherten Daten zu ersetzen und diese nach fachlichem Bedarf aktuell zu halten.  
+Öffentliche Stellen, die Verwaltungsleistungen nach dem Onlinezugangsgesetz erbringen, sollen die IDNr sowie 
+die aktuellen Personendaten bei der Registermodernisierungsbehörde abrufen (§ 6 Absatz 2 IDNrG). Auf diesem 
+Wege soll sichergestellt werden, dass öffentliche Stellen mit qualitätsgesicherten Personendaten arbeiten.  
+Die Registermodernisierungsbehörde verfügt über keinen eigenen Personendatenbestand, sondern bezieht seine 
+Informationen aus dem Datenbestand des BZSt. Das Fachverfahren IDA ist daher ein sogenanntes „Proxy-
+Register“, da es lediglich die Anfragen an das Primärregister (Datenbestand des BZSt) weiterleitet. 
+Die Trennung zwischen Proxy-Register und Primärregister bietet den Vorteil, dass registerführende Stellen den 
+Datenbestand des Primärregisters nutzen können, ohne die spezifischen Anbindungsanforderungen des
+Primärregisters selbst umsetzen zu müssen. Stattdessen müssen die registerführenden Stellen lediglich die Anforderungen 
+des Proxy-Registers umsetzen.  
+Diese Vorgehensweise ermöglicht es, zusätzliche Funktionen im Proxy-Register anzubieten, ohne dass
+entsprechende Anpassungen des Primärregisters erforderlich sind. Dazu gehören die automatisierte Beantwortung von 
+Datenabrufersuchen berechtigter öffentlicher Stellen, die Prüfung der Voraussetzungen zum Datenabruf, die 
+Überprüfung der Identität der abrufenden Stelle, die Standardkonformitätsprüfung der Datenübermittlungen
+sowie die Protokollierung nach § 9 Absatz 1 IDNrG zu den in § 9 Absatz 2 IDNrG genannten Zwecken. 
+Die IDNr und die ihr zugeordneten Daten werden in der sogenannten Steueridentifikationsnummern-Datenbank 
+des BZSt gespeichert und verwaltet. Wesentliche Datenbasis des BZSt sind die Daten der Meldebehörden, die 
+ihrerseits eigene Melderegister nach dem Bundesmeldegesetz (BMG) führen. Der Datenbestand des BZSt ist
+damit weitestgehend identisch mit den Meldedaten der Meldebehörden. Die Aktualität dieser Daten wird durch 
+einen etablierten und regelmäßig erfolgenden Datenaustausch zwischen den Meldebehörden und dem BZSt
+sichergestellt. 
+Das Datenschutzcockpit (DSC) dient insbesondere dazu, Datenübermittlungen zwischen öffentlichen Stellen
+unter Nutzung einer IDNr für die Bürgerinnen und Bürger transparent zu machen. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Abbildung:   Identitätsdatenabruf nach dem IDNrG  
+ 
+Anwendungsfälle des Fachverfahrens IDA 
+Das IDNrG sieht unterschiedliche Arten von Datenabrufen vor, die vom Fachverfahren IDA ermöglicht werden. 
+Voraussetzung für die Initiierung eines Datenabrufs ist das Vorhandensein der Mindestabrufdaten gemäß § 6
+Absatz 3 Nummer 1 oder 2 IDNrG. Zu den einzelnen Datenabrufen wurden unterschiedliche Anwendungsfälle
+definiert, die der folgenden Tabelle entnommen werden können. Die Anwendungsfälle unterscheiden dabei, ob ein 
+Datenabrufersuchen als einzelner Abruf oder als Massendatenabruf erfolgen soll. Zudem unterscheiden die
+Anwendungsfälle zwischen einer initialen Zuordnung (IZ), die im Rahmen der erstmaligen Datenübermittlung der 
+IDNr verwendet wird, und Abrufen, die zum Zwecke von Aktualisierungsabrufen und übrigen Abrufen verwendet 
+werden. Darüber hinaus wird zwischen den verschiedenen technischen Schnittstellen zum Datenabruf bei der 
+RMB unterschieden. 
+Die Priorisierung der Umsetzung der Anwendungsfälle erfolgte auf Grundlage des jeweiligen Bedarfs sowie der 
+Anforderungen der jeweiligen anzuschließenden registerführenden Stelle. Der aktuelle Umsetzungsstand der
+Anwendungsfälle kann der nachfolgenden Tabelle entnommen werden: 
+Tabelle 1:  Übersicht IDA-Anwendungsfälle  
+Rechtsgrundlage der Datenabrufe Anwendungsfälle Umsetzungsstand 
+§ 6 Absatz 3 Nummer 1 IDNrG:  
+Abruf mit Personendaten mit mindestens  
+• Familienname 
+• Wohnort 
+• Postleitzahl 
+• Geburtsdatum 
+Datenabrufe mit Personendaten (Einzelabruf) Umgesetzt 
+Massendatenabrufe für die initiale Zuordnung von IDNr und 
+weiterer Basisdaten (REST) 
+Umgesetzt 
+Massendatenabrufe für die initiale Zuordnung von IDNr und 
+weiterer Basisdaten (XTA2/OSCI) 
+Umgesetzt 
+Datenabrufe für die initiale Zuordnung von IDNr und weiterer 
+Basisdaten (Einzelabruf) 
+Umgesetzt 
+§ 6 Absatz 3 Nummer 2 IDNrG:  
+Abruf mit Personendaten mit mindestens 
+• Familienname 
+• Vorname 
+• Geburtsdatum  
+Datenabrufe mit Personendaten ohne Anschrift (Einzelabruf) Geplant (Q 1/27) 
+Massendatenabrufe für die initiale Zuordnung ohne Anschrift 
+(REST) 
+Geplant (Q 1/27) 
+Massendatenabrufe für die initiale Zuordnung ohne Anschrift 
+(XTA2/OSCI) 
+Geplant (Q 4/26) 
+Datenabrufe für die initiale Zuordnung ohne Anschrift 
+(Einzelabruf) 
+Geplant (Q 1/27) 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Rechtsgrundlage der Datenabrufe Anwendungsfälle Umsetzungsstand 
+§ 6 Absatz 3 Nummer 3 IDNrG:  
+Abruf mit Personendaten mit mindestens  
+• IDNr 
+• Geburtsdatum 
+Datenabrufe mit IDNr (Einzelabruf) Umgesetzt 
+Massendatenabruf mit IDNr (REST) Umgesetzt 
+Massendatenabruf mit IDNr (XTA2/OSCI) Geplant (Q 4/26) 
+§ 4 Absatz 4 IDNrG:  
+Übermittlung des Datums eines 
+Verwaltungskontakts von gesetzlich bestimmten 
+Registern über die RMB an das BZSt 
+Übermittlung des Datums des letzten Verwaltungskontaktes In Planung 
+§ 10 OZG: 
+Anzeige von auskunftspflichtigen 
+Datenübermittlungen im DSC 
+Anzeige der auskunftspflichtigen Datenübermittlungen von IDA im 
+DSC 
+Umgesetzt 
+§ 10 Absatz 4 IDNrG:  
+Datenqualitätssicherung 
+Meldung einer potenziellen Unrichtigkeit In Planung 
+Artikel 7 bis 10, 19 RegMoG Neuanlage eines Datensatzes beim BZSt In Planung 
+Bearbeitung eines Datensatzes beim BZSt In Planung 
+Löschung eines Datensatzes beim BZSt In Planung 
+Die in obiger Tabelle aufgeführten Angaben „REST“ und „XTA2/OSCI“ bezeichnen unterschiedliche
+technische Schnittstellen, die bei dem elektronischen Datenaustausch mit der Registermodernisierungsbehörde zum 
+Einsatz kommen.  
+Technische Voraussetzungen für Datenabrufe über das Fachverfahren IDA 
+Die Voraussetzungen für den Datenabruf beim Fachverfahren IDA werden im Leitfaden zur Anbindung an IDA1 
+näher beschrieben. Da das Fachverfahren IDA nur über die Netze des Bundes (NdB) oder über das
+Verbindungsnetz (VN) erreichbar ist, müssen die registerführenden Stellen über einen der genannten Netzanschlüsse erreichbar 
+sein. 
+Hinsichtlich der Schnittstellentechnologien kann das Fachverfahren IDA sowohl über REST als auch über 
+XTA2/OSCI erreicht werden.  
+REST ist ein offener, HTTP-basierter Architekturansatz für verteilte Systeme, der weltweit zum Standard für 
+moderne Web-Anwendungen geworden ist und maximale Flexibilität durch zustandslose, ressourcenorientierte 
+Kommunikation bietet. XTA2/OSCI hingegen bildet den spezialisierten, zertifizierten Infrastrukturstandard der 
+deutschen öffentlichen Verwaltung mit integriertem Rollenmodell, zentraler Adressierung über das
+Verwaltungsdiensteverzeichnis (DVDV) und strengen Vorgaben für Authentizität sowie Transportqualität.  
+ 
+ 
+ 
+1 Anbindungsleitfaden IDA: https://www.bva.bund.de/SharedDocs/Downloads/DE/Behoerden/Verwaltungsdienstleistungen/Register-
+modernisierung/Anbindungsleitfaden_IDA.pdf?__blob=publicationFile&v=11  
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Anschlussvorhaben und Datenübermittlungen seit 2023 
+Das vorliegende Kapitel gibt einen Überblick über die Register, die sich seit Inbetriebnahme von IDA im Jahr 
+2023 produktiv an IDA angeschlossen und Echtdaten (keine Testdaten) abgerufen haben. Nicht jedes der
+nachstehenden Anschlussvorhaben ist abgeschlossen, da beispielsweise noch nicht alle im Register vorhandenen Daten 
+mit dem Datenbestand des BZSt abgeglichen wurden. Ein Überblick über den Anschluss an das Nationale Once-
+Only-Technical-System (NOOTS) ist nicht Gegenstand dieses Berichts. 
+Zudem ist zwischen zentralen und dezentralen Anschlussvorhaben zu unterscheiden.  
+Zentrale Register werden in der Regel von öffentlichen Stellen auf Bundesebene geführt (beispielsweise die
+Datenbestände der Bundesagentur für Arbeit sowie der Deutschen Rentenversicherung Bund oder das
+Fahreignungsregister des Kraftfahrt-Bundesamtes).  
+Dem gegenüber stehen dezentrale Register, die durch Länder, Kommunen, Kammern oder andere dezentral
+organisierte Einrichtungen geführt werden. Bei diesen Registern (beispielsweise Melderegister, Datenbestände der 
+Wohngeldbehörden etc.) gibt es mehrere sogenannte Registerinstanzen (beispielsweise Melderegister der
+Kommune X). Bei dezentralen Registern erfolgt der Anschluss nach dem „Konzept für den flächendeckenden
+Anschluss dezentraler Register an IDA, DSC und NOOTS“2, dass die Registermodernisierungsbehörde, die
+Registermodernisierungs-Koordinierenden der Länder und die FITKO gemeinsam erarbeitet haben und das im
+November 2025 vom IT-Planungsrat beschlossen wurde.  
+Nach diesem Konzept wird für jedes Register bzw. jeden Registertyp ein initiales Anschlussvorhaben (IAV) 
+durchgeführt, das der Erkenntnisgewinnung sowie der Beantwortung und Dokumentation registerspezifischer 
+Fragestellungen dient. Diese Erkenntnisse sollen in geeigneter Form zur Verfügung gestellt werden, damit
+insbesondere allgemeine fachliche Fragestellungen nicht immer wieder aufs Neue beantwortet werden müssen. 
+Daran anschließend werden sogenannte Ertüchtigungsvorhaben durchgeführt. In Ertüchtigungsvorhaben werden 
+die Registerfachverfahren, die nicht Teil des IAVs waren, für den Anschluss an IDA, DSC und NOOTS
+vorbereitet. Auf Grundlage der ertüchtigten Registerfachverfahren wird der flächendeckende Anschluss der dezentralen 
+Register an IDA, DSC und NOOTS in sogenannten Anschlussvorhaben durchgeführt. Dezentrale Register sind 
+in der folgenden Tabelle jeweils mit einem Stern * gekennzeichnet.  
+Tabel le 2:   Register mit Echtdatenabruf über IDA 
+Nr. Registerbezeichnung Vorhabenstatus Ende des 
+Vorhabens 
+1 * Melderegister (IAV) Abgeschlossen  11.2025 
+4 Stammsatzdatei der Datenstelle der Rentenversicherung gemäß § 150 SGB VI Abgeschlossen 
+ 
+ 
+In Umsetzung 
+11.2026 
+5 * Versichertenkonten der Rentenversicherungsträger gemäß § 149 SGB VI 
+10 Bei der Bundesagentur für Arbeit systematisch geführte personenbezogene 
+Datenbestände nach SGB III 
+Abgeschlossen 06.2026 
+11A Bei den Trägern der Grundsicherung für Arbeitsuchende systematisch geführte 
+personenbezogene Datenbestände nach SGB II 
+Abgeschlossen 06.2026 
+14 Zentrales Unternehmerverzeichnis der gesetzlichen Unfallversicherung In Umsetzung 11.2026 
+17 Fahreignungsregister In Umsetzung 11.2026 
+28 Nationales Waffenregister Abgeschlossen 03.2024 
+35 * Bei den Wohngeldbehörden nach § 24 des Wohngeldgesetzes systematisch geführte 
+personenbezogene Datenbestände zu Leistungsempfängern (IAV) 
+In Umsetzung 10.2026 
+ 
+2 Flächenrolloutkonzept: https://www.it-planungsrat.de/fileadmin/beschluesse/2025/Beschluss_2025_40_Fl%C3%A4chenrolloutkon-
+zept_IDA_DSC_NOOTS.pdf  
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Insgesamt wurden somit 9 Registertypen an IDA angeschlossen, bei denen ca. 2,3 Mio. Abrufe mit Echtdaten 
+durchgeführt wurden. Zu unterscheiden sind dabei die Einzelabrufe (circa 1,5 Mio Abrufe), bei denen jeweils die 
+Daten zu einer einzelnen Person abgerufen wurden, von den Massendatenabrufen. Die Abfrage von Massendaten 
+erfolgt automatisiert, um auch Personendaten auf dem neuesten Stand zu halten, die sich zum Zeitpunkt der
+Anfrage nicht in der aktiven Bearbeitung befinden. Ein Massendatenabruf umfasst Abrufe von bis zu 200
+Einzelpersonen. Insofern konnten mittels der circa 680.000 Massendatenabrufe mehrere Millionen Abrufe zu
+Einzelpersonen durchgeführt werden. Die folgende Tabelle zeigt die Datenabrufe nach den Anwendungsfällen und
+verwendeten Schnittstellen.  
+Tabel le 3:  Übersicht Anzahl der Echtdatenabrufe über IDA 
+Jahr Monat Abruf  
+Personendaten 
+Massenabruf IZ  
+(REST) 
+Massenabruf IZ 
+(XTA/OSCI) 
+Einzelabruf IZ 
+(REST) 
+Einzelabruf 
+IDNr 
+Massenabruf 
+IDNr  
+(REST) 
+2023 Sep  52.019         
+2024 Mär  11.059         
+2025 Jan 12          
+Feb 61 757     
+Mär 14      
+Apr  24  74.801   
+Jul 23      
+Aug 26 716     
+Sep 68      
+Okt 41  695    
+Nov 141  2.802    
+Dez 70 153.099         
+2026 Jan 65           
+Feb 545 1.461     
+Mär 344.791 183.848     
+Apr 114      
+Mai 102      
+Jun 167.565 50.629    139.452 
+Jul 122.953 31.644  52.499   
+Aug 125.503 7.414  110.378 44.367  
+Sep 240.426 42.445  145.432 59.737  
+ ∑ 1.002.520 535.115 3.497 383.110 104.104 139.452 
+  2.308.131 
+Für jedes angeschlossene Register werden nachfolgend die wesentlichen Informationen zum jeweiligen
+Anschlussvorhaben zusammengefasst. Neben der Anzahl der abgerufenen Datensätze bei der initialen Zuordnung 
+werden auch Abrufe zur Datenaktualisierung aufgeführt, sofern die abrufende registerführende Stelle bereits
+solche Abrufe durchgeführt hat. Hierbei handelt es sich um sogenannte Aktualisierungsabrufe, die im Regelbetrieb 
+unter Nutzung der IDNr erfolgen, wenn der abfragenden Stelle die IDNr bereits bekannt ist. Darüber hinaus wird 
+ein Ausblick über die angedachte Nutzung von IDA im Regelbetrieb gegeben.  
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Im Nachfolgenden wird unter anderem auf die Trefferquoten der angeschlossenen Register eingegangen. Die 
+Trefferquote gibt den Anteil der Datensätze eines Registers an, zu denen in der Roll-out-Phase erfolgreich eine 
+IDNr im automatisierten Verfahren zugeordnet werden konnte. Um eine möglichst hohe Trefferquote zu erzielen, 
+können Datenabrufe in mehreren Iterationen durchgeführt werden. Eine Einordnung der Trefferquote kann nicht 
+zentral erfolgen, da sie von verschiedenen Faktoren, insbesondere der aktuellen Datenqualität im Register,
+abhängt. Darüber hinaus können Daten von Personen im Register gespeichert sein, zu denen aus verschiedenen 
+Gründen keine IDNr vergeben wurde. Insofern kann die Trefferquote allenfalls ein Indikator für die Datenqualität 
+des jeweiligen Registers sein, da die Zuordnung der IDNr von der Vollständigkeit, Aktualität und Korrektheit der 
+durch die registerführende Stelle übermittelten Personendaten abhängt. 
+Melderegister (IAV Hessen) 
+Tabelle 4:  Leistungsübersicht Register 1 Hessen 
+Nr. 
+Anzahl der 
+Datensätze 
+im Register 
+Schnittstelle 
+Anzahl abgerufener 
+Datensätze  
+bei der IZ 
+Trefferquote Aktualisierung 
+1 ca. 11.000 XTA2/OSCI circa 11.000 Offenbach: 76 % 
+Kassel: 85 % 
+nicht vorgesehen 
+Das initiale Anschlussvorhaben wurde in Zusammenarbeit mit dem Hessischen Ministerium des Innern, für
+Sicherheit und Heimatschutz, dem Fachverfahrenshersteller HSH, dem Fachverfahrensbetreiber ekom21 und den 
+zwei Pilotkommunen Kassel und Offenbach durchgeführt. Melderegister sind dezentrale Register, die von den 
+Kommunen geführt werden. Dabei wurden die beiden Melderegisterinstanzen über die XTA2/OSCI-Schnittstelle 
+der Registermodernisierungsbehörde angeschlossen und die IDNr im Datenbestand der auswärts gemeldeten,
+beigeschriebenen Personen gespeichert. Als beigeschriebene Personen werden Familienmitglieder oder rechtliche 
+Vertreter bezeichnet, deren Daten mit dem Datensatz einer anderen Person verknüpft sind, wie beispielsweise 
+Ehepartner oder minderjährige Kinder. Insgesamt wurden in den Monaten Oktober und November 2025 ca. 
+11.000 Datenabrufe mit einer Trefferquote von circa 85 Prozent in Kassel und von 76 Prozent in Offenbach
+durchgeführt. Durch den technischen Anschluss an IDA besteht im Regelbetrieb die Möglichkeit, die IDNr zu neu 
+angelegten, beigeschriebenen Personen abzurufen, die im Zuständigkeitsbereich einer anderen Meldebehörde
+liegen. Aktualisierungen von Basisdaten über IDA sind aktuell nicht vorgesehen, da auf die bestehenden
+Datenübermittlungsstrukturen zwischen den Meldebehörden und dem BZSt zurückgegriffen werden kann. 
+Stammsatzdatei der Datenstelle der Rentenversicherung gemäß § 150 SGB VI und Versichertenkonten 
+der Rentenversicherungsträger gemäß § 149 SGB VI 
+Tabelle 5: Leistungsübersicht Register 4/5 Rentenversicherung Stammsatzdatei 
+Nr. 
+Anzahl der 
+Datensätze 
+im Register 
+Schnittstelle 
+Anzahl 
+abgerufener 
+Datensätze 
+bei der IZ 
+Trefferquote Aktualisierung 
+4 circa 152 Mio. 3 XTA2/OSCI initialer Datenabruf 
+nicht erforderlich 
+/ Q 4 2027 geplant 
+5 circa 152 Mio. 4 XTA2/OSCI initialer Datenabruf 
+nicht erforderlich 
+/ Q 4 2027 geplant 
+3 Die Angaben stammen aus dem Jahr 2026. 
+4 Die Angaben stammen aus dem Jahr 2026. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Der Fokus des Vorhabens lag auf der Anbindung der Versichertenkonten der 16 Rentenversicherungsträger 
+via XTA2/OSCI an das Fachverfahren IDA über die DSRV (Datenstelle der Rentenversicherung) als
+Kommunikationsstelle. Die Datenstelle der Rentenversicherung ist eine gemeinsame Datenstelle der Träger der
+Rentenversicherung, die von der Deutschen Rentenversicherung Bund verwaltet wird. Sie dient als Datenannahme- 
+und -verteilstelle. Die Anbindung an das Fachverfahren IDA ist erfolgt. Derzeit haben insgesamt 14 der 16
+Rentenversicherungsträger begonnen, im Tagesgeschäft Datenabrufe vorzunehmen. Die verbleibenden zwei
+Rentenversicherungsträger werden nach aktuellen Planungen bis Ende des vierten Quartals 2026 damit beginnen, 
+Datenabrufe vorzunehmen. Da die IDNr größtenteils in der Stammsatzdatei der DSRV und den
+Versichertenkonten der Rentenversicherung bereits als Steueridentifikationsnummer nach § 139b AO auf der Basis des 
+Rentenübersichtsgesetzes gespeichert worden ist, war der erstmalige Roll-out der IDNr entbehrlich. Deshalb 
+konnte die Phase der Zuspeicherung des Ordnungsmerkmales übersprungen und direkt in einen
+Produktivbetrieb eingestiegen werden.  
+Um den gesetzlichen Auftrag zu erfüllen, die eigenen Daten durch die Daten des BZSt zu ersetzen, sind für 2027 
+Massendatenaktualisierungen für die bestehenden Datenbestände geplant. Die Datenstelle der
+Rentenversicherung hat mit der entsprechenden Konzeption und Planung der Umsetzung begonnen. Im Regelbetrieb werden im 
+Rahmen von Einzeldatenabrufen Aktualisierungsabrufe mit IDNr und Abrufe mit Personendaten durchgeführt.  
+Bei der Bundesagentur für Arbeit systematisch geführte personenbezogene Datenbestände nach SGB III 
+und bei den Trägern der Grundsicherung für Arbeitsuchende systematisch geführte personenbezogene 
+Datenbestände nach SGB II 
+Tabelle 6:  Leistungsübersicht Register 10 und 11A Bundesagentur für Arbeit 
+Nr. 
+Anzahl der 
+Datensätze 
+im Register 
+Schnittstelle 
+Anzahl 
+abgerufener Datensätze 
+bei der IZ 
+Trefferquote Aktualisierung 
+10 & 
+11A 
+circa 33 Mio. REST circa 16 Mio. 5 circa 93 % circa 28 Mio. 
+Durch den Anschluss der Bundesagentur für Arbeit (BA) an IDA über die REST-Schnittstelle wurden die IDNr 
+und weitere Basisdaten in zwei bei der BA geführte Register (Ziffer 10 und in Teile der Ziffer 11 der Anlage zu 
+§ 1 IDNrG) abgerufen.  
+Die IT im Rechtskreis des Zweiten Buches Sozialgesetzbuch ist fragmentiert: Für die Jobcenter bestehen zwei 
+unterschiedliche Organisationsformen: Gemeinsame Einrichtungen (gemeinsame Trägerschaft der BA und der 
+jeweiligen Kommune) und zugelassene kommunale Träger (Trägerschaft der Kommune). Während die
+gemeinsamen Einrichtungen zentral verwaltete IT-Verfahren der BA nutzen und hierfür auf einen von der BA geführten 
+Datenbestand zugreifen, setzen die zugelassenen kommunalen Träger IT-Lösungen dezentral um.
+Dementsprechend wird das unter Ziffer 11 aufgeführte Register sowohl bei der BA (für gemeinsame Einrichtungen) als auch 
+jeweils einzeln durch die zugelassenen kommunalen Träger geführt. Der Roll-out der IDNr in den Datenbestand 
+der BA wurde durchgeführt. Zum Umsetzungsstand bei den zugelassenen kommunalen Trägern liegen der
+Bundesregierung keine flächendeckenden Erkenntnisse vor. Den Ländern obliegt hier die Aufsicht. 
+Da die BA die IDNr in Teilen der Datenbestände bereits auf Grundlage anderer Rechtsvorschriften gespeichert 
+hat, wurde der Roll-out in zwei Iterationen durchgeführt. Zunächst wurde im März 2026 die IDNr für die circa 
+16 Mio. Datensätze ohne IDNr mit einer Trefferquote von circa 93 Prozent abgerufen. In der zweiten Iteration 
+wurden im Juni 2026 circa 17 Mio. Datensätze, zu denen die IDNr bereits vorlag, aktualisiert. Die BA setzt IDA 
+im Regelbetrieb ein und aktualisiert den gesamten Datenbestand (33 Mio. Datensätze) monatlich. 
+ 
+5 Die BA führt die IDNr bereits in einem Teildatenbestand. Für diesen Teildatenbestand hat eine Aktualisierung stattgefunden. Für die 
+restlichen ca. 16 Mio. Datensätze hat die initiale Zuordnung stattgefunden. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Zentrales Unternehmerverzeichnis der gesetzlichen Unfallversicherung 
+Tabelle 7:  Leistungsübersicht Register 14 DGUV 
+Nr. 
+Anzahl  
+der Datensätze 
+im Register 
+Schnittstelle 
+Anzahl 
+abgerufener Datensätze  
+bei der IZ 
+Trefferquote Aktualisierung 
+14 circa 6,6 Mio. REST circa 6,6 Mio.  circa 92 %  offen 
+Das Zentrale Unternehmerverzeichnis (ZUV) der Deutschen Gesetzlichen Unfallversicherung (DGUV) ist über 
+die REST-Schnittstelle an das Fachverfahren IDA angebunden. Die initiale Zuordnung für den Erprobungsbereich 
+ergab bei einem Abrufvolumen von 110.000 Datensätzen eine Trefferquote von circa 88 Prozent. Daran
+anschließend hat die DGUV im Juni 2026 die initiale Zuordnung für etwa die Hälfte des Datenbestandes des ZUV
+erfolgreich durchgeführt. Bei einem Abrufvolumen von ca. 3,5 Mio. Datensätzen wurde eine Trefferquote von 91,2
+Prozent erzielt. Die initiale Zuordnung für die zweite Hälfte des Datenbestandes ist  
+im September 2026 mit einer Trefferquote von circa 88 Prozent erfolgt. Insgesamt konnte von circa 6,6 Mio. 
+relevanten Unternehmern im ZUV circa 6,1 Mio. Unternehmern eine IDNr zugeordnet werden. Das entspricht 
+einer Gesamttrefferquote von 92 Prozent.  
+Fahreignungsregister 
+Tabelle 8:  Leistungsübersicht Register 17 KBA 
+Nr. 
+Anzahl  
+der Datensätze 
+im Register 
+Schnittstelle 
+Anzahl  
+abgerufener Datensätze  
+bei der IZ 
+Trefferquote Aktualisierung 
+17 circa 12,5 Mio. REST circa 8,2 Mio.6  circa 70 %7  offen 
+Das Kraftfahrt-Bundesamt (KBA) hat sich über die REST-Schnittstelle mit dem Fahreignungsregister (FAER) 
+an IDA angeschlossen. Zunächst wurde der produktive Datenabruf in einem Erprobungsbereich von circa 
+210.000 Datensätzen mit einer Trefferquote von ca. 74 Prozent abgeschlossen. Der Roll-out der IDNr im
+gesamten Datenbestand des FAER von circa 12,5 Mio. Datensätzen erfolgt in zwei Iterationen. Die erste Iteration mit 
+ca. 2,5 Mio. Datensätzen erfolgte im Juni 2026 und ergab eine Trefferquote von circa 70 Prozent, die zweite 
+Iteration begann Anfang August 2026 und wird voraussichtlich bis Ende November 2026 andauern. Die
+fachlichen Auswertungen erfolgen, sobald der Roll-out abgeschlossen ist. Das KBA beabsichtigt, IDA im Regelbetrieb 
+zu nutzen. Die genaue Ausgestaltung dieser Nutzung ist derzeit Gegenstand von Abstimmungsgesprächen
+zwischen dem KBA und dem BVA. 
+Nationales Waffenregister 
+Tabelle 9:  Leistungsübersicht Register 28 BVA 
+Nr. 
+Anzahl  
+der Datensätze 
+im Register 
+Schnittstelle 
+Anzahl  
+abgerufener Datensätze 
+bei der IZ 
+Trefferquote Aktualisierung 
+28 circa 2,4 Mio. REST 2,4 Mio. circa 94 % offen 
+ 
+6 Der Abruf des restlichen Datenbestandes erfolgt voraussichtlich bis einschließlich November 2026. 
+7 Die Trefferquote ergibt sich aus der Gewichtung der Abrufe aus der Erprobung und des bisherigen Datenabrufs. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Das beim BVA geführte Nationale Waffenregister war das erste Erprobungsregister, das über die REST-
+Schnittstelle an IDA angeschlossen wurde. Der Roll-out für den Datenbestand von circa 2,4 Mio. Datensätzen erfolgte 
+in zwei Iterationen. Bereits die erste Iteration von September bis Oktober 2023 konnte eine Trefferquote von rund 
+90 Prozent erzielen8. Nach der gemeinsamen Evaluierung des Datenabrufs mit dem Bundeszentralamt für Steuern 
+wurden Optimierungspotenziale u. a. im Bezug auf das Suchverfahren (Gewichtung der einzelnen
+Suchparameter) beim BZSt festgestellt. Nachdem die entsprechenden Anpassungen erfolgt waren, wurde im März 2024 die 
+zweite Iteration durchgeführt. Für den Datenabruf wurden alle Datensätze berücksichtigt, bei denen die IDNr 
+bisher nicht abgerufen werden konnte. Insgesamt konnte die Trefferquote auf circa 94 Prozent gesteigert werden. 
+Bei den Wohngeldbehörden nach § 24 des Wohngeldgesetzes systematisch geführte personenbezogene 
+Datenbestände zu Leistungsempfängern (IAV Hessen) 
+Tabelle 10:  Leistungsübersicht Register 35 Hessen 
+Nr. 
+Anzahl  
+der Datensätze 
+im Register 
+Schnittstelle 
+Anzahl  
+abgerufener Datensätze 
+bei der IZ 
+Trefferquote Aktualisierung 
+35 circa 603.000 REST 115.575 circa 92,7 % offen 
+Im Bereich der Wohngeldbehörden wird das initiale Anschlussvorhaben (IAV) mit dem Hessischen Ministerium 
+für Wirtschaft, Energie, Verkehr, Wohnen und ländlichen Raum (HMWEVW) und der Hessischen Zentrale für 
+Datenverarbeitung (HZD) durchgeführt. In KW 27 und KW 28/2026 wurden die ersten Abrufe auf der IDA-
+Produktivumgebung via REST für den Erprobungsbereich Landkreis Bergstraße durchgeführt. Für die
+abgerufenen 15.160 Datensätze ergab sich eine Trefferquote von circa 95 Prozent. Nach aktuellem Stand ist der
+Datenbestand von insgesamt drei hessischen Wohngeldbehörden (LK Bergstraße, Frankfurt am Main und Stadt
+Offenbach) initial mit der IDNr versehen. Für die Erprobungsbehörde LK Bergstraße ergab sich für 25.511 Datensätze 
+eine Trefferquote von ca. 94 Prozent. Für den Datenbestand der Wohngeldbehörde Frankfurt am Main konnte bei 
+einem Abruf von 70.568 Datensätzen eine Trefferquote von circa 96 Prozent sowie für 19.496 Datensätze der 
+Wohngeldbehörde Offenbach eine Trefferquote von ca. 93 Prozent erzielt werden. Somit ergibt sich für das
+bisherige Abrufvolumen eine Gesamttrefferquote von circa 92,7 Prozent. 
+ 
+ 
+8 Erfahrungsbericht NWR: https://www.bva.bund.de/SharedDocs/Downloads/DE/Behoerden/Verwaltungsdienstleistungen/Registermo-
+dernisierung/Kurzbericht_Erprobung_IDA_NWR.pdf?__blob=publicationFile&v=5  
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Anfragen nach Artikel 15 DSGVO 
+Nach Artikel 15 DSGVO haben Bürgerinnen und Bürger das Recht, Auskunft darüber zu verlangen, ob und
+welche personenbezogenen Daten über sie verarbeitet wurden. Ein solches Auskunftsersuchen dient der Transparenz 
+und ermöglicht es den betroffenen Personen, die Verarbeitung ihrer Daten nachzuvollziehen und ihre weiteren 
+datenschutzrechtlichen Rechte wahrzunehmen. Seit der Inbetriebnahme von IDA im Jahr 2023 wurden 35
+Auskunftsersuchen von Bürgerinnen und Bürgern nach Artikel 15 DSGVO vom Bundesverwaltungsamt geprüft. 
+Hierzu hat gemäß § 9 Absatz 2 IDNrG jeweils eine Einsichtnahme über die Softwarekomponente IDA-
+Protokollrecherche auf die Protokolldatenbank stattgefunden. Im Rahmen dieser Einsichtnahmen wurden insgesamt sechs 
+Ersuchen positiv beauskunftet. Andere datenschutzrechtliche Prüfungen, die zu einer Einsichtnahme in die IDA-
+Protokollrecherche geführt haben, sind nicht erfolgt. 
+ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Aufgetretene Dateninkonsistenzen 
+Bei den ersten Abrufen von Produktivdaten Ende 2024/Anfang 2025 haben die BA und die DGUV
+Dateninkonsistenzen festgestellt. Diese deuteten darauf hin, dass das BZSt Daten von Personen übermittelt hat, die nicht 
+Gegenstand des Datenabrufs waren. 
+In einem Produktivdatenabruf von ca. 70.000 Datensätzen identifizierte die BA 26 Verdachtsfälle, die sie
+gemeinsam mit dem BZSt analysierte. Im Ergebnis bestätigte sich der Verdacht von Dateninkonsistenzen in elf Fällen 
+nicht. In zehn weiteren Fällen führten fehlerhafte Daten der BA in Kombination mit dem fehlertoleranten
+Suchverfahren des BZSt zu falschen Identifikationen und somit zu falsch-positiven Datenübermittlungen. In den
+übrigen fünf Fällen waren die falsch-positiven Treffer auf die Fehlertoleranz im Suchverfahren des BZSt
+zurückzuführen. 
+Anzahl der Datensätze Verdachtsfälle Unbestätigte Fälle Fehlerhafte Abfragedaten Dateninkonsistenzen 
+circa 70.000 26 (0,037 %) 11 10 5 (0,007 %) 
+Beim BZSt wird ein phonetisches Suchverfahren eingesetzt, das eine geringe Fehlertoleranz zulässt. Dies ist
+notwendig, da eine phonetische Suche die Trefferquote signifikant erhöht und auch dann relevante Ergebnisse liefert, 
+wenn die Suchanfrage nicht exakt mit dem gespeicherten Text übereinstimmt (beispielsweise „ae“ anstelle 
+von „ä“). Gerade bei großen Datenmengen oder unstrukturierten Inhalten würde eine buchstabengetreue Suche 
+zu deutlich geringeren Trefferquoten führen.  
+Das Justiziariat im BVA hat diese Datenschutzvorfälle geprüft und kam zu dem Ergebnis, dass es sich nicht um 
+einen gemäß Artikel 33 DSGVO meldepflichtigen Datenschutzvorfall handelt. 
+Aus Sicht des Justiziariats des BVA führen die aufgetretenen Dateninkonsistenzen zu keinem Risiko für die
+betroffene Person.  
+Es wurden zwar unzutreffende Daten an die BA übermittelt, aber die BA ist grundsätzlich berechtigt, die
+eingegangenen Daten zu verarbeiten. Die Daten wurden lediglich einem identifizierbaren und eingeschränkten
+Personenkreis offenbart. Die aufgetretenen Dateninkonsistenzen konnten bereits vor Einspeicherung der Daten im
+Datenbestand der BA identifiziert und aufgeklärt werden. Aufgrund der Umstände des Einzelfalls wurde das Risiko, 
+dass ein Schaden bei betroffenen Personen eintreten könnte, durch den behördlichen Datenschutzbeauftragen des 
+BVA als sehr gering eingeschätzt, da diese Daten keinen Eingang in Verwaltungsverfahren gefunden haben und 
+somit keinerlei Folgefehler aufgetreten sind. 
+Diese Einschätzung wird vom BZSt und dem ITZBund geteilt.  
+Um diese falsch-positiven Datenübermittlungen in Zukunft weitestgehend (0,07 Promille Fehlerfälle, die auf die 
+fehlertolerante Suche zurückzuführen sind) zu reduzieren, hat das BZSt Anpassungen am Suchverfahren
+vorgenommen. Darüber hinaus haben das BZSt und das ITZBund festgestellt, dass durch die Hinzunahme des
+Vornamens im Abrufersuchen neben den Mindestdaten gem. § 6 Absatz 3 Nummer 1 IDNrG (Familienname, Wohnort, 
+Postleitzahl und Geburtsdatum) falsch-positive Datenübermittlungen reduziert werden können. Diese
+Abrufempfehlung wurde in den IDA-Anbindungsleitfaden aufgenommen. Dies kann jedoch zur Folge haben, dass die
+Trefferquote signifikant (bei der BA um bis zu 20 Prozent) verringert wird. Es obliegt daher der Beurteilung der 
+jeweiligen abrufenden Stelle, ob das Merkmal des Vornamens als zusätzliches Abfragemerkmal verwendet
+werden soll. Zudem werden abrufende Stellen darüber informiert, dass falsch-positive Datenübermittlungen aufgrund 
+des fehlertoleranten Suchverfahrens nicht vollständig ausgeschlossen werden können und die Ergreifung von 
+Plausibilitätsprüfungen oder weiteren risikomitigierenden Maßnahmen in eigener Verantwortung sinnvoll ist. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Ausblick 
+Datenschutzrechtliche Prüfungen 
+Die datenschutzrechtlichen Prüfungen nach § 8 Absatz 4 Satz 1 IDNrG dienen der nachträglichen Überprüfung 
+der Zulässigkeit der Datenabrufe öffentlicher Stellen im Identitätsdatenabruf durch geeignete, regelmäßig
+erfolgende Stichprobenverfahren sowie, wenn hierzu Anlass besteht.  
+Das BVA trifft im Rahmen des automatisierten Datenabrufs über IDA technische Vorkehrungen (u. a. Zertifikate, 
+Berechtigungskonzepte), um eine missbräuchliche Verarbeitung von personenbezogenen Daten zu unterbinden. 
+Zusätzlich ist das BVA dazu verpflichtet, Prüfprozesse im Nachgang erfolgter Datenabrufe umzusetzen, um
+datenschutzrechtlichen Vorschriften Rechnung zu tragen. Hierfür hat das BVA in Abstimmung mit dem BMDS ein 
+Konzept für die datenschutzrechtlichen Prüfungen erstellt und entwickelt dieses auf Grundlage aktueller
+Erkenntnisse fortlaufend weiter. Grundlage der datenschutzrechtlichen Prüfungen sind hierbei insbesondere die
+Protokolldaten, die bei Datenübermittlungen im Rahmen des Identitätsdatenabrufs sowohl bei den abrufenden Stellen 
+als auch bei der RMB erhoben und gespeichert werden. Die Protokollierung und die Verwendung der
+Protokolldaten erfolgt insbesondere nach Maßgabe von § 9 IDNrG. 
+Die Ergebnisse der datenschutzrechtlichen Prüfungen werden in den Bericht nach § 16 Absatz 1 IDNrG
+einfließen, sobald entsprechende Prüfungen durchgeführt werden. Der Prozessstart ist für das Jahr 2027 vorgesehen. Zu 
+diesem Zeitpunkt wird voraussichtlich eine hinreichende Anzahl an registerführenden Stellen an IDA
+angeschlossen sein und den Anschluss produktiv im Regelbetrieb nutzen, wodurch eine tragfähige Prüfgrundlage
+gewährleistet sein wird. 
+Weitere Anschlussvorhaben registerführender Stellen 
+Neben den genannten neun abgeschlossenen oder noch laufenden Anschlussvorhaben, bei denen Echtdatenabrufe 
+durchgeführt wurden, werden derzeit noch weitere 18 Anschlussvorhaben durchgeführt. Die folgende Tabelle gibt 
+einen Überblick, bei welchen Registern derzeit Anschlussvorhaben laufen.  
+Tabel le 11:  Übersicht der laufenden Anschlussvorhaben an IDA 
+Nr. Registerbezeichnung Vorhabenstatus Ende des 
+Vorhabens 
+1 * Melderegister (EV) Laufend offen 
+2 * Elektronisch geführte Personenstandsregister (IAV) Laufend offen 
+7 Stammsatzdatei der landwirtschaftlichen Sozialversicherung nach § 62 des 
+Gesetzes über die Alterssicherung der Landwirte 
+Laufend 11.2026 
+11B Bei den Trägern der Grundsicherung für Arbeitsuchende systematisch geführte 
+personenbezogene Datenbestände nach SGB II (IAV) 
+Laufend 04.2027 
+13A, 21A, 
+22A * 
+eID-Karte-Register, Personalausweisregister, Passregister (IAV) Laufend 03.2027 
+15 Zentrales Fahrzeugregister Laufend 02.2027 
+ 24N Verzeichnis der Berufsausbildungsverhältnisse nach § 34 des 
+Berufsbildungsgesetzes 
+Laufend offen 
+24R * Verzeichnis der Berufsausbildungsverhältnisse nach § 34 des 
+Berufsbildungsgesetzes (IAV) 
+Laufend offen 
+26, 32 * Versichertenverzeichnis der Kranken- und Pflegekassen (IAV)/(EV) Laufend 06.2027 
+33 * Register für Grundsicherung im Alter (IAV) Laufend offen 
+34 * Register für ergänzende Hilfe zum Lebensunterhalt (IAV) Laufend offen 
+35 * Bei den Wohngeldbehörden nach § 24 des Wohngeldgesetzes systematisch 
+geführte personenbezogene Datenbestände zu Leistungsempfängern 
+(IAV)/(EV) 
+Laufend offen 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Nr. Registerbezeichnung Vorhabenstatus Ende des 
+Vorhabens 
+36 B, C * Datenbestand Ämter für Ausbildungsförderung (IAV) Laufend 06.2027 
+ 41 Beitragskontendatenbank Laufend 12.2028 
+47 Register für Betreiber von unbemannten und zulassungspflichtigen Fluggeräten Laufend offen 
+Anschluss anderer öffentlicher Stellen über das Nationale Once-Only-Technical-System (NOOTS) 
+Durch das NOOTS soll der sichere Austausch von Nachweisen zwischen öffentlichen Stellen ermöglicht werden. 
+Durch den vor Ende 2027 geplanten Anschluss von IDA an das NOOTS soll die IDNr künftig für Nachweisabrufe 
+nutzbar gemacht werden. Öffentliche Stellen, die Verwaltungsleistungen nach dem OZG erbringen, sollen die in 
+§ 4 Absatz 2 und 3 IDNrG genannten Daten abrufen, um Datensätze mithilfe der IDNr eindeutig und fehlerfrei 
+zuordnen und damit Online-Anträge von Bürgerinnen und Bürgern schnell und effektiv bearbeiten zu können.  
+Datenqualitätssicherungsprozesse nach § 10 Absatz 4 IDNrG 
+Die registerführenden Stellen sind nach § 10 Absatz 4 IDNrG verpflichtet, der RMB das Auftreten von konkreten 
+Anhaltspunkten für die Unrichtigkeit oder Unvollständigkeit der Daten nach § 4 Absatz 2 und 3 IDNrG zu
+melden.  
+Der Datenqualitätssicherungsprozess befindet sich aktuell in der Konzeptionierung und Entwicklung. Das
+Konzept sieht vor, dass öffentliche Stellen, die konkrete Anhaltspunkte für eine potentielle Unrichtigkeit feststellen, 
+diese der RMB unter Angabe von Nachweisdaten melden. Die RMB prüft diese Meldungen dahingehend, ob die 
+übermittelten Daten tatsächlich von den angegebenen Nachweisdaten abweichen und informiert das BZSt über 
+das Prüfergebnis. Da die RMB keinen Zugriff auf den Datenbestand des BZSt hat, kann die Prüfung der
+Meldungen der registerführenden Stellen nur auf Grundlage der übermittelten Informationen und nach Ausübung
+pflichtgemäßen Ermessens erfolgen.  
+Die Schnittstelle für das Verfahren soll ab Ende des ersten Quartals 2027 zur Verfügung stehen. Dabei ist geplant, 
+den ersten Produktivgang mit einer Pilotbehörde durchzuführen und die Erkenntnisse hieraus für die
+Weiterentwicklung zu nutzen. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
