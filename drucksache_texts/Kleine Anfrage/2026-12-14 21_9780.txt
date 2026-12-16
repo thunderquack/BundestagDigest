@@ -1,0 +1,144 @@
+Deutscher Bundestag Drucksache 21/9780
+21. Wahlperiode 14.12.2026
+Kleine Anfrage
+der Abgeordneten Robin Jünger, Ruben Rupp, Alexander Arpaschi, Sebastian 
+Maack, Tobias Ebenberger, Lars Haise, Edgar Naujok, Steffen Janich, Dr. Michael 
+Kaufmann, Micha Fehre, Beatrix von Storch, Ronald Gläser, Peter Bohnhof, 
+Carina Schießl, Martin Hess, Sascha Lensing und der Fraktion der AfD
+Protokollierung, Angriffserkennung und Schutz vor Datenabflüssen in der 
+Bundesverwaltung
+Der Cyberangriff auf Teile der Berliner Landesverwaltung im August 2026 hat 
+die Bedeutung einer wirksamen Angriffserkennung und einer technischen
+Begrenzung unbefugter Datenabflüsse aus Verwaltungsnetzen erneut verdeutlicht. 
+Nach Angaben des Landes Berlin verschaffte sich eine kriminelle
+Angreifergruppe Zugriff auf das digitale Netzwerk der Berliner Verwaltung und kopierte 
+Datenbestände. Der wesentliche Teil des Datenabflusses erfolgte nach
+bisherigen Erkenntnissen zwischen dem 7. und 12. August 2026. Die IT-Systeme der 
+beiden betroffenen Senatsverwaltungen wurden am 14. August 2026 vom
+Landesnetz getrennt. Die vollständige Analyse der betroffenen Daten dauerte über 
+diesen Zeitpunkt hinaus an (www.berlin.de/cyberangriff/informationen-fuer-bu
+ergerinnen-und-buerger/).
+Der konkrete Betrieb des Berliner Landesnetzes fällt nicht in den
+Verantwortungsbereich der Bundesregierung. Der Vorfall wirft jedoch für die
+Bundesverwaltung die Frage auf, ob ein vergleichbarer mehrstufiger Angriff dort
+rechtzeitig erkannt und ein länger andauernder Datenabfluss begrenzt werden
+könnte. Von besonderer Bedeutung sind dabei die Protokollierung
+sicherheitsrelevanter Ereignisse, die Korrelation unterschiedlicher Telemetriedaten, die
+Erkennung ungewöhnlicher Datenbewegungen sowie die Fähigkeit, aus
+Warnmeldungen zeitnah Eindämmungsmaßnahmen abzuleiten.
+Das Bundesamt für Sicherheit in der Informationstechnik hat mit dem
+Mindeststandard zur Protokollierung und Detektion von Cyberangriffen ein
+Mindestniveau für die Informationssicherheit des Bundes festgelegt. Ziel des Standards 
+ist ein einheitliches Vorgehen zur Erkennung und Abwehr von Cyberangriffen. 
+Er umfasst organisatorische und technische Anforderungen an Protokollierung 
+und Detektion. Für einzelne technische Umsetzungshinweise besteht aus
+Sicherheitsgründen eine Einstufung als Verschlusssache (www.bsi.bund.de/DE/T
+hemen/Oeffentliche-Verwaltung/Mindeststandards/PDCA/PDCA.html).
+Nach § 44 des BSI-Gesetzes müssen Einrichtungen der Bundesverwaltung die 
+Mindestanforderungen erfüllen, die sich unter anderem aus den BSI-Standards, 
+dem IT-Grundschutz-Kompendium und den Mindeststandards für die
+Sicherheit in der Informationstechnik des Bundes ergeben. Das Bundesamt soll diese 
+Vorgaben regelmäßig evaluieren und aufgrund des Standes der Technik sowie 
+der Erfahrungen aus Beratung und Unterstützung fortentwickeln. Die rechtliche 
+Verpflichtung sagt für sich genommen allerdings noch nichts darüber aus, in 
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+welchem Umfang die technischen Anforderungen in den einzelnen
+Einrichtungen tatsächlich umgesetzt sind.
+Die Bundesregierung hat am 22. Juli 2026 das ressortübergreifende Programm 
+„CyberGovSecure“ beschlossen. Im Handlungsfeld „Protokollierung und
+Detektion“ soll ausdrücklich die zentrale Protokollierungs- und
+Detektionsinfrastruktur des Bundes ausgebaut und die Anbindung von Bundeseinrichtungen 
+ausgestaltet werden. Der Beschluss sieht zudem die Festlegung von Zielwerten 
+und ein Berichtswesen vor, mit dem der aktuelle Stand der Maßnahmen und 
+Handlungsbedarfe sichtbar gemacht werden sollen (https://bmds.bund.de/aktuel
+les/pressemitteilungen/detail/digitale-wehrhaftigkeit-des-staates-staerken).
+Bereits vor dem Kabinettsbeschluss hatte das Bundesamt für Sicherheit in der 
+Informationstechnik im Oktober 2025 festgestellt, die Cybersicherheit der
+Bundesverwaltung weise erhebliche Defizite auf und erfordere eine schnelle und 
+wirksame Reaktion. Als Gründe wurden unter anderem zunehmende
+Digitalisierung, nicht hinreichend geschützte Angriffsflächen und die steigende
+Komplexität der Bedrohungslage genannt (www.bundestag.de/resource/blob/111491
+8/21-4-069-Stellungnahme-BSI-NIS-2-Richtlinie-21-1501.pdf).
+In ihrer Antwort auf Bundestagsdrucksache 21/7929 teilte die Bundesregierung 
+im September 2026 mit, dass Sensorik und Signaturen des Bundesamtes
+laufend an neue Angriffsmuster angepasst würden und das Bundesamt
+kontinuierlich ein Lagebild für die Bundesregierung erzeuge. Die Antwort enthält jedoch 
+keine quantifizierten Angaben zum tatsächlichen Abdeckungsgrad von
+Endgeräten, Servern und Netzübergängen, zu bestehenden Umsetzungslücken oder zu 
+messbaren Erkennungs- und Reaktionszeiten.
+Aus Sicht der Fragesteller ist insbesondere relevant, ob die Bundesverwaltung 
+bei kompromittierten legitimen Benutzerkonten oder verschlüsselten
+Verbindungen in der Lage ist, ungewöhnliche Datenzugriffe und Datenbewegungen 
+aus unterschiedlichen Signalen zu erkennen. Systeme zur Verhinderung
+beziehungsweise Erkennung unerlaubter Datenabflüsse, häufig als Data-Loss-
+Prevention-Systeme bezeichnet, können dabei eine zusätzliche Schutzschicht 
+darstellen. Entscheidend ist jedoch nicht die Produktbezeichnung, sondern 
+welche funktionalen Fähigkeiten tatsächlich vorhanden und wie umfassend sie 
+eingesetzt sind.
+Wir fragen die Bundesregierung:
+ 1. Welcher Anteil der Einrichtungen der Bundesverwaltung nach § 29 des 
+BSI-Gesetzes erfüllt nach den der Bundesregierung beziehungsweise dem 
+Bundesamt für Sicherheit in der Informationstechnik vorliegenden
+Basisdatenerhebungen, Standardrevisionen oder sonstigen Nachweisen die
+Anforderungen des geltenden Mindeststandards zur Protokollierung und
+Detektion vollständig, und bei welchem Anteil bestehen noch festgestellte 
+Umsetzungslücken?
+ 2. Welche Zielwerte und Fristen wurden im Rahmen des Programms
+„CyberGovSecure“ für die Anbindung von Einrichtungen des Bundes an
+zentrale Protokollierungs- und Detektionsinfrastrukturen festgelegt, und
+welcher Umsetzungsstand wurde jeweils erreicht?
+ 3. Welcher Anteil der nach Bewertung des Bundesamtes für Sicherheit in der 
+Informationstechnik für die Angriffserkennung relevanten Clients, Server 
+und Netzübergänge der Bundesverwaltung übermittelt seine
+sicherheitsrelevanten Protokoll- beziehungsweise Telemetriedaten bereits automatisiert 
+an zentrale oder behördeneigene Detektionssysteme?
+ 4. Bei wie vielen Einrichtungen der Bundesverwaltung bestehen nach den 
+der Bundesregierung vorliegenden Erkenntnissen noch technische oder or-
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+ganisatorische Lücken, die eine durchgängige Korrelation von Endpunkt-, 
+Netzwerk-, Identitäts- und Authentisierungsereignissen verhindern, und 
+bis wann sollen diese Lücken geschlossen werden?
+ 5. In welchem Umfang verfügen Einrichtungen der Bundesverwaltung über 
+technische Verfahren zur Erkennung oder Verhinderung eines
+unautorisierten Abflusses größerer oder schutzbedürftiger Datenmengen,
+einschließlich Data-Loss-Prevention-Systemen oder funktional
+vergleichbarer Verfahren?
+ 6. Welche funktionalen Mindestfähigkeiten verlangt die Bundesregierung 
+zur Erkennung ungewöhnlicher ausgehender Datenbewegungen, ohne 
+konkrete sicherheitsrelevante Schwellenwerte oder Erkennungsregeln
+offenzulegen, und in welchem Umfang sind diese Fähigkeiten in den
+Einrichtungen der Bundesverwaltung bereits umgesetzt?
+ 7. Wie viele sicherheitsrelevante Ereignisse in Einrichtungen der
+Bundesverwaltung führten wegen eines Verdachts auf unbefugten Datenabfluss zu 
+einer technischen oder organisatorischen Eskalation, und in wie vielen 
+dieser Fälle wurden Systeme, Konten oder Netzwerkverbindungen
+vorsorglich isoliert oder gesperrt?
+ 8. Welche Kennzahlen verwendet die Bundesregierung gegenwärtig zur 
+Messung der Zeit zwischen dem erstmalig nachträglich feststellbaren
+Auftreten eines sicherheitsrelevanten Ereignisses, dessen Detektion, dessen 
+fachlicher Bewertung und der Einleitung erster
+Eindämmungsmaßnahmen, und welche aggregierten Werte liegen ihr für das Jahr 2026 bisher 
+vor?
+ 9. In wie vielen Einrichtungen der Bundesverwaltung reichen die derzeit 
+vorhandenen Protokollierungsdaten nach Bewertung des Bundesamtes für 
+Sicherheit in der Informationstechnik noch nicht aus, um einen länger
+andauernden unbefugten Zugriff und einen anschließenden Datenabfluss
+forensisch in dem nach den Bundesvorgaben erforderlichen Umfang zu
+rekonstruieren?
+10. Welche Änderungen an Zielwerten, Prioritäten, technischen
+Anforderungen oder Umsetzungsfristen im Handlungsfeld „Protokollierung und
+Detektion“ von „CyberGovSecure“ wurden seit dem 1. August 2026 durch 
+den zuständigen Lenkungskreis beschlossen oder zur Entscheidung
+vorbereitet, und auf welche neu gewonnenen Erkenntnisse oder festgestellten 
+Umsetzungslücken gehen diese Änderungen jeweils zurück?
+Berlin, den 24. November 2026
+Dr. Alice Weidel, Tino Chrupalla und Fraktion
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
+Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
+ISSN 0722-8333
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.

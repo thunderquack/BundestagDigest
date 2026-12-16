@@ -1,0 +1,109 @@
+Deutscher Bundestag Drucksache 21/9812
+21. Wahlperiode 14.12.2026
+Kleine Anfrage
+der Abgeordneten Ruben Rupp, Robin Jünger, Alexander Arpaschi, Sebastian 
+Maack, Tobias Ebenberger, Lars Haise, Edgar Naujok, Steffen Janich, Dr. Michael 
+Kaufmann, Micha Fehre, Beatrix von Storch, Ronald Gläser, Peter Bohnhof, 
+Carina Schießl, Sascha Lensing und der Fraktion der AfD
+Automatisierte Anmeldeversuche auf BundID-Konten – Auswirkungen auf Bürger 
+und Sicherheitsmaßnahmen
+Die BundID ist das zentrale Bürgerkonto des Bundes für den Zugang zu
+digitalen Verwaltungsleistungen. Sie ermöglicht Bürgern, sich gegenüber Behörden 
+online zu identifizieren und ihre hinterlegten persönlichen Daten bei der
+Antragstellung zu verwenden. Über ein zugehöriges elektronisches Postfach
+können sie zudem Nachrichten und Bescheide von Behörden erhalten.
+Am 16. November 2026 wurde bekannt, dass es zu massenhaften
+automatisierten Anmeldeversuchen auf BundID-Konten gekommen war (www.heise.de/ne
+ws/BundID-Massenhafte-Angriffe-fuehren-zu-Kontosperrungen-1152637
+6.html). Nach Angaben des Bundesamtes für Sicherheit in der
+Informationstechnik (BSI) wurden durch die fehlgeschlagenen Anmeldeversuche Konten 
+gesperrt, automatisierte E-Mails ausgelöst und die Kontoinhaber zu einem 
+Passwort-Reset aufgefordert (https://www.heise.de/news/BundID-Massenhafte-
+Angriffe-fuehren-zu-Kontosperrungen-11526376.html). Das
+Bundesministerium für Digitales und Staatsmodernisierung (BMDS) betonte hingegen, es
+habe keine explizite Sperrung der betroffenen Konten gegeben (www.finanznachr
+ichten.de/nachrichten-2026-11/70161356-hackerangriff-auf-bundid-mindesten
+s-10-000-konten-betroffen-003.htm).
+Bei dem Angriff soll das sogenannte Credential Stuffing zum Einsatz
+gekommen sein (www.golem.de/news/sicherheitsvorfall-massenhaft-unberechtigte-an
+meldeversuche-bei-buergerkonto-bundid-2611-215270.html). Bei dieser
+Angriffsmethode werden E-Mail-Adressen und Passwörter aus früheren
+Datenlecks automatisiert daraufhin getestet, ob sie auch für andere Internetdienste 
+verwendet werden. Nach Angaben des BMDS lag die Zahl der betroffenen 
+BundID-Konten nach aktueller Auswertung im niedrigen fünfstelligen Bereich, 
+Hinweise auf kompromittierte Konten gebe es bislang nicht (www.handelsblat
+t.com/politik/deutschland/bundid-cyberangriff-betraf-mindestens-10.000-buerg
+erkonten/100270721.html). Inzwischen ist die Anmeldung mit Benutzername 
+und Passwort nach Angaben des BMDS wieder möglich, allerdings nur mit
+zusätzlicher Zwei-Faktor-Authentifizierung, die dauerhaft vorgesehen sei.
+Auch wenn bislang keine erfolgreichen Zugriffe bekannt sind, wirft der Vorfall 
+Fragen zur Sicherheit und Verfügbarkeit des zentralen Bürgerkontos auf. Von 
+Interesse ist insbesondere, welche Folgen die Sperrungen und die
+Einschränkung der Passwortanmeldung für die betroffenen Bürger und ihre laufenden 
+Verwaltungsverfahren hatten, wie sie informiert und unterstützt wurden und 
+welche alternativen Zugangswege ihnen zur Verfügung standen.
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+Vor diesem Hintergrund besteht aus Sicht der Fragesteller parlamentarischer 
+Aufklärungsbedarf hinsichtlich des Ablaufs und der Folgen des Angriffs, der 
+Wirksamkeit der bisherigen Schutzmaßnahmen sowie der Vorkehrungen, mit 
+denen die Bundesregierung die BundID künftig sicher und zuverlässig nutzbar 
+halten will.
+Wir fragen die Bundesregierung:
+ 1. Wann wurden die unberechtigten Anmeldeversuche auf BundID-Konten 
+erstmals festgestellt, welche Stellen wurden darüber informiert, und 
+welche Schutzmaßnahmen wurden zu welchen Zeitpunkten ergriffen?
+ 2. Wie viele BundID-Konten waren nach Kenntnis der Bundesregierung von 
+den unberechtigten Anmeldeversuchen betroffen?
+ 3. Wie viele BundID-Konten wurden infolge der Anmeldeversuche gesperrt 
+oder in ihrer Nutzung eingeschränkt, wie viele Kontoinhaber wurden zum 
+Zurücksetzen ihres Passworts aufgefordert, und wie viele der betroffenen 
+Konten können inzwischen wieder uneingeschränkt genutzt werden?
+ 4. Wie erklärt die Bundesregierung die unterschiedlichen Angaben des BSI 
+und des BMDS zu einer Sperrung betroffener BundID-Konten, und 
+welche Einschränkungen bestanden tatsächlich für die betroffenen
+Nutzer?
+ 5. Welche Erkenntnisse liegen der Bundesregierung zu erfolgreichen
+Anmeldungen oder unbefugten Zugriffen auf Konten oder Daten im
+Zusammenhang mit dem Vorfall vor, und wie wurde beziehungsweise wird geprüft, 
+ob solche Zugriffe stattgefunden haben?
+ 6. Für welchen Zeitraum war die Anmeldung bei der BundID mit
+Benutzername und Passwort eingeschränkt oder abgeschaltet, welche digitalen
+Verwaltungsleistungen waren dadurch für betroffene Nutzer zeitweise nicht 
+zugänglich, und welche alternativen Zugangswege standen ihnen in dieser 
+Zeit zur Verfügung?
+ 7. Welche Folgen hatten die Einschränkungen nach Kenntnis der
+Bundesregierung für laufende Anträge, den Abruf behördlicher Nachrichten und 
+Bescheide sowie die Wahrung von Fristen, und wie wurden betroffene 
+Bürger darüber informiert?
+ 8. Welche Schritte waren für die Wiederherstellung der betroffenen Konten 
+erforderlich, und aus welchen Gründen wurde dieses Vorgehen gewählt?
+ 9. Wie viele Anfragen gingen im Zusammenhang mit dem Vorfall bei den 
+Support-Kanälen der BundID ein, und wie lange dauerte die Bearbeitung 
+durchschnittlich?
+10. Aus welchen Gründen war die Anmeldung bei der BundID mit
+Benutzername und Passwort vor dem Vorfall nicht durch eine Zwei-Faktor-
+Authentifizierung abgesichert, welche Risiken waren der Bundesregierung 
+dabei bekannt, und seit wann war eine zusätzliche Absicherung dieses
+Anmeldewegs vorgesehen?
+11. Wie bewertet die Bundesregierung die Wirksamkeit der vor dem Vorfall 
+bestehenden Maßnahmen gegen automatisierte Anmeldeversuche, aus 
+welchen Gründen wurde die vorübergehende Abschaltung der Anmeldung 
+mit Benutzername und Passwort für erforderlich gehalten, und welche 
+weiteren Maßnahmen zur Abwehr solcher Angriffe und zur Begrenzung 
+von Kontosperrungen prüft oder plant sie?
+12. Plant die Bundesregierung den Vorfall und die Wirksamkeit der
+ergriffenen Schutzmaßnahmen auszuwerten und welche Schlussfolgerungen hat
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+sie daraus bislang für die Sicherheit und Verfügbarkeit der BundID sowie 
+anderer zentraler Bürger- und Unternehmensportale des Bundes gezogen?
+Berlin, den 2. Dezember 2026
+Dr. Alice Weidel, Tino Chrupalla und Fraktion
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
+Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
+ISSN 0722-8333
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.

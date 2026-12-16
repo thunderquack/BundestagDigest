@@ -1,0 +1,137 @@
+Deutscher Bundestag Drucksache 21/9805
+21. Wahlperiode 14.12.2026
+Kleine Anfrage
+der Abgeordneten Martin Sichert, Dr. Christina Baum, Claudia Weiss, Carina 
+Schießl, Kay-Uwe Ziegler, Thomas Dietz, Joachim Bloch, Tobias Ebenberger, 
+Nicole Hess, Dr. Christoph Birghan, Birgit Bessin, Kerstin Przygodda, Alexis L. 
+Giersch, Martina Kempf, Stefan Möller, Dr. Paul Schmidt, Gereon Bollmann, 
+Thomas Fetsch und der Fraktion der AfD
+Einsatz KI-gestützter Dokumentations- und Assistenzsysteme im Arzt-Patienten-
+Verhältnis – Patientensicherheit, Qualitätssicherung und Haftung
+In ihrer Antwort auf die Kleine Anfrage der Fraktion der AfD auf
+Bundestagsdrucksache 21/5713 hat die Bundesregierung KI-Assistenzsysteme
+einschließlich Dokumentationsassistenz als „potenziell wertvoll“ bezeichnet und „strenge 
+Anforderungen an Evidenz, Transparenz und Aufsicht“ gefordert (Antwort der 
+Bundesregierung zu Frage 15). Zur Validierung und Evaluierung verwies sie 
+auf die deutsche und europäische Rechtslage und kündigte KI-Reallabore sowie 
+Leitfäden an (Antworten der Bundesregierung zu den Fragen 7 und 17). Zu 
+Haftungsfragen verwies sie auf das Medizinprodukterecht, die
+Sorgfaltspflichten für Hochrisiko-KI und das damals im Gesetzgebungsverfahren befindliche, 
+inzwischen verkündete Produkthaftungsrecht (Antwort der Bundesregierung zu 
+Frage 18). Zu Abhängigkeiten von Herstellern und Cloud-Anbietern lagen ihr 
+keine Erkenntnisse vor (Antwort der Bundesregierung zu Frage 25).
+KI-gestützte Systeme, die Arzt-Patienten-Gespräche aufzeichnen,
+transkribieren, zusammenfassen und in Dokumentationsentwürfe überführen, wurden auf 
+Bundestagsdrucksache 21/5713 nur am Rande erfasst (dort Fragen 11 und 15). 
+Nach Ansicht der Fragesteller werfen sie eigene Fragen auf. Anders als reine 
+Diktat- oder Spracherkennungssoftware interpretieren, strukturieren und
+gewichten sie Gesprächsinhalte (www.aend.de/articleopen/241794). Fehler wie 
+ausgelassene Negationen, falsch erkannte Medikamentennamen oder erfundene 
+Inhalte können in die Patientenakte gelangen. Von dort können sie in die
+elektronische Patientenakte, in Abrechnungsdaten und in Entscheidungen von
+Versicherungen, Dienstherren und Sozialleistungsträgern übernommen werden.
+Ob solche Systeme als Medizinprodukt oder als Hochrisiko-KI-System
+einzustufen sind, hängt von ihrer Zweckbestimmung und ihrem Funktionsumfang ab. 
+Diese Abgrenzung ist nach Auffassung der Fragesteller für Anwender wie für 
+Betroffene derzeit nicht transparent. Der inzwischen verabschiedete „Digital-
+Omnibus on AI“ hat zudem die Anwendungsfristen der Verordnung (EU) 
+2024/1689 verschoben und ihr Verhältnis zum sektoralen Produktrecht neu
+geordnet.
+Wie fehlerhafte Einträge berichtigt werden und wer für sie einsteht, ist nach 
+Auffassung der Fragesteller ungeklärt. Die Beweiserleichterungen des
+Patientenrechts sind auf fehlende Dokumentation zugeschnitten, nicht auf inhaltlich 
+falsche. Das am 9. Dezember 2026 in Kraft tretende Produkthaftungsrecht er-
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+fasst Software zwar unabhängig von der Art ihrer Bereitstellung. Ersatzfähig 
+sind danach aber nur Personen-, Sach- und bestimmte Datenschäden, nicht
+dagegen Nachteile, die Betroffenen aus falschen Einträgen etwa gegenüber
+Versicherungen oder Dienstherren entstehen. Für Systeme, die vor diesem Zeitpunkt 
+in Verkehr gebracht wurden, gilt das neue Recht nicht.
+Die Aufzeichnung vertraulicher Arzt-Patienten-Gespräche wirft schließlich 
+eigene datenschutz- und strafrechtliche Fragen auf, insbesondere nach der 
+Rechtsgrundlage, nach der Freiwilligkeit einer Einwilligung, nach § 201 StGB 
+und nach der ärztlichen Schweigepflicht. Soweit die Verarbeitung bei externen 
+Cloud-Anbietern erfolgt, ist für Patientinnen und Patienten regelmäßig nicht
+erkennbar, ob ihre Daten gespeichert, zum Training von Modellen genutzt oder 
+außerhalb der Europäischen Union verarbeitet werden.
+Wir fragen die Bundesregierung:
+ 1. Welche Studien zu Automation Bias, zu den Auswirkungen auf die
+ärztliche Gesprächsführung und zum Erhalt ärztlicher Kompetenzen bei KI-
+gestützter Dokumentation hat die Bundesregierung gegebenenfalls
+gefördert oder beauftragt, und welche Folgerungen zieht sie daraus für die Aus- 
+und Weiterbildung?
+ 2. Welche Anforderungen ergeben sich nach Kenntnis der Bundesregierung 
+aus § 630f BGB für KI-generierte Dokumentationsentwürfe, insbesondere 
+zur ärztlichen Prüfung vor der Übernahme, zur Erkennbarkeit späterer
+Änderungen und zur Aufbewahrung von Entwürfen, Rohtranskripten und 
+Audioaufnahmen, und sieht die Bundesregierung Klarstellungsbedarf?
+ 3. Sehen die ePA-Spezifikationen der gematik GmbH nach Kenntnis der 
+Bundesregierung eine Kennzeichnung KI-generierter Inhalte vor, und wie 
+bleibt eine solche Kennzeichnung erhalten, wenn unstrukturierte
+Dokumente nur im PDF/A-Format gespeichert werden (Antwort der
+Bundesregierung zu Frage 10 auf Bundestagsdrucksache 21/5713)?
+ 4. Wie wird nach Kenntnis der Bundesregierung sichergestellt, dass
+Berichtigungen KI-generierter Einträge nach Artikel 16 der Verordnung (EU) 
+2016/679 entsprechend Artikel 19 dieser Verordnung an Empfänger
+weitergegeben und in der ePA sowie in den Abrechnungsdaten nachvollzogen 
+werden?
+ 5. Hält die Bundesregierung die Einsichts- und Berichtigungsrechte nach
+Artikel 15 und 16 der Verordnung (EU) 2016/679, § 630g BGB und § 337 
+SGB V bei KI-generierten Einträgen für ausreichend, und wenn nein, 
+welche Änderungen plant sie?
+ 6. Auf welche Rechtsgrundlage kann nach Kenntnis der Bundesregierung die 
+KI-Verarbeitung von Arzt-Patienten-Gesprächen gestützt werden (Artikel 
+9 Absatz 2 Buchstabe h der Verordnung (EU) 2016/679 in Verbindung mit 
+§ 22 BDSG oder Einwilligung), und wie ist die Freiwilligkeit einer
+Einwilligung (Artikel 7 Absatz 4 der Verordnung (EU) 2016/679)
+sicherzustellen, wenn eine Weigerung die Behandlung erschweren könnte?
+ 7. Welche Anforderungen ergeben sich nach Kenntnis der Bundesregierung 
+aus § 201 StGB für die Aufzeichnung von Arzt-Patienten-Gesprächen 
+durch KI-Systeme, und sieht die Bundesregierung Klarstellungsbedarf, 
+etwa für Systeme, die Audiodaten nur flüchtig verarbeiten?
+ 8. Welche Erkenntnisse hat die Bundesregierung darüber, ob Anbieter
+Audioaufnahmen, Transkripte oder Zusammenfassungen speichern, für das 
+Training eigener Modelle nutzen oder an Unterauftragnehmer oder in
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+Staaten außerhalb von EU und EWR übermitteln, und wird sie dies,
+soweit ihr keine Erkenntnisse vorliegen, erheben lassen?
+ 9. Wie viele der verbreiteten KI-Dokumentationsdienste verfügen nach 
+Kenntnis der Bundesregierung über ein C5-Testat des Bundesamts für
+Sicherheit in der Informationstechnik, wie es § 393 Absatz 3 SGB V für die 
+Cloud-Nutzung durch Leistungserbringer vorschreibt (Antwort der
+Bundesregierung zu Frage 14 auf Bundestagsdrucksache 21/5713), und wie 
+wird beim Einsatz externer Anbieter die Verpflichtung mitwirkender
+Personen nach § 203 Absatz 3 und 4 StGB sichergestellt?
+10. Wird die Bundesregierung, nachdem ihr zu Abhängigkeiten von
+Herstellern und Cloud-Anbietern keine Erkenntnisse vorlagen (Antwort der
+Bundesregierung zu Frage 25 auf Bundestagsdrucksache 21/5713),
+Marktanteile, Anbieterkonzentration und Herkunft der Anbieter von KI-
+Dokumentationssystemen erheben lassen, und wenn nein, warum nicht?
+11. Wer haftet nach Auffassung der Bundesregierung für fehlerhafte KI-
+generierte Dokumentation (Hersteller, Betreiber, Ärztin oder Arzt), ist der 
+Einsatz eines KI-Dokumentationssystems ein voll beherrschbares Risiko 
+im Sinne von § 630h Absatz 1 BGB, und wie wird ausgeglichen, dass die 
+Vermutung des § 630h Absatz 3 BGB bei inhaltlich falschen Einträgen 
+nicht greift?
+12. Können Patientinnen und Patienten nach Beurteilung der Bundesregierung 
+dem neuen Produkthaftungsrecht Ersatz verlangen, wenn ihnen durch
+fehlerhafte KI-generierte Dokumentation Nachteile entstehen, etwa bei
+Versicherungen, Dienstherren oder Sozialleistungsträgern, und gilt eine
+Verfälschung ihrer Daten in der elektronischen Patientenakte als ersatzfähiger 
+Datenschaden, und wenn nein, plant die Bundesregierung hierfür eine 
+Regelung außerhalb des Produkthaftungsrechts?
+13. Welche Haftungsregeln gelten nach Kenntnis der Bundesregierung für KI-
+Dokumentationssysteme, die vor dem 9. Dezember 2026 in Verkehr
+gebracht wurden, und unter welchen Voraussetzungen führen Software-
+Updates dazu, dass für sie das neue Produkthaftungsrecht gilt?
+Berlin, den 10. Dezember 2026
+Dr. Alice Weidel, Tino Chrupalla und Fraktion
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
+Gesamtherstellung: H. Heenemann GmbH & Co. KG, Buch- und Offsetdruckerei, Bessemerstraße 83–91, 12103 Berlin, www.heenemann-druck.de
+Vertrieb: Bundesanzeiger Verlag GmbH, Postfach 10 05 34, 50445 Köln, Telefon (02 21) 97 66 83 40, Fax (02 21) 97 66 83 44, www.bundesanzeiger-verlag.de
+ISSN 0722-8333
+Vorabfassung - w
+ird durch die lektorierte Version ersetzt.
