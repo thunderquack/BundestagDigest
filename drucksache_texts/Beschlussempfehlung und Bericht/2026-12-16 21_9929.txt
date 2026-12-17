@@ -1,0 +1,2856 @@
+Deutscher Bundestag Drucksache 21/9929 
+21. Wahlperiode 16.12.2026 
+Beschlussempfehlung und Bericht 
+des Ausschusses für Recht und Verbraucherschutz (6. Ausschuss) 
+zu dem Gesetzentwurf der Bundesregierung 
+– Drucksachen 21/6581, 21/7154 –
+Entwurf eines Gesetzes zur Einführung einer IP-Adressspeicherung und 
+Weiterentwicklung der Befugnisse zur Datenerhebung im Strafverfahren 
+A. Problem
+Die Bundesregierung führt aus, dass Straftaten häufig digitale Bezüge aufwiesen, 
+zum Beispiel bei der Kommunikation von Tatverdächtigen über
+Messengerdienste, der Verbreitung von Kinderpornographie, bei kriminellen
+Handelsplattformen, die Betäubungsmittel oder Cybercrime-as-a-Service (CaaS) anböten,
+sowie bei echt wirkenden Onlineshops, die Waren verkauften, die gar nicht
+existierten (sogenannte Fakeshops). Die Täter hinterließen dabei digitale Spuren, zum 
+Beispiel die von ihnen verwendete Internetprotokoll-Adresse (IP-Adresse). Diese 
+Spuren seien nicht selten flüchtig, da die Internetzugangsdiensteanbieter die IP-
+Adressen – wenn überhaupt – nur wenige Tage speichern würden. Eine Abfrage 
+der Strafverfolgungsbehörden und anderer berechtigter Stellen bei den
+Internetzugangsdiensteanbietern habe deshalb nur dann Erfolg, wenn die abgefragten
+Daten noch gespeichert seien. Ferner sei nach einer Entscheidung des
+Bundesgerichtshofs eine Funkzellenabfrage nicht mehr bei Straftaten von erheblicher
+Bedeutung möglich. Ziel des Entwurfs sei, die Erfolgsaussichten der Abfragen der 
+Strafverfolgungsbehörden und anderer berechtigter Stellen zu verbessern und der 
+Strafverfolgungspraxis die Funkzellenabfrage im Umfang wie vor der
+Entscheidung des Bundesgerichtshofs zu ermöglichen. 
+Es werde erstens eine Pflicht zur Speicherung von IP-Adressen eingeführt, um 
+den Strafverfolgungsbehörden und anderen berechtigten Stellen die zuverlässige 
+Identifikation eines Anschlussinhabers anhand einer IP-Adresse zu ermöglichen. 
+Die Behörden könnten damit ein Instrument nutzen, das es ihnen erlaube, dem 
+häufig einzigen, aber nahezu immer effizientesten Ermittlungsansatz zu folgen. 
+Zweitens werde im Bereich der Strafverfolgung und der Gefahrenabwehr durch 
+die Bundespolizei für Verkehrsdaten das Instrument der Sicherungsanordnung
+geschaffen. Damit könnten diese Behörden die Sicherung von Verkehrsdaten
+veranlassen, sofern und solange die rechtlichen oder tatsächlichen Voraussetzungen
+einer Datenerhebung noch nicht vorlägen. Drittens werde der
+Strafverfolgungspraxis wieder ermöglicht, bei Straftaten von erheblicher Bedeutung, insbesondere 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+solchen nach § 100a Absatz 2 der Strafprozessordnung, eine Funkzellenabfrage 
+durchzuführen. 
+B. Lösung 
+Annahme des Gesetzentwurfs in geänderter Fassung mit den Stimmen der 
+Fraktionen der CDU/CSU und SPD gegen die Stimmen der Fraktionen AfD, 
+BÜNDNIS 90/DIE GRÜNEN und Die Linke.  
+Der vom Ausschuss angenommene Änderungsantrag sieht u.a. vor, dass
+Verkehrsdaten, die zuvor mit einer Sicherungsanordnung gesichert worden sind, nicht 
+erhoben werden dürfen, wenn sich die Erhebung gegen eine in § 53 Absatz 1 Satz 
+1 Nummer 1 bis 5 StPO genannte Person richtet und die Erhebung voraussichtlich 
+Erkenntnisse erbringen würde, über die diese das Zeugnis verweigern dürfte.
+Eingeführt wird damit ein absolutes Erhebungsverbot für sogenannte
+Berufsgeheimnisträger. 
+Annahme einer Entschließung mit den Stimmen der Fraktionen der 
+CDU/CSU und SPD gegen die Stimmen der Fraktionen AfD, BÜNDNIS 
+90/DIE GRÜNEN und Die Linke. 
+C. Alternativen 
+Keine. 
+D. Kosten 
+Wurden im Ausschuss nicht erörtert. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Beschlussempfehlung 
+Der Bundestag wolle beschließen, 
+a) den Gesetzentwurf auf Drucksachen 21/6581, 21/7154 in der aus der
+nachstehenden Zusammenstellung ersichtlichen Fassung anzunehmen. 
+b) folgende Entschließung anzunehmen: 
+„I.  Der Deutsche Bundestag stellt fest: 
+1. Das Programm „Justiz“ der Europäischen Union verfügt für den 
+Zeitraum 2021 bis 2027 über eine Finanzausstattung in Höhe von 
+305 Millionen Euro. Gefördert werden unter anderem die
+Entwicklung und Pflege von Instrumenten der Informations- und
+Kommunikationstechnologie (IKT) und der E-Justiz unter Berücksichtigung 
+des Schutzes der Privatsphäre und des Datenschutzes, um die
+Effizienz der Justizsysteme sowie ihre Zusammenarbeit mittels IKT zu 
+steigern, einschließlich der grenzübergreifenden Interoperabilität 
+von Systemen und Anwendungen (Artikel 8 Buchstabe e
+Verordnung (EU) 2021/693). 
+ 
+Auch für den Zeitraum 2028 bis 2034 ist ein Justizprogramm
+vorgesehen. In den Verhandlungen wird derzeit eine Finanzausstattung 
+von rund 800 Millionen Euro diskutiert. Ein Schwerpunkt dürfte
+erneut auf der Digitalisierung im grenzüberschreitenden Bereich
+justizieller Zusammenarbeit liegen. 
+ 
+Bislang bevorzugt die Europäische Kommission tendenziell die 
+Förderung von Großprojekten. Hintergrund ist, dass der
+Verwaltungsaufwand für die Bearbeitung von Förderanträgen weitgehend 
+unabhängig von der jeweiligen Fördersumme anfällt. Davon
+profitieren insbesondere zentralistisch organisierte Mitgliedstaaten mit 
+Anträgen, die auf größere Fördersummen abzielen. Deutschland ist 
+aufgrund seiner föderalen Justizstruktur hingegen im Nachteil. Die 
+Förderanträge werden überwiegend auf Landesebene gestellt und 
+weisen entsprechend geringere Fördersummen auf. 
+ 
+Von den bislang rund 200 Millionen Euro verausgabten
+Programmmitteln entfielen lediglich rund 7 Millionen Euro auf Deutschland. 
+Dies entspricht einem Anteil von rund 3,5 Prozent. 
+ 
+2. § 101b der Strafprozessordnung (StPO) regelt die statistische
+Erfassung von Maßnahmen nach den §§ 100a ff. StPO. Mit dem
+Gesetzentwurf werden einzelne Berichtspflichten auf die wesentlichen
+Erhebungsmerkmale fokussiert, da einige Erhebungsmerkmale zum 
+einen nur einen begrenzten statistischen Erkenntnisgewinn bieten 
+und zum anderen erheblichen Verwaltungsaufwand bei den
+Justizverwaltungen und Staatsanwaltschaften der Länder verursachen. 
+ 
+Aufwand bei der statistischen Erfassung entsteht auch dadurch, dass 
+die durchgeführten Maßnahmen nach den §§ 100a ff. StPO bei den 
+Staatsanwaltschaften weder automatisiert erfasst noch automatisiert 
+aus der elektronischen Akte ausgelesen werden. Stattdessen müssen 
+die jeweils zuständigen Dezernenten bei den Staatsanwaltschaften 
+die jeweils beantragten Maßnahmen für jedes Verfahren eigenstän-
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+dig erfassen. Die gesammelten Daten werden dann wiederum von 
+Mitarbeitern in die Erhebungsbögen eingetragen. Dies bindet
+personelle Ressourcen. 
+ 
+Die Digitalisierung bietet insofern eine Chance, statistische Daten 
+künftig automatisiert und mit geringerem Erfassungsaufwand zu
+erheben. 
+ 
+3. Der Gesetzentwurf sieht in § 177 Absatz 1 des
+Telekommunikationsgesetzes (TKG) eine Pflicht zur Speicherung von IP-Adressen 
+für Anbieter von Internetzugangsdiensten vor. Von dieser
+Speicherpflicht sind Dienste ausgenommen, die zwar einen
+Internetzugangsdienst erbringen und gegebenenfalls eine öffentliche IP-Adresse
+zuweisen, jedoch weder verpflichtet sind, Daten nach § 172
+Absatz 1 TKG zu erheben und zu speichern, noch ohne eine
+entsprechende Verpflichtung Bestandsdaten erheben und speichern. 
+ 
+Mit dieser Beschränkung des Anwendungsbereiches des § 177
+Absatz 1 Satz 1 TKG wird die Speicherpflicht gezielt begrenzt, um
+offene Internetzugänge, wie beispielsweise Freifunk, im Interesse der 
+Allgemeinheit auch künftig zu erhalten.  
+ 
+II. Der Deutsche Bundestag fordert die Bundesregierung auf, 
+ 
+1. gemeinsam mit den Ländern die Bündelung von
+Digitalisierungsprojekten der Justiz zu prüfen, um erfolgreiche Fördervorhaben zu 
+ermöglichen und die Fördermittel des europäischen
+Justizprogramms umfangreicher auszuschöpfen; 
+ 
+2. gemeinsam mit den Ländern zu prüfen, ob und gegebenenfalls
+welche Maßnahmen erforderlich sind, um eine automatisierte Erfassung 
+und Erhebung der statistischen Angaben nach § 101b StPO zu
+ermöglichen und auf diesem Wege zusätzlichen Erfassungsaufwand 
+für die Staatsanwaltschaften und Justizverwaltungen zu vermeiden; 
+ 
+3. drei Jahre nach Inkrafttreten des Gesetzes die Länder zu ihren
+Erfahrungen mit der Beschränkung des Anwendungsbereiches des 
+§ 177 Absatz 1 Satz 1 TKG insbesondere für Freifunk zu befragen, 
+um zu evaluieren, ob und inwieweit die von der Speicherpflicht
+ausgenommenen Dienste entgegen der derzeitigen Einschätzung der 
+Praxis vermehrt zur Begehung von Straftaten genutzt werden und, 
+sollte dies der Fall sein, ob und inwieweit sich dies auf die
+Möglichkeiten der Strafverfolgung auswirkt; 
+ 
+4. dem Ausschuss für Recht und Verbraucherschutz des Deutschen 
+Bundestages über das Ergebnis der Befragung nach Nummer 3 zu 
+berichten.“ 
+ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Berlin, den 16. Dezember 2026 
+Der Ausschuss für Recht und Verbraucherschutz 
+Carsten Müller (Braunschweig) 
+Amtierender Vorsitzender 
+ 
+ 
+ 
+ 
+Christian Moser 
+Berichterstatter 
+Fabian Jacobi 
+Berichterstatter 
+Carmen Wegge 
+Berichterstatterin 
+Helge Limburg 
+Berichterstatter 
+Luke Hoß 
+Berichterstatter 
+ 
+ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Zusammenstellung 
+des Entwurfs eines Gesetzes zur Einführung einer IP-Adressspeicherung und Weiterentwicklung der 
+Befugnisse zur Datenerhebung im Strafverfahren 
+– Drucksachen 21/6581, 21/7154 – 
+mit den Beschlüssen des Ausschusses für Recht und Verbraucherschutz (6. Ausschuss) 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+Entwurf eines Gesetzes zur Einführung 
+einer IP-Adressspeicherung und
+Weiterentwicklung der Befugnisse zur
+Datenerhebung im Strafverfahren*  
+Entwurf eines Gesetzes zur Einführung 
+einer IP-Adressspeicherung und
+Weiterentwicklung der Befugnisse zur
+Datenerhebung im Strafverfahren*  
+Vom ... Vom ... 
+Der Bundestag hat das folgende Gesetz
+beschlossen: 
+Der Bundestag hat das folgende Gesetz
+beschlossen: 
+Artikel 1 Artikel 1 
+Änderung der Strafprozessordnung Änderung der Strafprozessordnung 
+Die Strafprozessordnung in der Fassung der
+Bekanntmachung vom 7. April 1987 (BGBl. I S. 1074, 
+1319), die zuletzt durch Artikel 2 Absatz 7 des
+Gesetzes vom 20. März 2026 (BGBl. 2026 I Nr. 95) geändert 
+worden ist, wird wie folgt geändert: 
+Die Strafprozessordnung in der Fassung der
+Bekanntmachung vom 7. April 1987 (BGBl. I S. 1074, 
+1319), die zuletzt durch ... [Artikel 22 Absatz 13 des 
+Gesetzes zur Reform des Nachrichtendienstrechts, 
+Bundestagsdrucksachen 21/7868, 21/9161 (neu)]
+geändert worden ist, wird wie folgt geändert: 
+1. Die Inhaltsübersicht wird wie folgt geändert: 1. u n v e r ä n d e r t  
+a) Die Angabe zu § 100j wird durch die
+folgende Angabe ersetzt: 
+ 
+„§ 100j Erhebung von Bestandsdaten“.  
+b) Die Angabe zu § 101a wird durch die
+folgende Angabe ersetzt: 
+ 
+„§ 101a Verfahrensregelungen bei Erhebung 
+von Verkehrs-, Nutzungs- und
+Bestandsdaten“. 
+ 
+2. § 100g wird durch den folgenden § 100g ersetzt: 2. § 100g wird durch den folgenden § 100g ersetzt: 
+„§ 100g „§ 100g 
+Erhebung von Verkehrsdaten Erhebung von Verkehrsdaten 
+(1) Verkehrsdaten gemäß § 3 Nummer 70 
+des Telekommunikationsgesetzes, mit Ausnahme 
+der auf Grund von § 177 Absatz 1 des
+Telekommunikationsgesetzes gespeicherten Daten, des 
+Beschuldigten dürfen bei demjenigen erhoben 
+(1) u n v e r ä n d e r t  
+ 
+* Notifiziert gemäß der Richtlinie (EU) 2015/1535 des Europäischen Parlaments und des Rates vom 9. 
+September 2015 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der 
+Vorschriften für die Dienste der Informationsgesellschaft (ABl. L 241 vom 17.9.2015, S. 1). 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+werden, der öffentlich zugängliche
+Telekommunikationsdienste anbietet oder daran mitwirkt,  
+1. wenn bestimmte Tatsachen den Verdacht
+begründen, dass jemand als Täter oder
+Teilnehmer eine Straftat von auch im Einzelfall
+erheblicher Bedeutung, insbesondere eine in 
+§ 100a Absatz 2 bezeichnete Straftat,
+begangen hat, in Fällen, in denen der Versuch
+strafbar ist, zu begehen versucht hat oder durch 
+eine Straftat vorbereitet hat, 
+ 
+2. soweit die Erhebung der Verkehrsdaten für 
+die Erforschung des Sachverhalts oder zur 
+Ermittlung des Aufenthaltsorts des
+Beschuldigten erforderlich ist und  
+ 
+3. soweit die Erhebung der Verkehrsdaten in
+einem angemessenen Verhältnis zur
+Bedeutung der Sache steht.  
+ 
+Satz 1 gilt entsprechend für die Erhebung von 
+Verkehrsdaten von Personen, bei denen auf Grund 
+bestimmter Tatsachen anzunehmen ist, dass sie 
+für den Beschuldigten bestimmte oder von ihm 
+herrührende Mitteilungen entgegennehmen oder 
+weitergeben oder dass der Beschuldigte ihren
+Anschluss oder ihr informationstechnisches System 
+benutzt. Die Sätze 1 und 2 gelten für die Erhebung 
+von Verkehrsdaten nach § 2a Absatz 1 des 
+BDBOS-Gesetzes bei der Bundesanstalt für den 
+Digitalfunk der Behörden und Organisationen mit 
+Sicherheitsaufgaben entsprechend. 
+ 
+(2) Besteht kein Verdacht hinsichtlich einer 
+Straftat von auch im Einzelfall erheblicher
+Bedeutung, ist die Erhebung von Verkehrsdaten unter 
+den übrigen Voraussetzungen von Absatz 1
+zulässig mit der Maßgabe, dass 
+(2) u n v e r ä n d e r t  
+1. bestimmte Tatsachen den Verdacht
+begründen, dass jemand als Täter oder Teilnehmer 
+eine Straftat mittels Telekommunikation
+begangen hat, in Fällen, in denen der Versuch 
+strafbar ist, zu begehen versucht hat oder 
+durch eine Straftat vorbereitet hat, und 
+ 
+2. abweichend von Absatz 1 Satz 1 Nummer 2 
+die Erforschung des Sachverhalts auf andere 
+Weise aussichtslos oder wesentlich
+erschwert wäre; eine Erhebung zur Ermittlung 
+des Aufenthaltsorts des Beschuldigten ist
+unzulässig.  
+ 
+(3) Standortdaten gemäß § 3 Nummer 56 
+des Telekommunikationsgesetzes dürfen unter 
+(3) u n v e r ä n d e r t  
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+den Voraussetzungen von Absatz 1 mit der
+Maßgabe erhoben werden, dass die Erhebung
+abweichend von Absatz 1 Satz 1 Nummer 2 nur
+zulässig ist, wenn die Erforschung des Sachverhalts 
+oder die Ermittlung des Aufenthaltsortes des
+Beschuldigten auf andere Weise aussichtslos oder 
+wesentlich erschwert wäre. 
+(4) Die Erhebung aller in einer Funkzelle 
+angefallenen Verkehrsdaten (Funkzellenabfrage) 
+ist unter den Voraussetzungen von Absatz 3
+zulässig.  
+(4) u n v e r ä n d e r t  
+(5) Abweichend von den Absätzen 1 und 2 
+darf die Strafverfolgungsbehörde bei einem
+nummernunabhängigen interpersonellen
+Kommunikationsdienst, wenn ihr der Inhalt der Nutzung des 
+Dienstes bereits bekannt ist, zum Zweck der
+Identifikation des Beschuldigten Folgendes erheben: 
+(5) u n v e r ä n d e r t  
+1. die zu ihm gespeicherte öffentliche
+Internetprotokoll-Adresse, 
+ 
+2. das Datum und die sekundengenaue Uhrzeit 
+der Speicherung der öffentlichen Internet-
+Protokoll-Adresse unter Angabe der jeweils 
+zugrunde liegenden Zeitzone sowie 
+ 
+3. die der Internetprotokoll-Adresse
+zugehörigen Portnummern und weitere
+Verkehrsdaten, soweit diese für eine Identifizierung des 
+Beschuldigten anhand einer zu einem
+bestimmten Zeitpunkt zugewiesenen
+Internetprotokoll-Adresse erforderlich sind. 
+ 
+Absatz 1 Satz 2 gilt entsprechend.  
+(6) Erfolgt die Erhebung von
+Verkehrsdaten nicht beim Verpflichteten nach 
+Absatz 1 Satz 1 oder 3, bestimmt sich ihre
+Zulässigkeit nach Abschluss des
+Kommunikationsvorgangs nach den allgemeinen Vorschriften. 
+(6) u n v e r ä n d e r t  
+(7) Zum Zweck einer etwaigen Erhebung 
+nach den Absätzen 1 bis 4 darf angeordnet
+werden, dass Verpflichtete Verkehrsdaten von
+betroffenen Personen unverzüglich zu sichern haben 
+(Sicherungsanordnung), 
+(7) Zum Zweck einer etwaigen Erhebung 
+nach den Absätzen 1 bis 4 darf angeordnet
+werden, dass Verpflichtete Verkehrsdaten von
+betroffenen Personen unverzüglich zu sichern haben 
+(Sicherungsanordnung), 
+1. wenn zureichende tatsächliche
+Anhaltspunkte dafür vorliegen, dass eine Straftat
+begangen worden ist, welche die Erhebung 
+nach den Absätzen 1 bis 4 rechtfertigen 
+würde, 
+1. u n v e r ä n d e r t  
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+2. wenn die betroffene Person in einem
+persönlichen oder räumlichen Bezug zu der Straftat 
+nach Nummer 1 steht und  
+2. u n v e r ä n d e r t  
+3. soweit die Daten für die in den 
+Absätzen 1 bis 4 jeweils genannten Zwecke 
+von Bedeutung sein können.  
+3. u n v e r ä n d e r t  
+Die Erhebung der nach Satz 1 gesicherten Daten 
+erfolgt nach den Absätzen 1 bis 4.“ 
+Die Erhebung der nach Satz 1 gesicherten Daten 
+erfolgt nach den Absätzen 1 bis 4. 
+ (8) Die Erhebung von nach Absatz 7
+gesicherten Verkehrsdaten, die sich gegen eine in 
+§ 53 Absatz 1 Satz 1 Nummer 1 bis 5 genannte 
+Person richtet und die voraussichtlich
+Erkenntnisse erbringen würde, über die diese das 
+Zeugnis verweigern dürfte, ist unzulässig.
+Dennoch erlangte Erkenntnisse dürfen nicht
+verwendet werden. Aufzeichnungen über solche 
+Erkenntnisse sind unverzüglich zu löschen. Die 
+Tatsache der Erlangung der Erkenntnisse und 
+der Löschung der Aufzeichnungen ist
+aktenkundig zu machen. Die Sätze 2 bis 4 gelten
+entsprechend, wenn durch eine
+Ermittlungsmaßnahme, die sich nicht gegen eine in § 53
+Absatz 1 Satz 1 Nummer 1 bis 5 genannte Person 
+richtet, von dieser Person Erkenntnisse erlangt 
+werden, über die sie das Zeugnis verweigern 
+dürfte. § 160a Absatz 3 und 4 gilt
+entsprechend.“ 
+3. Die §§ 100j und 100k werden durch die folgenden 
+§§ 100j und 100k ersetzt: 
+3. u n v e r ä n d e r t  
+„§ 100j 
+ 
+Erhebung von Bestandsdaten  
+(1) Soweit dies für die Erforschung des 
+Sachverhalts oder die Ermittlung des
+Aufenthaltsortes eines Beschuldigten erforderlich ist, darf 
+Auskunft verlangt werden 
+ 
+1. über Bestandsdaten gemäß § 3 Nummer 6 
+des Telekommunikationsgesetzes und über 
+die nach § 172 Absatz 1 des
+Telekommunikationsgesetzes erhobenen Daten bei
+demjenigen, der öffentlich zugängliche
+Telekommunikationsdienste anbietet oder daran
+mitwirkt, und 
+ 
+2. über Bestandsdaten gemäß § 2 Absatz 2 
+Nummer 2 des Telekommunikation-Digi-
+ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+tale-Dienste-Datenschutz-Gesetzes bei
+demjenigen, der digitale Dienste anbietet. 
+(2) Die Auskunft nach Absatz 1 darf auch 
+anhand einer zu einem bestimmten Zeitpunkt
+zugewiesenen Internetprotokoll-Adresse verlangt 
+werden. 
+ 
+(3) Bezieht sich das Auskunftsverlangen 
+nach Absatz 1 Nummer 1 auf Daten, mittels derer 
+der Zugriff auf Endgeräte oder auf
+Speichereinrichtungen, die in diesen Endgeräten oder hiervon 
+räumlich getrennt eingesetzt werden, geschützt 
+wird (§ 174 Absatz 1 Satz 2 des
+Telekommunikationsgesetzes), darf die Auskunft nur verlangt 
+werden, wenn die gesetzlichen Voraussetzungen 
+für die Nutzung der Daten vorliegen. Bezieht sich 
+das Auskunftsverlangen nach 
+Absatz 1 Nummer 2 auf als Bestandsdaten
+erhobene Passwörter oder andere Daten, mittels derer 
+der Zugriff auf Endgeräte oder auf
+Speichereinrichtungen, die in diesen Endgeräten oder hiervon 
+räumlich getrennt eingesetzt werden, geschützt 
+wird (§ 23 des Telekommunikation-Digitale-
+Dienste-Datenschutz-Gesetzes), darf die
+Auskunft nur verlangt werden, wenn die gesetzlichen 
+Voraussetzungen für ihre Nutzung zur
+Verfolgung einer besonders schweren Straftat nach 
+§ 100b Absatz 2 Nummer 1 Buchstabe a, c, e, f, g, 
+h oder m, Nummer 3 Buchstabe b erste
+Alternative oder Nummer 5, 5a, 5b, 6, 9 oder 10
+vorliegen. 
+ 
+§ 100k 
+ 
+Erhebung von Nutzungsdaten bei digitalen 
+Diensten 
+ 
+(1) Nutzungsdaten gemäß § 2 Absatz 2 
+Nummer 3 des Telekommunikation-Digitale-
+Dienste-Datenschutz-Gesetzes des Beschuldigten 
+dürfen bei demjenigen, der digitale Dienste
+anbietet, unter den Voraussetzungen des 
+§ 100g Absatz 1 Satz 1 erhoben werden. 
+§ 100g Absatz 1 Satz 2 gilt entsprechend. 
+ 
+(2) § 100g Absatz 2 gilt für die Erhebung 
+von Nutzungsdaten bei dem Verpflichteten nach 
+Absatz 1 mit der Maßgabe entsprechend, dass 
+eine Erhebung zulässig ist, wenn der Verdacht 
+hinsichtlich einer mittels eines digitalen Dienstes 
+begangenen Straftat besteht. 
+ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+(3) Standortdaten dürfen bei dem
+Verpflichteten nach Absatz 1 unter den
+Voraussetzungen von § 100g Absatz 3 erhoben werden.  
+ 
+(4) Nutzungsdaten zum Zweck der
+Identifikation des Beschuldigten dürfen bei dem
+Verpflichteten nach Absatz 1 unter den
+Voraussetzungen des § 100g Absatz 5 erhoben werden.  
+ 
+(5) Die Erhebung von Nutzungsdaten nach 
+den Absätzen 1 bis 3 ist nur zulässig, wenn auf 
+Grund von Tatsachen die Annahme gerechtfertigt 
+ist, dass die betroffene Person den digitalen Dienst 
+des Verpflichteten nutzt. 
+ 
+(6) Erfolgt die Erhebung von
+Nutzungsdaten eines digitalen Dienstes nicht bei dem
+Verpflichteten nach Absatz 1, bestimmt sich ihre
+Zulässigkeit nach Abschluss des
+Kommunikationsvorgangs nach den allgemeinen Vorschriften.“ 
+ 
+4. § 101a wird durch den folgenden § 101a ersetzt: 4. u n v e r ä n d e r t  
+„§ 101a 
+ 
+Verfahrensregelungen bei Erhebung von
+Verkehrs-, Nutzungs- und Bestandsdaten 
+ 
+(1) § 100e Absatz 1, 3 Satz 1 und 2
+Nummer 1 bis 5 und Absatz 5 Satz 1 und 2 gilt
+entsprechend hinsichtlich der folgenden Verfahren: 
+ 
+1. bei Erhebung von Verkehrsdaten nach 
+§ 100g Absatz 1 bis 4 mit der Maßgabe, dass 
+ 
+a) in der Entscheidungsformel nach 
+§ 100e Absatz 3 Satz 2 auch die zu 
+übermittelnden Daten und der
+Zeitraum, für den sie übermittelt werden 
+sollen, eindeutig anzugeben sind und 
+ 
+b) bei Funkzellenabfragen nach 
+§ 100g Absatz 4 in der
+Entscheidungsformel abweichend von § 100e
+Absatz 3 Satz 2 Nummer 5 eine räumlich 
+und zeitlich eng begrenzte und
+hinreichend bestimmte Bezeichnung der
+Telekommunikation genügt, 
+ 
+2. bei Erhebung von Nutzungsdaten nach 
+§ 100k Absatz 1 bis 3 mit der Maßgabe, dass  
+ 
+a) in der Entscheidungsformel
+abweichend von § 100e Absatz 3 Satz 2 
+Nummer 5 wenn möglich eine
+eindeutige Kennung des Nutzerkontos des Be-
+ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+troffenen, andernfalls eine möglichst 
+genaue Bezeichnung des digitalen 
+Dienstes, auf den sich das
+Auskunftsverlangen bezieht, anzugeben ist und 
+b) in der Entscheidungsformel auch die zu 
+übermittelnden Daten und der
+Zeitraum, für den sie übermittelt werden 
+sollen, eindeutig anzugeben sind, 
+ 
+3. bei einer Sicherungsanordnung nach 
+§ 100g Absatz 7 mit der Maßgabe, dass 
+ 
+a) abweichend von § 100e Absatz 1 Satz 1 
+bis 3 die Maßnahme durch die
+Staatsanwaltschaft für höchstens drei Monate 
+angeordnet werden kann, bei Gefahr im 
+Verzug auch durch ihre
+Ermittlungspersonen (§ 152 des
+Gerichtsverfassungsgesetzes), und die Maßnahme nur auf 
+Antrag der Staatsanwaltschaft durch 
+das Gericht um höchstens drei Monate 
+verlängert werden kann, 
+ 
+b) in der Entscheidungsformel nach 
+§ 100e Absatz 3 Satz 2 auch die zu
+sichernden Daten und der Zeitraum, für 
+den sie gesichert werden sollen,
+eindeutig anzugeben sind und 
+ 
+c) bei der Sicherung von Daten einer 
+Funkzelle nach § 100g Absatz 4 in der 
+Entscheidungsformel abweichend von 
+§ 100e Absatz 3 Satz 2 Nummer 5 eine 
+räumlich und zeitlich eng begrenzte und 
+hinreichend bestimmte Bezeichnung 
+der Telekommunikation genügt. 
+ 
+§ 100e Absatz 1 Satz 1 bis 3 und Absatz 3 Satz 1 
+und 2 Nummer 1 bis 4 gilt entsprechend 
+hinsichtlich der Verfahren bei Erhebung von
+Bestandsdaten nach § 100j Absatz 3 mit der
+Maßgabe, dass  
+ 
+1. anstelle von § 100e Absatz 1 Satz 3 die
+gerichtliche Entscheidung unverzüglich
+nachzuholen ist und  
+ 
+2. in der Entscheidungsformel nach § 100e
+Absatz 3 Satz 2 Nummer 3 Dauer und
+Endzeitpunkt der Maßnahme nicht anzugeben sind.  
+ 
+Satz 2 findet bei Auskunftsverlangen nach 
+§ 100j Absatz 3 Satz 1 keine Anwendung, wenn 
+die betroffene Person vom Auskunftsverlangen 
+bereits Kenntnis hat oder haben muss oder wenn 
+ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+die Nutzung der Daten bereits durch eine
+gerichtliche Entscheidung gestattet wird. 
+(2) Wird eine Maßnahme nach 
+§ 100g Absatz 1 bis 4 oder 7, § 100j Absatz 3 
+oder § 100k Absatz 1 bis 3 angeordnet oder
+verlängert, sind in der Begründung einzelfallbezogen 
+insbesondere die wesentlichen Erwägungen zur 
+Erforderlichkeit und Angemessenheit der
+Maßnahme, auch hinsichtlich des Umfangs der zu
+erhebenden Daten und des Zeitraums, für den sie
+erhoben werden sollen, darzulegen. 
+ 
+(3) Personenbezogene Daten, die durch 
+Maßnahmen nach § 100g Absatz 1 bis 4, 
+§ 100j Absatz 3 oder § 100k Absatz 1 bis 3
+erhoben wurden, sind entsprechend zu kennzeichnen 
+und unverzüglich auszuwerten. Nach einer
+Übermittlung an eine andere Stelle ist die
+Kennzeichnung durch diese aufrechtzuerhalten. Für die
+Löschung personenbezogener Daten gilt § 101
+Absatz 8 entsprechend. 
+ 
+(4) Die Beteiligten der betroffenen
+Telekommunikation und die betroffenen Nutzer des 
+digitalen Dienstes sind von einer Erhebung nach 
+§ 100g Absatz 1 bis 5, § 100j Absatz 2 und 3 und 
+nach § 100k Absatz 1 bis 4 zu benachrichtigen. 
+§ 101 Absatz 4 Satz 2 bis 5 und Absatz 5 bis 7 gilt 
+entsprechend. 
+ 
+(5) Hinsichtlich der Mitwirkungspflicht 
+von nach den §§ 100g, 100j und 100k
+Verpflichteten gilt § 100a Absatz 4 entsprechend.“ 
+ 
+5. § 101b wird wie folgt geändert: 5. § 101b wird wie folgt geändert: 
+a) In Absatz 1 Satz 1 wird die Angabe
+„Absatz 1 und 2“ gestrichen. 
+a) u n v e r ä n d e r t  
+ b) In Absatz 2 Nummer 2 wird die Angabe 
+„Überwachungsanordnungen nach 100a 
+Absatz 1, unterschieden nach Erst- und 
+Verlängerungsanordnungen“ durch die 
+Angabe „Erstanordnungen nach § 100a 
+Absatz 1, mit denen diese Maßnahme
+angeordnet wurde“ ersetzt. 
+ c) Absatz 4 wird wie folgt geändert: 
+ aa) In Nummer 11 wird die Angabe 
+„sonstigen Gründen;“ durch die
+Angabe „sonstigen Gründen.“ ersetzt. 
+ bb) Nummer 12 wird gestrichen. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+b) Absatz 5 wird wie folgt geändert: d) Absatz 5 wird durch den folgenden
+Absatz 5 ersetzt: 
+aa) In Nummer 1 in der Angabe vor
+Buchstabe a wird die Angabe „§ 100g
+Absatz 1, 2 und 3“ durch die Angabe 
+„§ 100g Absatz 1, 2, 3, 4 und 7“ ersetzt. 
+entfällt 
+bb) Nummer 2 wird wie folgt geändert: entfällt 
+aaa) Nach Buchstabe c werden die 
+folgenden Buchstaben d und e 
+eingefügt: 
+entfällt 
+„d) die Anzahl der
+Anordnungen nach § 100g
+Absatz 4; 
+ 
+e) die Anzahl der
+Anordnungen nach § 100g
+Absatz 7;“. 
+ 
+bbb) Die bisherigen Buchstaben d 
+und e werden zu den
+Buchstaben f und g. 
+entfällt 
+ „(5) In den Übersichten über
+Maßnahmen nach § 100g sind, jeweils
+unterschieden nach den Maßnahmen nach den 
+Absätzen 1, 2, 3, 4 und 7, anzugeben: 
+ 1. die Anzahl der Verfahren, in denen 
+diese Maßnahmen angeordnet
+wurden; 
+ 2. die Anzahl der Anordnungen, mit
+denen diese Maßnahmen angeordnet 
+wurden.“ 
+c) In Absatz 6 in der Angabe vor Nummer 1 
+wird die Angabe „nach den Absätzen 1 und 
+2“ durch die Angabe „nach den Absätzen 1, 
+2 und 3“ ersetzt. 
+e) Absatz 6 wird durch den folgenden
+Absatz 6 ersetzt: 
+ „(6) In den Übersichten über
+Maßnahmen nach § 100k sind, jeweils
+unterschieden nach den Maßnahmen nach den 
+Absätzen 1, 2 und 3, anzugeben: 
+ 1. die Anzahl der Verfahren, in denen 
+diese Maßnahmen angeordnet
+wurden; 
+ 2. die Anzahl der Anordnungen, mit
+denen diese Maßnahmen angeordnet 
+wurden.“ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+6. § 160a Absatz 5 wird durch den folgenden
+Absatz 5 ersetzt: 
+6. § 160a Absatz 5 wird durch den folgenden
+Absatz 5 ersetzt: 
+„(5) Die §§ 97 und 100d Absatz 5 bleiben 
+unberührt.“ 
+„(5) Die §§ 97, 100d Absatz 5 und § 100g 
+Absatz 8 bleiben unberührt.“ 
+Artikel 2 Artikel 2 
+Änderung des Einführungsgesetzes zur
+Strafprozessordnung 
+Änderung des Einführungsgesetzes zur
+Strafprozessordnung 
+Das Einführungsgesetz zur Strafprozessordnung 
+in der im Bundesgesetzblatt Teil III,
+Gliederungsnummer 312-1, veröffentlichten bereinigten Fassung, das 
+zuletzt durch Artikel 4 des Gesetzes vom 8. Dezember 
+2025 (BGBl. 2025 I Nr. 319) geändert worden ist, wird 
+wie folgt geändert: 
+Das Einführungsgesetz zur Strafprozessordnung 
+in der im Bundesgesetzblatt Teil III,
+Gliederungsnummer 312-1, veröffentlichten bereinigten Fassung, das 
+zuletzt durch Artikel 5 des Gesetzes vom 22. Oktober 
+2026 (BGBl. 2026 I Nr. 321) geändert worden ist, wird 
+wie folgt geändert: 
+§ 12 wird durch den folgenden § 12 ersetzt: § 12 wird durch den folgenden § 12 ersetzt: 
+„§ 12 „§ 12 
+Übergangsregelung zum Gesetz zur Einführung einer 
+IP-Adressspeicherung und Weiterentwicklung der
+Befugnisse zur Datenerhebung im Strafverfahren 
+Übergangsregelung zum Gesetz zur Einführung einer 
+IP-Adressspeicherung und Weiterentwicklung der
+Befugnisse zur Datenerhebung im Strafverfahren 
+Übersichten nach § 101b Absatz 5 und 6 der 
+Strafprozessordnung in der vom … [einsetzen: Datum 
+des Inkrafttretens nach Artikel 13 dieses Gesetzes]
+geltenden Fassung sind erstmals für das auf den … [
+einsetzen: Datum des Inkrafttretens nach Artikel 13 dieses 
+Gesetzes] folgende Berichtsjahr zu erstellen. Für die 
+vorangehenden Berichtsjahre ist § 101b Absatz 5 und 6 
+der Strafprozessordnung in der bis einschließlich … 
+[einsetzen: Datum des Tages vor dem Inkrafttreten 
+nach Artikel 13 dieses Gesetzes] geltenden Fassung
+anzuwenden.“ 
+Übersichten nach § 101b Absatz 2, 4, 5 und 6 der 
+Strafprozessordnung in der ab … [einsetzen: Datum 
+des Inkrafttretens nach Artikel 13 dieses Gesetzes]
+geltenden Fassung sind erstmals für den
+Berichtszeitraum ab diesem Tag bis zum 31. Dezember 2027 zu 
+erstellen. Für die vorangehenden Berichtsjahre und für 
+den Zeitraum vom 1. Januar 2027 bis einschließlich 
+… [einsetzen: Datum des Tages vor dem Inkrafttreten 
+nach Artikel 13 dieses Gesetzes] ist § 101b Absatz 2, 
+4, 5 und 6 der Strafprozessordnung in der bis zu
+diesem Tag geltenden Fassung anzuwenden.“ 
+Artikel 3 Artikel 3 
+Änderung des Elektronische-Beweismittel-
+Umsetzungs-und-Durchführungsgesetzes 
+Änderung des Elektronische-Beweismittel-
+Umsetzungs-und-Durchführungsgesetzes 
+Das Elektronische-Beweismittel-
+Umsetzungsund-Durchführungsgesetz vom 10. März 2026 (BGBl. 
+2026 I Nr. 64) wird wie folgt geändert: 
+Das Elektronische-Beweismittel-
+Umsetzungsund-Durchführungsgesetz vom 10. März 2026 (BGBl. 
+2026 I Nr. 64) wird wie folgt geändert: 
+1. In der Inhaltsübersicht wird nach der Angabe zu 
+§ 10 die folgende Angabe eingefügt: 
+1. u n v e r ä n d e r t  
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+„§ 10a Verfahren bei Europäischen
+Sicherungsanordnungen“. 
+ 
+2. Nach § 10 wird der folgende § 10a eingefügt: 2. Nach § 10 wird der folgende § 10a eingefügt: 
+„§ 10a „§ 10a 
+Verfahren bei Europäischen
+Sicherungsanordnungen 
+Verfahren bei Europäischen
+Sicherungsanordnungen 
+(1) Die Zuständigkeit der
+Staatsanwaltschaften für den Erlass von Europäischen
+Sicherungsanordnungen zum Zweck der
+Strafverfolgung nach Artikel 4 Absatz 3 Buchstabe a der 
+Verordnung (EU) 2023/1543 in der Fassung vom 
+12. Juli 2023 und für die Übermittlung der
+dazugehörigen Bescheinigung richtet sich nach dem 
+Achten Abschnitt des Ersten Buches der
+Strafprozessordnung. 
+(1) u n v e r ä n d e r t  
+(2) In einem begründeten Notfall gemäß 
+Artikel 4 Absatz 5 der Verordnung (EU) 
+2023/1543 in der Fassung vom 12. Juli 2023 sind 
+unter den dort genannten Voraussetzungen für den 
+Erlass von Europäischen Sicherungsanordnungen 
+und die Übermittlung der dazugehörigen
+Bescheinigung die folgenden Stellen nach Artikel 4
+Absatz 3 Buchstabe b der Verordnung (EU) 
+2023/1543 in der Fassung vom 12. Juli 2023
+zuständig: 
+(2) In einem begründeten Notfall gemäß 
+Artikel 4 Absatz 5 der Verordnung (EU) 
+2023/1543 in der Fassung vom 12. Juli 2023 sind 
+unter den dort genannten Voraussetzungen für den 
+Erlass von Europäischen Sicherungsanordnungen 
+und die Übermittlung der dazugehörigen
+Bescheinigung die folgenden Stellen nach Artikel 4
+Absatz 3 Buchstabe b der Verordnung (EU) 
+2023/1543 in der Fassung vom 12. Juli 2023
+zuständig: 
+1. die Ermittlungspersonen der
+Staatsanwaltschaft (§ 152 des
+Gerichtsverfassungsgesetzes), 
+1. u n v e r ä n d e r t  
+2. die Finanzbehörden in den Fällen des 
+§ 399 Absatz 1 und des § 386 Absatz 2 der 
+Abgabenordnung, 
+2. u n v e r ä n d e r t  
+3. die Behörden der Zollverwaltung in den
+Fällen der §§ 14a und 14b des Gesetzes zur
+Bekämpfung der Schwarzarbeit und illegalen 
+Beschäftigung. 
+3. die Behörden der Zollverwaltung in den
+Fällen der §§ 14a und 14b des
+Schwarzarbeitsbekämpfungsgesetzes. 
+(3) In Fällen des Absatzes 2 übermitteln die 
+Anordnungsbehörden die Europäische
+Sicherungsanordnung innerhalb der in Artikel 4
+Absatz 5 Satz 2 der Verordnung (EU) 2023/1543 in 
+der Fassung vom 12. Juli 2023 genannten Frist der 
+Staatsanwaltschaft zur Ex-post-Validierung. Die 
+Übermittlung der Bescheinigung durch die
+Anordnungsbehörde und die Entscheidung über die 
+Validierung durch die Staatsanwaltschaft sind
+aktenkundig zu machen. 
+(3) u n v e r ä n d e r t  
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+(4) Örtlich zuständig für die Validierung ist 
+die ermittlungsführende Staatsanwaltschaft. 
+Wenn die Finanzbehörden oder die Behörden der 
+Zollverwaltung nach nationalem Recht die
+Ermittlungen selbst führen, ist für die Validierung 
+die Staatsanwaltschaft bei dem Landgericht
+zuständig, in dessen Bezirk die Anordnungsbehörde 
+ihren Sitz hat. Die Länder können die örtliche
+Zuständigkeit abweichend regeln. 
+(4) u n v e r ä n d e r t  
+(5) Zuständig für den Erlass Europäischer 
+Sicherungsanordnungen zum Zweck der
+Strafvollstreckung im Sinne von Artikel 4 Absatz 3 
+Buchstabe a der Verordnung (EU) 2023/1543 in 
+der Fassung vom 12. Juli 2023 und für die
+Übermittlung der dazugehörigen Bescheinigung sind 
+die Staatsanwaltschaften und der Jugendrichter 
+als Vollstreckungsleiter.“ 
+(5) u n v e r ä n d e r t  
+Artikel 4 Artikel 4 
+Änderung des Justizvergütungs- und -
+entschädigungsgesetzes 
+Änderung des Justizvergütungs- und -
+entschädigungsgesetzes 
+Das Justizvergütungs- und -entschädigungsgesetz 
+vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt 
+durch Artikel 13 des Gesetzes vom 8. Dezember 2025 
+(BGBl. 2025 I Nr. 318) geändert worden ist, wird wie 
+folgt geändert: 
+Das Justizvergütungs- und -entschädigungsgesetz 
+vom 5. Mai 2004 (BGBl. I S. 718, 776), das zuletzt 
+durch Artikel 13 des Gesetzes vom 8. Dezember 2025 
+(BGBl. 2025 I Nr. 318) geändert worden ist, wird wie 
+folgt geändert: 
+1. In § 23 Absatz 1 wird nach der Angabe
+„Telekommunikation“ die Angabe „oder
+Sicherungsanordnungen“ eingefügt. 
+1. u n v e r ä n d e r t  
+2. Anlage 3 wird wie folgt geändert: 2. Anlage 3 wird wie folgt geändert: 
+a) Absatz 2 der Allgemeinen Vorbemerkung 
+wird durch den folgenden Absatz 2 ersetzt: 
+a) Absatz 2 der Allgemeinen Vorbemerkung 
+wird durch den folgenden Absatz 2 ersetzt: 
+„(2) Für Leistungen, die die
+Strafverfolgungsbehörden über eine zentrale
+Kontaktstelle des Generalbundesanwalts, des 
+Bundeskriminalamtes, der Bundespolizei 
+oder des Zollkriminalamtes oder über
+entsprechende für ein Land oder für mehrere 
+Länder zuständige Kontaktstellen anfordern 
+und abrechnen, ermäßigen sich die
+Entschädigungsbeträge nach den Nummern 100, 
+101, 200 bis 202, 300 bis 308 und nach den 
+Abschnitten 4 bis 6 um 20 Prozent.“ 
+„(2) Für Leistungen, die die
+Strafverfolgungsbehörden über eine zentrale
+Kontaktstelle des Generalbundesanwalts, des
+Bundeskriminalamtes, der Bundespolizei oder der 
+Generalzolldirektion oder über
+entsprechende für ein Land oder für mehrere Länder 
+zuständige Kontaktstellen anfordern und
+abrechnen, ermäßigen sich die
+Entschädigungsbeträge nach den Nummern 100, 101, 200 bis 
+202, 300 bis 308 und nach den Abschnitten 4 
+bis 6 um 20 Prozent.“ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+b) Nummer 201 wird durch die folgende
+Nummer 201 ersetzt: 
+b) u n v e r ä n d e r t  
+Entwurf 
+Nr. Tätigkeit Höhe 
+„201 Auskunft über Bestandsdaten, zu deren Erteilung auf Verkehrsdaten zurückgegriffen 
+werden muss: 
+für bis zu 3 in demselben Verfahren gleichzeitig angefragte Kennungen, die der
+Auskunftserteilung zugrunde liegen
+ ........................................................................................................................................  
+Bei mehr als 3 angefragten Kennungen wird die Pauschale für jeweils bis zu 3 weitere
+Kennungen erneut gewährt. Kennung ist auch eine IP-Adresse. 
+ 
+ 
+ 
+15,00 €“. 
+Beschlüsse des 6. Ausschusses 
+u n v e r ä n d e r t  
+Entwurf Beschlüsse des 6. Ausschusses 
+c) Die Überschrift des Abschnitts 3 wird durch 
+die folgende Überschrift ersetzt: 
+c) u n v e r ä n d e r t  
+„Abschnitt 3 
+ 
+Auskünfte über Verkehrsdaten ohne
+vorausgegangene Sicherungsanordnung“. 
+ 
+d) Nach der Überschrift des Abschnitts 3 wird 
+die folgende Vorbemerkung 3 eingefügt: 
+d) u n v e r ä n d e r t  
+„Vorbemerkung 3:  
+Leitungskosten werden nur entschädigt, 
+wenn die betreffende Leitung mindestens 
+einmal zur Übermittlung von Verkehrsdaten 
+genutzt worden ist. Die Entschädigung
+erfolgt für den gesamten
+Übermittlungszeitraum.“ 
+ 
+e) Die Überschrift des Abschnitts 4 wird durch 
+die folgende Überschrift ersetzt: 
+e) u n v e r ä n d e r t  
+„Abschnitt 4 
+ 
+Sonstige Auskünfte ohne vorausgegangene 
+Sicherungsanordnung“. 
+ 
+f) Nach Nummer 402 werden die folgenden 
+Abschnitte 5 und 6 eingefügt: 
+f) u n v e r ä n d e r t  
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf 
+Nr. Tätigkeit Höhe 
+„Abschnitt 5 
+Sicherung von Daten 
+500 Sicherung von Verkehrsdaten: 
+für jede Kennung, die der Sicherungsanordnung zugrunde liegt  ......................................  
+Die Sicherung der die Kennung betreffenden Standortdaten ist mit abgegolten. 
+ 
+25,00 € 
+501 Sicherung von Verkehrsdaten für eine von der Strafverfolgungsbehörde benannte
+Funkzelle  ..................................................................................................................................  
+ 
+40,00 € 
+502 Sicherung von Verkehrsdaten für mehr als eine von der Strafverfolgungsbehörde 
+benannte Funkzelle: 
+Die Pauschale 501 erhöht sich für jede weitere Funkzelle um  .........................................  
+ 
+ 
+5,00 € 
+503 Sicherung von Verkehrsdaten in Fällen, in denen lediglich Ort und Zeitraum bekannt 
+sind: 
+Die Sicherung erfolgt für einen bestimmten, durch eine Adresse bezeichneten  
+Standort  ............................................................................................................................  
+ 
+ 
+ 
+75,00 € 
+504 Die Sicherung erfolgt für eine Fläche: 
+Die Entschädigung nach Nummer 503 beträgt  .................................................................  
+ 
+190,00 € 
+505 Die Sicherung erfolgt für eine bestimmte Wegstrecke: 
+Die Entschädigung nach Nummer 503 beträgt für jeweils angefangene 10 Kilometer 
+Länge  ...............................................................................................................................  
+ 
+ 
+65,00 € 
+506 Sicherung der Daten des letzten dem Netz bekannten Standortes eines Mobiltelefons  ....  85,00 € 
+507 Verlängerung der Speicherung gesicherter Daten für jeden der in den Nummern 500, 501 
+und 503 bis 506 genannten Fälle  ......................................................................................  
+ 
+25,00 € 
+Abschnitt 6 
+Auskünfte nach vorausgegangener Sicherungsanordnung 
+600 Auskunft über Daten, soweit eine nach Abschnitt 5 zu entschädigende
+Sicherungsanordnung vorausgegangen ist: 
+je Auskunftsersuchen  .......................................................................................................  
+ 
+ 
+20,00 €“. 
+Beschlüsse des 6. Ausschusses 
+u n v e r ä n d e r t  
+Entwurf Beschlüsse des 6. Ausschusses 
+Artikel 5 Artikel 5 
+Änderung des Gesetzes über
+Ordnungswidrigkeiten 
+Änderung des Gesetzes über
+Ordnungswidrigkeiten 
+Das Gesetz über Ordnungswidrigkeiten in der 
+Fassung der Bekanntmachung vom 19. Februar 1987 
+(BGBl. I S. 602), das zuletzt durch Artikel 21 des
+Gesetzes vom 22. Dezember 2025 (BGBl. 2025 I Nr. 349) 
+geändert worden ist, wird wie folgt geändert: 
+Das Gesetz über Ordnungswidrigkeiten in der 
+Fassung der Bekanntmachung vom 19. Februar 1987 
+(BGBl. I S. 602), das zuletzt durch Artikel 7 des
+Gesetzes vom 22. Oktober 2026 (BGBl. 2026 I Nr. 321)
+geändert worden ist, wird wie folgt geändert: 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+In § 46 Absatz 4a wird die Angabe „§ 100j Absatz 1 
+Satz 1 Nummer 2“ durch die Angabe „§ 100j Absatz 1 
+Nummer 2“ ersetzt. 
+u n v e r ä n d e r t  
+Artikel 6 Artikel 6 
+Änderung des Telekommunikationsgesetzes Änderung des Telekommunikationsgesetzes 
+Das Telekommunikationsgesetz vom 23. Juni 
+2021 (BGBl. I S. 1858), das zuletzt durch … [Artikel 2 
+des Entwurfs eines Gesetzes zur Durchführung einer 
+Verordnung der Europäischen Union zum
+Datenaustausch bei Kurzzeitvermietungen sowie zur
+Durchsetzung von Diskriminierungsverboten der Europäischen 
+Union, Bundestagsdrucksache 21/3484] geändert
+worden ist, wird wie folgt geändert: 
+Das Telekommunikationsgesetz vom 23. Juni 
+2021 (BGBl. I S. 1858), das zuletzt durch ... [
+Artikel 20 des Gesetzes zur Reform des
+Nachrichtendienstrechts, Bundestagsdrucksachen 21/7868, 
+21/9161 (neu)] geändert worden ist, wird wie folgt
+geändert: 
+1. In der Inhaltsübersicht wird die Angabe zu den 
+§§ 175 bis 181 durch die folgende Angabe ersetzt: 
+1. u n v e r ä n d e r t  
+„§ 175 Befugnis zur Verarbeitung von
+Verkehrsdaten zur Auskunftserteilung an
+Strafverfolgungs- und Sicherheitsbehörden 
+ 
+§ 176 Befugnis zur Verarbeitung von
+Verkehrsdaten zur Erfüllung von
+Sicherungsanordnungen 
+ 
+§ 177 Pflicht zur Speicherung und Befugnis zur 
+Verwendung von Verkehrsdaten zur 
+Identifizierung von Anschlussinhabern 
+ 
+§§ 178 bis 181 (weggefallen)“.  
+2. Die §§ 175 bis 181 werden durch die folgenden 
+§§ 175 bis 177 ersetzt: 
+2. Die §§ 175 bis 181 werden durch die folgenden 
+§§ 175 bis 177 ersetzt: 
+„§ 175 „§ 175 
+Befugnis zur Verarbeitung von Verkehrsdaten 
+zur Auskunftserteilung an Strafverfolgungs- und 
+Sicherheitsbehörden 
+Befugnis zur Verarbeitung von Verkehrsdaten 
+zur Auskunftserteilung an Strafverfolgungs- und 
+Sicherheitsbehörden 
+(1) Wer öffentlich zugängliche
+Telekommunikationsdienste erbringt oder daran mitwirkt, 
+darf Verkehrsdaten nach Maßgabe dieser
+Vorschrift zur Erfüllung von Auskunftspflichten
+gegenüber den in Absatz 3 genannten Stellen
+verarbeiten. Der Bundesnetzagentur ist auf deren
+Verlangen unverzüglich mitzuteilen, wer diese Daten 
+speichert. Für die Auskunftserteilung nach Satz 1 
+(1) u n v e r ä n d e r t  
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+gilt § 32 der Rechtsverordnung nach § 170
+Absatz 5 entsprechend. 
+(2) Die Auskunft nach Absatz 1 Satz 1 darf 
+nur erteilt werden nach Maßgabe der
+nachfolgenden Absätze und soweit ein Auskunftsverlangen 
+einer in Absatz 3 genannten Stelle vorliegt, das 
+die gesetzliche Bestimmung enthält, die der
+Auskunft verlangenden Stelle eine Erhebung von
+Verkehrsdaten erlaubt. Die Verantwortung für die 
+Rechtmäßigkeit des Auskunftsverlangens tragen 
+die um Auskunft ersuchenden Stellen. 
+(2) u n v e r ä n d e r t  
+(3) Die Auskunft nach Absatz 1 Satz 1 darf 
+nur erteilt werden an  
+(3) Die Auskunft nach Absatz 1 Satz 1 darf 
+nur erteilt werden an  
+1. die für die Verfolgung von Straftaten
+zuständigen Behörden unter den Voraussetzungen 
+des § 100g der Strafprozessordnung, 
+1. u n v e r ä n d e r t  
+2. die Gefahrenabwehrbehörden der Länder, 
+soweit dies im Einzelfall erforderlich ist zur 
+Abwehr einer konkretisierten Gefahr für ein 
+Rechtsgut von zumindest erheblichem
+Gewicht oder zur Abwehr einer konkreten
+Gefahr für die öffentliche Sicherheit,  
+2. die Gefahrenabwehrbehörden der Länder, 
+wenn die in die Auskunft
+aufzunehmenden Daten im Einzelfall erforderlich sind  
+ a) zur Abwehr einer konkreten Gefahr 
+für Leib, Leben, Freiheit der Person, 
+die sexuelle Selbstbestimmung, den 
+Bestand und die Sicherheit des
+Bundes oder eines Landes, die
+freiheitliche demokratische Grundordnung, 
+Güter der Allgemeinheit, deren
+Bedrohung die Grundlagen der
+Existenz der Menschen berührt, sowie 
+nicht unerhebliche Sachwerte, 
+ b) zur Abwehr einer Gefahr für Leib, 
+Leben, Freiheit der Person, die
+sexuelle Selbstbestimmung, den Bestand 
+und die Sicherheit des Bundes oder 
+eines Landes, die freiheitliche
+demokratische Grundordnung sowie
+Güter der Allgemeinheit, deren
+Bedrohung die Grundlagen der Existenz 
+der Menschen berührt, wenn
+Tatsachen den Schluss auf ein wenigstens 
+seiner Art nach konkretisiertes sowie 
+zeitlich absehbares Geschehen
+zulassen, an dem bestimmte Personen
+beteiligt sein werden,  
+ c) zur Abwehr einer Gefahr für Leib, 
+Leben, Freiheit der Person, die sexu-
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+elle Selbstbestimmung, den Bestand 
+und die Sicherheit des Bundes oder 
+eines Landes, die freiheitliche
+demokratische Grundordnung sowie
+Güter der Allgemeinheit, deren
+Bedrohung die Grundlagen der Existenz 
+der Menschen berührt, wenn das
+individuelle Verhalten einer Person die 
+konkrete Wahrscheinlichkeit
+begründet, dass sie in einem
+übersehbaren Zeitraum eine gegen ein solches 
+Rechtsgut gerichtete Straftat
+begehen wird,  
+ d) zur Verhütung einer schweren
+Straftat nach § 100a Absatz 2 der
+Strafprozessordnung, sofern Tatsachen 
+die Annahme rechtfertigen, dass eine 
+Person innerhalb eines übersehbaren 
+Zeitraums auf eine ihrer Art nach 
+konkretisierte Weise als Täter oder 
+Teilnehmer an der Begehung der Tat 
+beteiligt sein wird, 
+ e) zur Verhütung einer schweren
+Straftat nach § 100a Absatz 2 der
+Strafprozessordnung, sofern das
+individuelle Verhalten einer Person die
+konkrete Wahrscheinlichkeit begründet, 
+dass die Person innerhalb eines
+übersehbaren Zeitraums die Tat begehen 
+wird, 
+ f) zur Abwehr einer Gefahr nach den 
+Buchstaben a bis c oder zur
+Verhütung einer Straftat im Sinne von 
+Buchstabe d oder e und wenn
+bestimmte Tatsachen die Annahme 
+rechtfertigen, dass eine Person für 
+eine nach den Buchstaben a bis e
+verantwortliche Person bestimmte oder 
+von dieser herrührende Mitteilungen 
+entgegennimmt oder weitergibt,  
+ g) zur Abwehr einer Gefahr nach den 
+Buchstaben a bis c oder zur
+Verhütung einer Straftat im Sinne von 
+Buchstabe d oder e und wenn
+bestimmte Tatsachen die Annahme 
+rechtfertigen, dass der
+Telekommunikationsanschluss oder das
+Endgerät einer Person durch eine nach den 
+Buchstaben a bis e verantwortliche 
+Person benutzt werden wird, oder 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+ h) zur Verhütung einer Straftat im 
+Sinne von Buchstabe d oder e und 
+wenn bestimmte Tatsachen die
+Annahme rechtfertigen, dass eine
+Person mit einer nach Buchstabe d oder 
+e verantwortlichen Person nicht nur 
+in einem flüchtigen oder zufälligen 
+Kontakt, sondern in einer Weise in 
+Verbindung steht oder treten wird, 
+die die Erhebung der Verkehrsdaten 
+zur Verhütung der Straftat
+erfordert, weil Tatsachen die Annahme 
+rechtfertigen, dass 
+ aa) die Person von der Planung oder 
+der Vorbereitung der Straftat 
+oder der Verwertung der
+Tatvorteile Kenntnis hat oder daran 
+mitwirkt oder  
+ bb) die nach Buchstabe d oder e
+verantwortliche Person sich dieser 
+Person zur Begehung der
+Straftat bedienen wird, 
+3. die Bundespolizei unter den
+Voraussetzungen des § 25 Absatz 1 des
+Bundespolizeigesetzes, 
+3. u n v e r ä n d e r t  
+4. das Bundeskriminalamt unter den
+Voraussetzungen des § 52 Absatz 1 des
+Bundeskriminalamtgesetzes, 
+4. u n v e r ä n d e r t  
+5. das Zollkriminalamt unter den
+Voraussetzungen des § 77 Absatz 1 des
+Zollfahndungsdienstgesetzes, 
+5. die Generalzolldirektion unter den
+Voraussetzungen des § 77 Absatz 1 des
+Zollkriminalitätsbekämpfungsgesetzes, 
+6. das Bundesamt für Verfassungsschutz unter 
+den Voraussetzungen des § 8a Absatz 1 
+Satz 1 Nummer 4 des
+Bundesverfassungsschutzgesetzes, 
+6. das Bundesamt für Verfassungsschutz auf 
+Ersuchen nach § 13 Absatz 3 des
+Bundesverfassungsschutzgesetzes, 
+7. die Verfassungsschutzbehörden der Länder, 
+soweit dies aufgrund tatsächlicher
+Anhaltspunkte im Einzelfall erforderlich ist zur
+Aufklärung bestimmter Bestrebungen oder
+Tätigkeiten nach 
+7. die Verfassungsschutzbehörden der Länder, 
+soweit dies aufgrund tatsächlicher
+Anhaltspunkte im Einzelfall erforderlich ist zur
+Aufklärung bestimmter Bestrebungen oder
+Tätigkeiten nach 
+a) § 3 Absatz 1 des
+Bundesverfassungsschutzgesetzes oder 
+a) § 2 Absatz 1 des
+Bundesverfassungsschutzgesetzes oder 
+b) einem zum Verfassungsschutz (§ 1
+Absatz 1 des
+Bundesverfassungsschutzgesetzes) landesgesetzlich begründeten 
+Beobachtungsauftrag der
+Landesbehörde, insbesondere zum Schutz der 
+b) einem zum Verfassungsschutz
+landesgesetzlich begründeten
+Beobachtungsauftrag der Landesbehörde,
+insbesondere zum Schutz der verfassungsmäßi-
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+verfassungsmäßigen Ordnung vor
+Bestrebungen und Tätigkeiten der
+organisierten Kriminalität, 
+gen Ordnung vor Bestrebungen und
+Tätigkeiten der organisierten Kriminalität, 
+8. den Militärischen Abschirmdienst unter den 
+Voraussetzungen des § 20 Absatz 1 Satz 1 
+Nummer 5 des MAD-Gesetzes sowie 
+8. den Militärischen Abschirmdienst unter den 
+Voraussetzungen des § 20 Absatz 1 Satz 1 
+Nummer 5 des MAD-Gesetzes oder 
+9. den Bundesnachrichtendienst unter den
+Voraussetzungen des § 3 des BND-Gesetzes in 
+Verbindung mit § 8a Absatz 1 Satz 1
+Nummer 4 des Bundesverfassungsschutzgesetzes. 
+9. den Bundesnachrichtendienst unter den
+Voraussetzungen des § 13 Absatz 1 in
+Verbindung mit Absatz 5 Nummer 1 des BND-
+Gesetzes.  
+(4) § 174 Absatz 6 Satz 2 und Absatz 7 ist 
+entsprechend anzuwenden. 
+(4) u n v e r ä n d e r t  
+§ 176 § 176 
+Befugnis zur Verarbeitung von Verkehrsdaten 
+zur Erfüllung von Sicherungsanordnungen 
+Befugnis zur Verarbeitung von Verkehrsdaten 
+zur Erfüllung von Sicherungsanordnungen 
+(1) Wer öffentlich zugängliche
+Telekommunikationsdienste erbringt oder daran mitwirkt, 
+darf Verkehrsdaten verarbeiten, soweit dies
+erforderlich ist zur Erfüllung  
+(1) Wer öffentlich zugängliche
+Telekommunikationsdienste erbringt oder daran mitwirkt, 
+darf Verkehrsdaten verarbeiten, soweit dies
+erforderlich ist zur Erfüllung 
+1. einer Sicherungsanordnung nach 
+§ 100g Absatz 7 der Strafprozessordnung,  
+1. u n v e r ä n d e r t  
+2. einer Sicherungsanordnung nach § 10b
+Absatz 1 oder § 52 Absatz 3 des
+Bundeskriminalamtgesetzes oder 
+2. einer Sicherungsanordnung nach § 10b
+Absatz 1 oder § 52 Absatz 3 des
+Bundeskriminalamtgesetzes,  
+3. einer Sicherungsanordnung nach § 25a
+Absatz 1 des Bundespolizeigesetzes. 
+3. einer Sicherungsanordnung nach § 25a
+Absatz 1 des Bundespolizeigesetzes, 
+ 4. einer Sicherungsanordnung nach § 10a 
+Absatz 1 oder § 77 Absatz 3 des
+Zollkriminalitätsbekämpfungsgesetzes, 
+ 5. einer Sicherungsanordnung der
+Gefahrenabwehrbehörden der Länder, wenn 
+dies im Einzelfall erforderlich ist 
+ a) zur Abwehr einer konkreten Gefahr 
+für Leib, Leben, Freiheit der Person, 
+die sexuelle Selbstbestimmung, den 
+Bestand und die Sicherheit des
+Bundes oder eines Landes, die
+freiheitliche demokratische Grundordnung, 
+Güter der Allgemeinheit, deren
+Bedrohung die Grundlagen der
+Existenz der Menschen berührt, sowie 
+nicht unerhebliche Sachwerte, 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+ b) zur Abwehr einer Gefahr für Leib, 
+Leben, Freiheit der Person, die
+sexuelle Selbstbestimmung, den Bestand 
+und die Sicherheit des Bundes oder 
+eines Landes, die freiheitliche
+demokratische Grundordnung sowie
+Güter der Allgemeinheit, deren
+Bedrohung die Grundlagen der Existenz 
+der Menschen berührt, wenn
+Tatsachen den Schluss auf ein wenigstens 
+seiner Art nach konkretisiertes sowie 
+zeitlich absehbares Geschehen
+zulassen, an dem bestimmte Personen
+beteiligt sein werden,  
+ c) zur Abwehr einer Gefahr für Leib, 
+Leben, Freiheit der Person, die
+sexuelle Selbstbestimmung, den Bestand 
+und die Sicherheit des Bundes oder 
+eines Landes, die freiheitliche
+demokratische Grundordnung sowie
+Güter der Allgemeinheit, deren
+Bedrohung die Grundlagen der Existenz 
+der Menschen berührt, wenn das
+individuelle Verhalten einer Person die 
+konkrete Wahrscheinlichkeit
+begründet, dass sie in einem
+übersehbaren Zeitraum eine gegen ein solches 
+Rechtsgut gerichtete Straftat
+begehen wird,  
+ d) zur Verhütung einer schweren
+Straftat nach § 100a Absatz 2 der
+Strafprozessordnung, sofern Tatsachen 
+die Annahme rechtfertigen, dass eine 
+Person innerhalb eines übersehbaren 
+Zeitraums auf eine ihrer Art nach 
+konkretisierte Weise als Täter oder 
+Teilnehmer an der Begehung der Tat 
+beteiligt sein wird, 
+ e) zur Verhütung einer schweren
+Straftat nach § 100a Absatz 2 der
+Strafprozessordnung, sofern das
+individuelle Verhalten einer Person die
+konkrete Wahrscheinlichkeit begründet, 
+dass die Person innerhalb eines
+übersehbaren Zeitraums die Tat begehen 
+wird, 
+ f) zur Abwehr einer Gefahr nach den 
+Buchstaben a bis c oder zur
+Verhütung einer Straftat im Sinne von 
+Buchstabe d oder e und wenn be-
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+stimmte Tatsachen die Annahme 
+rechtfertigen, dass eine Person für 
+eine nach den Buchstaben a bis e
+verantwortliche Person bestimmte oder 
+von dieser herrührende Mitteilungen 
+entgegennimmt oder weitergibt,  
+ g) zur Abwehr einer Gefahr nach den 
+Buchstaben a bis c oder zur
+Verhütung einer Straftat im Sinne von 
+Buchstabe d oder e und wenn
+bestimmte Tatsachen die Annahme 
+rechtfertigen, dass der
+Telekommunikationsanschluss oder das
+Endgerät einer Person durch eine nach den 
+Buchstaben a bis e verantwortliche 
+Person benutzt werden wird, oder 
+ h) zur Verhütung einer Straftat im 
+Sinne von Buchstabe d oder e und 
+wenn bestimmte Tatsachen die
+Annahme rechtfertigen, dass eine
+Person mit einer nach Buchstabe d oder 
+e verantwortlichen Person nicht nur 
+in einem flüchtigen oder zufälligen 
+Kontakt, sondern in einer Weise in 
+Verbindung steht oder treten wird, 
+die die Erhebung der Verkehrsdaten 
+zur Verhütung der Straftat
+erfordert, weil Tatsachen die Annahme 
+rechtfertigen, dass 
+ aa) die Person von der Planung oder 
+der Vorbereitung der Straftat 
+oder der Verwertung der
+Tatvorteile Kenntnis hat oder daran 
+mitwirkt oder  
+ bb) die nach Buchstabe d oder e
+verantwortliche Person sich dieser 
+Person zur Begehung der
+Straftat bedienen wird, 
+ 6. einer Sicherungsanordnung nach § 13
+Absatz 4 des
+Bundesverfassungsschutzgesetzes oder 
+ 7. einer Sicherungsanordnung nach § 13
+Absatz 9 des BND-Gesetzes. 
+Verkehrsdaten, die allein aufgrund einer
+Sicherungsanordnung gemäß Satz 1 gesichert wurden, 
+dürfen nur im Rahmen des jeweiligen
+Sicherungszwecks verwendet und unter den
+Voraussetzungen des § 175 beauskunftet werden. Der Bundes-
+Verkehrsdaten, die allein aufgrund einer
+Sicherungsanordnung gemäß Satz 1 gesichert wurden, 
+dürfen nur im Rahmen des jeweiligen
+Sicherungszwecks verwendet und unter den
+Voraussetzungen des § 175 beauskunftet werden. Der Bundes-
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+netzagentur ist auf deren Verlangen unverzüglich 
+mitzuteilen, wer diese Daten speichert. 
+netzagentur ist auf deren Verlangen unverzüglich 
+mitzuteilen, wer diese Daten speichert. 
+(2) Verpflichtete einer
+Sicherungsanordnung gemäß Absatz 1 Satz 1 haben
+sicherzustellen, dass die nach Absatz 1 gesicherten
+Verkehrsdaten 
+(2) Verpflichtete einer
+Sicherungsanordnung gemäß Absatz 1 Satz 1 haben
+sicherzustellen, dass die nach Absatz 1 gesicherten
+Verkehrsdaten 
+1. durch technische und organisatorische
+Maßnahmen nach dem Stand der Technik gegen 
+unbefugte Kenntnisnahme und Verwendung 
+geschützt werden,  
+1. u n v e r ä n d e r t  
+2. technisch wirksam getrennt von allen
+anderen beim Verpflichteten vorhandenen Daten 
+zu Anschlussinhabern durch eine
+abgesicherte und zuverlässige
+Datenverarbeitungseinrichtung gespeichert werden,  
+2. u n v e r ä n d e r t  
+3. so gespeichert werden, dass die
+Übermittlung an eine anordnende Stelle unverzüglich 
+erfolgen kann, soweit diese die Übermittlung 
+unter Berufung auf eine gesetzliche
+Bestimmung verlangt, und 
+3. so gespeichert werden, dass die
+Übermittlung an eine anordnende Stelle unverzüglich 
+erfolgen kann, und  
+4. nach dem Stand der Technik unverzüglich 
+und irreversibel gelöscht werden: 
+4. u n v e r ä n d e r t  
+a) soweit sie an die anordnende Stelle in 
+Erfüllung eines Auskunftsverlangens 
+nach Absatz 1 Satz 2 übermittelt
+werden, nach dieser Übermittlung,  
+ 
+b) im Übrigen nach Ablauf der in der
+Sicherungsanordnung genannten Frist. 
+ 
+(3) Verpflichtete einer
+Sicherungsanordnung gemäß Absatz 1 Satz 1 haben über das
+Vorliegen einer Sicherungsanordnung, eines darauf 
+bezogenen Auskunftsverlangens und über die auf 
+dieser Grundlage erfolgte Datenübermittlung
+gegenüber den Betroffenen sowie Dritten
+Stillschweigen zu wahren. 
+(3) u n v e r ä n d e r t  
+(4) In der Rechtsverordnung nach § 170 
+Absatz 5 können Regelungen zur näheren
+Ausgestaltung der Pflichten nach den Absätzen 2 und 3 
+sowie zur Übermittlung der aufgrund von
+Sicherungsanordnungen gemäß Absatz 1 Satz 1
+gesicherten Verkehrsdaten getroffen werden.
+Technische Einzelheiten zur Umsetzung dieser Pflichten 
+werden in der Technischen Richtlinie nach § 170 
+Absatz 6 festgelegt. Anbieter öffentlich
+zugänglicher Telekommunikationsdienste haben der
+Bundesnetzagentur unverzüglich nach Aufnahme des 
+Dienstes unter Vorlage von Unterlagen mitzutei-
+(4) u n v e r ä n d e r t  
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+len, wie die Vorgaben nach Absatz 2 sowie der 
+Rechtsverordnung nach Satz 1 und § 170
+Absatz 5 sowie der Technischen Richtlinie nach 
+Satz 2 und § 170 Absatz 6 in ihren Anlagen
+umgesetzt werden. Änderungen sind der
+Bundesnetzagentur unverzüglich mitzuteilen. Die
+Bundesnetzagentur überprüft regelmäßig die Umsetzung 
+der Vorgaben. 
+§ 177 § 177 
+Pflicht zur Speicherung und Befugnis zur
+Verwendung von Verkehrsdaten zur Identifizierung 
+von Anschlussinhabern 
+Pflicht zur Speicherung und Befugnis zur
+Verwendung von Verkehrsdaten zur Identifizierung 
+von Anschlussinhabern 
+(1) Wer Internetzugangsdienste erbringt, 
+ist verpflichtet, mit der Zuweisung einer
+öffentlichen Internetprotokoll-Adresse an einen
+Anschlussinhaber folgende Daten zu speichern: 
+(1) Wer Internetzugangsdienste erbringt, 
+bei denen eine Verpflichtung zur Erhebung 
+und Speicherung von Daten nach § 172
+Absatz 1 Satz 1 besteht oder bei denen
+Bestandsdaten erhoben und gespeichert werden, und 
+dabei eine öffentliche Internetprotokoll-
+Adresse an einen Anschlussinhaber zuweist, ist 
+verpflichtet, mit einer solchen Zuweisung
+folgende Daten zu speichern: 
+1. die dem Anschlussinhaber für eine
+Internetverbindung zugewiesene, öffentliche
+Internetprotokoll-Adresse,  
+1. u n v e r ä n d e r t  
+2. die der Internetprotokoll-Adresse
+zugehörigen Portnummern und weitere
+Verkehrsdaten, soweit diese für eine Identifizierung des 
+Anschlussinhabers anhand einer zu einem 
+bestimmten Zeitpunkt zugewiesenen
+Internetprotokoll-Adresse erforderlich sind,  
+2. u n v e r ä n d e r t  
+3. eine eindeutige Kennung des Anschlusses, 
+über den die Internetverbindung erfolgt,
+sowie eine zugewiesene Benutzerkennung und 
+3. u n v e r ä n d e r t  
+4. das Datum und die sekundengenaue Uhrzeit 
+von Beginn und Ende der Zuweisung der
+öffentlichen Internetprotokoll-Adressen sowie 
+der zugehörigen Portnummern und weiterer 
+Verkehrsdaten, soweit diese nach Nummer 2 
+zu speichern sind, an einen
+Anschlussinhaber unter Angabe der jeweils zugrunde
+liegenden Zeitzone.  
+4. u n v e r ä n d e r t  
+Die Daten nach Satz 1 sind jeweils für drei
+Monate zu speichern. Inhalte der Kommunikation
+sowie Daten über den Aufruf oder die Nutzung von 
+anderen Telekommunikationsdiensten oder digi-
+Die Daten nach Satz 1 sind jeweils für drei
+Monate zu speichern. Inhalte der Kommunikation
+sowie Daten über den Aufruf oder die Nutzung von 
+anderen Telekommunikationsdiensten oder digi-
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+talen Diensten dürfen nicht aufgrund dieser
+Vorschrift gespeichert werden. 
+talen Diensten dürfen nicht aufgrund dieser
+Vorschrift gespeichert werden. 
+(2) Ein Anbieter nach Absatz 1 Satz 1, der 
+nicht alle der nach Absatz 1 Satz 1 zu
+speichernden Daten selbst erzeugt oder verarbeitet, hat 
+(2) u n v e r ä n d e r t  
+1. sicherzustellen, dass die nicht von ihm selbst 
+bei der Erbringung seines Dienstes erzeugten 
+oder verarbeiteten Daten gemäß Absatz 1
+gespeichert werden, 
+ 
+2. der Bundesnetzagentur auf deren Verlangen 
+unverzüglich mitzuteilen, wer diese Daten 
+speichert. 
+ 
+(3) Verpflichtete nach Absatz 1 haben
+sicherzustellen, dass die aufgrund des Absatzes 1 
+gespeicherten Daten 
+(3) Verpflichtete der Absätze 1 und 2 
+Nummer 1 haben sicherzustellen, dass die
+aufgrund des Absatzes 1 gespeicherten Daten 
+1. durch technische und organisatorische
+Maßnahmen nach dem Stand der Technik gegen 
+unbefugte Kenntnisnahme und Verwendung 
+geschützt werden, 
+1. u n v e r ä n d e r t  
+2. technisch wirksam getrennt von allen
+anderen beim Verpflichteten vorhandenen
+Endnutzerdaten gespeichert werden,  
+2. technisch wirksam getrennt von allen
+anderen beim Verpflichteten vorhandenen Daten 
+zu Anschlussinhabern durch eine
+abgesicherte und zuverlässige
+Datenverarbeitungseinrichtung gespeichert werden, 
+3. so gespeichert werden, dass die Auskunft 
+zum Anschlussinhaber an die berechtigten 
+Stellen unverzüglich erfolgen kann, und 
+3. u n v e r ä n d e r t  
+4. nach Ablauf der Speicherfrist des Absatzes 1 
+Satz 2 unverzüglich und nach dem Stand der 
+Technik irreversibel gelöscht werden. 
+4. u n v e r ä n d e r t  
+(4) Die aufgrund des Absatzes 1
+gespeicherten Daten dürfen 
+(4) u n v e r ä n d e r t  
+1. für eine Auskunft nach § 174 Absatz 1 Satz 3 
+oder 
+ 
+2. zur Erlangung von Teilnehmerdaten gemäß 
+der Verordnung (EU) 2023/1543 
+ 
+a) für die Erfüllung einer Europäischen 
+Herausgabeanordnung oder 
+ 
+b) für eine die Herausgabe nach
+Buchstabe a vorbereitende Europäische
+Sicherungsanordnung  
+ 
+verwendet werden, wobei ein leistungsfähiges 
+technisches Verfahren einzusetzen ist, das die
+getrennte Speicherung nach Absatz 3 Nummer 2 
+nicht beeinträchtigt. Für andere Zwecke dürfen 
+ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+die aufgrund des Absatzes 1 gespeicherten Daten 
+nicht verwendet werden. Für Auskünfte nach 
+§ 174 Absatz 1 Satz 3 ist das leistungsfähige
+technische Verfahren nach § 174 Absatz 7 zu
+verwenden. 
+(5) In der Rechtsverordnung nach § 170 
+Absatz 5 können Regelungen zur näheren
+Ausgestaltung der Pflichten nach Absatz 3,
+einschließlich Vorgaben zu den eingesetzten Systemen, 
+Verfahren und technischen Einrichtungen zur 
+Speicherung der Daten nach Absatz 1, getroffen 
+werden. Technische Einzelheiten zur Umsetzung 
+dieser Pflichten werden in der Technischen
+Richtlinie nach § 170 Absatz 6 festgelegt. Verpflichtete 
+nach Absatz 1 haben der Bundesnetzagentur
+unverzüglich nach Aufnahme des Dienstes unter 
+Vorlage von Unterlagen mitzuteilen, wie die
+Vorgaben nach Absatz 3 sowie der Rechtsverordnung 
+nach Satz 1 und § 170 Absatz 5 sowie der
+Technischen Richtlinie nach Satz 2 und § 170 Absatz 6 
+in ihren Anlagen umgesetzt werden. Änderungen 
+sind der Bundesnetzagentur unverzüglich
+mitzuteilen. Die Bundesnetzagentur überprüft
+regelmäßig die Umsetzung der Vorgaben.“ 
+(5) u n v e r ä n d e r t  
+3. § 228 wird wie folgt geändert: 3. § 228 wird wie folgt geändert: 
+a) Absatz 2 wird wie folgt geändert:  a) Absatz 2 wird wie folgt geändert:  
+aa) In Nummer 38 wird die Angabe „oder 
+§ 181 Satz 2“ gestrichen.  
+aa) u n v e r ä n d e r t  
+bb) Nummer 39 wird durch die folgende 
+Nummer 39 ersetzt: 
+bb) u n v e r ä n d e r t  
+„39. entgegen § 168 Absatz 1 Satz 1, 
+§ 170 Absatz 1 Nummer 3
+Buchstabe a, Absatz 2 Nummer 2 oder 
+Absatz 3 Satz 1, § 176 Absatz 4 
+Satz 3 oder 4 oder § 177 Absatz 2 
+Nummer 2 oder Absatz 5 Satz 3 
+oder 4 eine Mitteilung nicht, nicht 
+richtig, nicht vollständig oder 
+nicht rechtzeitig macht,“. 
+ 
+cc) Die Nummern 56 bis 60 werden durch 
+die folgenden Nummern 56 bis 60a
+ersetzt: 
+cc) Die Nummern 56 bis 60 werden durch 
+die folgenden Nummern 56 bis 60b
+ersetzt: 
+„56. entgegen § 174 Absatz 6 Satz 1 
+Daten nicht, nicht richtig, nicht 
+vollständig oder nicht rechtzeitig 
+übermittelt, 
+„56. u n v e r ä n d e r t  
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+57. entgegen § 174 Absatz 6 Satz 2, 
+auch in Verbindung mit § 175 
+Absatz 4, oder entgegen § 176 
+Absatz 3 Stillschweigen nicht 
+wahrt, 
+57. u n v e r ä n d e r t  
+58. entgegen § 176 Absatz 2
+Nummer 1 oder § 177 Absatz 2
+Nummer 1 oder Absatz 3 Nummer 1 
+nicht sicherstellt, dass Daten
+geschützt werden, 
+58. entgegen § 176 Absatz 2
+Nummer 1 oder § 177 Absatz 3
+Nummer 1 nicht sicherstellt, dass
+Daten geschützt werden, 
+59. entgegen § 176 Absatz 2
+Nummer 2 oder 3 oder § 177 Absatz 3 
+Nummer 2 oder 3 nicht
+sicherstellt, dass Daten in der dort
+genannten Weise gespeichert
+werden, 
+59. u n v e r ä n d e r t  
+60. entgegen § 176 Absatz 2
+Nummer 4 oder § 177 Absatz 3
+Nummer 4 nicht sicherstellt, dass
+Daten gelöscht werden, 
+60. u n v e r ä n d e r t  
+60a. entgegen § 177 Absatz 1 Satz 1 
+oder 2 Daten nicht oder nicht für 
+die vorgeschriebene Dauer
+speichert,“.  
+60a. entgegen § 177 Absatz 1 Satz 1 
+oder 2 Daten nicht oder nicht für 
+die vorgeschriebene Dauer
+speichert, 
+ 60b. entgegen § 177 Absatz 2
+Nummer 1 nicht sicherstellt, dass 
+Daten gespeichert werden,“. 
+b) Absatz 6 wird wie folgt geändert: b) Absatz 6 wird wie folgt geändert: 
+aa) In Nummer 2 wird die Angabe „54 und 
+57 bis 59“ durch die Angabe „54, 56, 
+58, 60 und 60a“ ersetzt. 
+aa) In Nummer 2 wird die Angabe „54 und 
+57 bis 59“ durch die Angabe „54, 56, 58 
+und 60 bis 60b“ ersetzt. 
+bb) In Nummer 3 wird die Angabe „50, 53 
+und 60“ durch die Angabe „50, 53 und 
+59“ ersetzt. 
+bb) u n v e r ä n d e r t  
+cc) In Nummer 5 wird die Angabe „56“ 
+durch die Angabe „57“ ersetzt. 
+cc) u n v e r ä n d e r t  
+4. Nach § 230 Absatz 16 wird der folgende
+Absatz 17 eingefügt: 
+4. Nach § 230 Absatz 16 wird der folgende
+Absatz 17 eingefügt: 
+„(17) Die Vorgaben des § 177 sind spätestens 
+ab dem … [einsetzen: sechs Monate nach dem
+Datum des Inkrafttretens nach Artikel 13 dieses
+Gesetzes] zu erfüllen.“ 
+„(17) Die Vorgaben des § 177 sind spätestens 
+ab dem … [einsetzen: Datum sechs Monate nach 
+dem Datum des Inkrafttretens nach Artikel 13
+dieses Gesetzes] zu erfüllen.“ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+Artikel 7 Artikel 7 
+Änderung der Telekommunikations-
+Überwachungsverordnung 
+Änderung der Telekommunikations-
+Überwachungsverordnung 
+Die Telekommunikations-
+Überwachungsverordnung in der Fassung der Bekanntmachung vom 11. Juli 
+2017 (BGBl. I S. 2316), die zuletzt durch Artikel 11 
+des Gesetzes vom 9. Januar 2026 (BGBl. 2026 I Nr. 7) 
+geändert worden ist, wird wie folgt geändert: 
+Die Telekommunikations-
+Überwachungsverordnung in der Fassung der Bekanntmachung vom 11. Juli 
+2017 (BGBl. I S. 2316), die zuletzt durch ... [Artikel 21 
+des Gesetzes zur Reform des
+Nachrichtendienstrechts, Bundestagsdrucksachen 21/7868, 21/9161 
+(neu)] geändert worden ist, wird wie folgt geändert: 
+1. § 2 wird wie folgt geändert: 1. § 2 wird wie folgt geändert: 
+a) Nummer 1 Buchstabe b wird durch den
+folgenden Buchstaben b ersetzt: 
+a) Nummer 1 Buchstabe a und b wird durch 
+die folgenden Buchstaben a und b ersetzt: 
+ „a) im Sinne der Teile 2 und 3 die
+Anordnung zur Überwachung der
+Telekommunikation nach § 100e der 
+Strafprozessordnung, den §§ 13 und 
+22 des
+Bundesverfassungsschutzgesetzes, jeweils auch in Verbindung 
+mit § 77 Absatz 1 Nummer 2 des 
+Bundesverfassungsschutzgesetzes, 
+§ 22 des MAD-Gesetzes, § 74 des
+Zollkriminalitätsbekämpfungsgesetzes, § 51 des
+Bundeskriminalamtgesetzes oder nach Landesrecht
+sowie das qualifizierte Ersuchen zur 
+Überwachung der
+Telekommunikation nach § 13 des BND-Gesetzes
+gegenüber der in § 12 Absatz 2 Satz 1 
+Nummer 5 oder 6 des BND-Gesetzes 
+genannten Stelle und 
+„b) im Sinne des Teils 4 die Anordnung 
+zur Erteilung von Auskünften über 
+Verkehrsdaten nach § 100g Absatz 1 
+bis 4 in Verbindung mit § 101a
+Absatz 1 Satz 1 Nummer 1 der
+Strafprozessordnung, § 20 Absatz 1 Satz 1 
+Nummer 5 des MAD-Gesetzes, § 8a 
+Absatz 1 Satz 1 Nummer 4 des
+Bundesverfassungsschutzgesetzes, auch in 
+Verbindung mit § 3 Absatz 1 des 
+BND-Gesetzes, § 52 Absatz 1 des
+Bundeskriminalamtgesetzes, § 25
+Absatz 1 des Bundespolizeigesetzes, § 77 
+Absatz 1 des
+Zollfahndungsdienstgesetzes oder nach Landesrecht;“. 
+b) im Sinne des Teils 4 die Anordnung 
+zur Erteilung von Auskünften über 
+Verkehrsdaten nach § 100g Absatz 1 
+bis 4 in Verbindung mit § 101a
+Absatz 1 Satz 1 Nummer 1 der
+Strafprozessordnung, § 20 Absatz 1 Satz 1 
+Nummer 5 des MAD-Gesetzes, § 13 
+des Bundesverfassungsschutzgesetzes 
+in Verbindung mit § 22 Absatz 1 
+Satz 2 Nummer 1 des
+Bundesverfassungsschutzgesetzes, § 52 Absatz 1 
+des Bundeskriminalamtgesetzes, § 77 
+Absatz 1 des
+Zollkriminalitätsbekämpfungsgesetzes oder nach
+Landesrecht sowie das qualifizierte Er-
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+suchen zur Auskunft über
+Verkehrsdaten nach § 13 des BND-
+Gesetzes gegenüber der in § 12 Absatz 2 
+Satz 1 Nummer 5 oder 6 des BND-
+Gesetzes genannten Stelle;“. 
+b) Nummer 3 Buchstabe b wird durch den
+folgenden Buchstaben b ersetzt: 
+b) Nummer 3 Buchstabe a und b wird durch 
+die folgenden Buchstaben a und b ersetzt: 
+ „a) im Sinne der Teile 2 und 3 die nach 
+§ 100a Absatz 4 Satz 1 der
+Strafprozessordnung, § 22 des
+Bundesverfassungsschutzgesetzes, auch in
+Verbindung mit § 77 Absatz 1
+Nummer 2 des
+Bundesverfassungsschutzgesetzes, § 72 Absatz 1 des
+Zollkriminalitätsbekämpfungsgesetzes, § 51 Absatz 6 Satz 1 des
+Bundeskriminalamtgesetzes, den §§ 32, 
+35, 37 oder 38 des BND-Gesetzes, 
+§ 18 des MAD-Gesetzes oder nach 
+Landesrecht auf Grund der
+jeweiligen Anordnung zur Überwachung 
+und Aufzeichnung der
+Telekommunikation berechtigte Stelle und 
+„b) im Sinne des Teils 4 die Stelle, die 
+nach § 100g in Verbindung mit § 101a 
+Absatz 1 und 5 sowie § 100a Absatz 4 
+Satz 1 der Strafprozessordnung, § 20 
+Absatz 1 Satz 1 Nummer 5 des MAD-
+Gesetzes, § 8a Absatz 1 Satz 1
+Nummer 4 des
+Bundesverfassungsschutzgesetzes, auch in Verbindung mit § 3 
+des BND-Gesetzes, § 52 des
+Bundeskriminalamtgesetzes, § 25 Absatz 1 
+des Bundespolizeigesetzes, § 77 des 
+Zollfahndungsdienstgesetzes oder 
+nach Landesrecht aufgrund der
+jeweiligen Anordnung berechtigt ist,
+Auskunftsverlangen über Verkehrsdaten 
+gemäß § 3 Nummer 70 des
+Telekommunikationsgesetzes zu stellen;“. 
+b) im Sinne des Teils 4 die Stelle, die 
+nach § 100g in Verbindung mit § 101a 
+Absatz 1 und 5 sowie § 100a Absatz 4 
+Satz 1 der Strafprozessordnung, § 20 
+Absatz 1 Satz 1 Nummer 5 des MAD-
+Gesetzes, § 13 des
+Bundesverfassungsschutzgesetzes, § 13 Absatz 1 
+des BND-Gesetzes, § 52 Absatz 1 des 
+Bundeskriminalamtgesetzes, § 77
+Absatz 1 des
+Zollkriminalitätsbekämpfungsgesetzes oder nach Landesrecht 
+aufgrund der jeweiligen Anordnung 
+berechtigt ist, Auskunftsverlangen 
+über nach den §§ 9 und 12 des
+Telekommunikation-Digitale-Dienste-
+Datenschutz-Gesetzes erhobene 
+Verkehrsdaten zu stellen;“. 
+ c) In Nummer 15 wird die Angabe
+„Zollfahndungsdienstgesetzes“ durch die
+Angabe
+„Zollkriminalitätsbekämpfungsgesetzes“ ersetzt. 
+2. In § 32 Absatz 1 Satz 1 wird nach der Angabe 
+„Telekommunikationsgesetzes“ die Angabe „und 
+des Telekommunikation-Digitale-Dienste-
+Datenschutz-Gesetzes“ eingefügt. 
+2. u n v e r ä n d e r t  
+3. § 35 wird wie folgt geändert: 3. u n v e r ä n d e r t  
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+a) In Satz 2 wird nach der Angabe
+„Telekommunikationsgesetzes“ die Angabe „oder des 
+Telekommunikation-Digitale-Dienste-
+Datenschutz-Gesetzes“ eingefügt. 
+ 
+b) Satz 3 Nummer 4 wird durch die folgende 
+Nummer 4 ersetzt: 
+ 
+„4. die Angabe der Rechtsgrundlage,
+aufgrund der die beauskunfteten
+Verkehrsdaten gespeichert wurden,“. 
+ 
+Artikel 8 Artikel 8 
+Änderung des Telekommunikation-Digitale-
+Dienste-Datenschutz-Gesetzes 
+Änderung des Telekommunikation-Digitale-
+Dienste-Datenschutz-Gesetzes 
+Das Telekommunikation-Digitale-Dienste-
+Datenschutz-Gesetz vom 23. Juni 2021 (BGBl. I S. 1982; 
+2022 I S. 1045), das zuletzt durch Artikel 3 des
+Gesetzes vom 10. März 2026 (BGBl. 2026 I Nr. 64) geändert 
+worden ist, wird wie folgt geändert: 
+Das Telekommunikation-Digitale-Dienste-
+Datenschutz-Gesetz vom 23. Juni 2021 (BGBl. I S. 1982; 
+2022 I S. 1045), das zuletzt durch ... [Artikel 22
+Absatz 12 des Gesetzes zur Reform des
+Nachrichtendienstrechts, Bundestagsdrucksachen 21/7868, 
+21/9161 (neu)] geändert worden ist, wird wie folgt
+geändert: 
+ In der Inhaltsübersicht wird in der Angabe zu § 13a 
+die Angabe „in der Fassung vom 12. Juli 2023“
+gestrichen. 
+§ 13a wird durch den folgenden § 13a ersetzt: § 13a wird durch den folgenden § 13a ersetzt: 
+„§ 13a „§ 13a 
+Erfüllung von Pflichten gemäß den Artikeln 10 und 
+11 der Verordnung (EU) 2023/1543 
+Erfüllung von Pflichten gemäß den Artikeln 10 und 
+11 der Verordnung (EU) 2023/1543 
+(1) Anbieter von Telekommunikationsdiensten 
+und die von ihnen gemäß § 3 Absatz 1 bis 3 des
+Elektronische-Beweismittel-Umsetzungs-und-
+Durchführungsgesetzes benannten Adressaten dürfen
+personenbezogene Daten verarbeiten, soweit dies zur Erfüllung 
+einer Europäischen Herausgabeanordnung oder einer 
+Europäischen Sicherungsanordnung gemäß der
+Verordnung (EU) 2023/1543 in der Fassung vom 
+12. Juli 2023 erforderlich ist. Das Fernmeldegeheimnis 
+(Artikel 10 Absatz 1 des Grundgesetzes) wird insoweit 
+eingeschränkt. 
+(1) Anbieter von Telekommunikationsdiensten 
+und die von ihnen gemäß § 3 Absatz 1 bis 3 des
+Elektronische-Beweismittel-Umsetzungs-und-
+Durchführungsgesetzes eingerichteten Adressaten dürfen
+personenbezogene Daten verarbeiten, soweit dies zur
+Erfüllung einer Europäischen Herausgabeanordnung oder 
+einer Europäischen Sicherungsanordnung gemäß der 
+Verordnung (EU) 2023/1543 in der Fassung vom 12. 
+Juli 2023 erforderlich ist. Das Fernmeldegeheimnis 
+(Artikel 10 Absatz 1 des Grundgesetzes) wird insoweit 
+eingeschränkt. 
+(2) § 176 Absatz 2 Nummer 2 bis 4 des
+Telekommunikationsgesetzes ist auf die nach Absatz 1
+gesicherten personenbezogenen Daten entsprechend mit 
+der Maßgabe anzuwenden, dass eine unverzügliche 
+(2) § 176 Absatz 2 Nummer 2 bis 4 des
+Telekommunikationsgesetzes ist auf die nach Absatz 1
+gesicherten personenbezogenen Daten entsprechend mit 
+der Maßgabe anzuwenden, dass eine unverzügliche 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+und irreversible Löschung der Daten zu erfolgen hat, 
+sobald die Datensicherung gemäß der Verordnung 
+(EU) 2023/1543 nicht mehr erforderlich ist.“ 
+und irreversible Löschung der Daten zu erfolgen hat, 
+sobald die Datensicherung gemäß der Verordnung 
+(EU) 2023/1543 in der Fassung vom 12. Juli 2023 
+nicht mehr erforderlich ist.“  
+Artikel 9 Artikel 9 
+Änderung des Bundespolizeigesetzes Änderung des Bundespolizeigesetzes 
+Das Bundespolizeigesetz … [Artikel 1 des
+Entwurfs eines Gesetzes zur Modernisierung des
+Bundespolizeigesetzes, Bundestagsdrucksache 21/3051] wird 
+wie folgt geändert: 
+Das Bundespolizeigesetz vom 22. Oktober 2026 
+(BGBl. 2026 I Nr. 318), das zuletzt durch ... [
+Artikel 22 Absatz 5 des Gesetzes zur Reform des
+Nachrichtendienstrechts, Bundestagsdrucksachen 
+21/7868, 21/9161 (neu)] geändert worden ist, wird 
+wie folgt geändert: 
+1. In der Inhaltsübersicht wird nach der Angabe zu 
+§ 25 die folgende Angabe eingefügt: 
+1. u n v e r ä n d e r t  
+„§ 25a Sicherung von Verkehrsdaten“.  
+2. § 25 wird wie folgt geändert: 2. u n v e r ä n d e r t  
+a) In Absatz 1 in der Angabe vor Nummer 1 
+wird nach der Angabe „Verkehrsdaten“ die 
+Angabe „nach § 3 Nummer 70 des
+Telekommunikationsgesetzes“ eingefügt. 
+ 
+b) Absatz 4 Nummer 2 wird durch die folgende 
+Nummer 2 ersetzt: 
+ 
+„2. die Rufnummer oder eine andere
+Kennung des betroffenen Anschlusses oder 
+Endgerätes, sofern sich nicht aus
+bestimmten Tatsachen ergibt, dass diese 
+zugleich einem anderen Endgerät
+zugeordnet ist, oder bei der Sicherung 
+von Daten einer Funkzelle, sofern
+andernfalls die Erreichung des Zwecks 
+der Maßnahme aussichtslos oder
+wesentlich erschwert wäre, eine räumlich 
+und zeitlich hinreichende Bezeichnung 
+der Telekommunikation,“. 
+ 
+c) Absatz 5 Satz 2 Nummer 2 wird durch die 
+folgende Nummer 2 ersetzt: 
+ 
+„2. die Rufnummer oder eine andere
+Kennung des betroffenen Anschlusses oder 
+Endgerätes, sofern sich nicht aus
+bestimmten Tatsachen ergibt, dass diese 
+zugleich einem anderen Endgerät
+zugeordnet ist, oder bei der Sicherung 
+von Daten einer Funkzelle, sofern an-
+ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+dernfalls die Erreichung des Zwecks 
+der Maßnahme aussichtslos oder
+wesentlich erschwert wäre, eine räumlich 
+und zeitlich hinreichende Bezeichnung 
+der Telekommunikation,“.  
+d) Absatz 6 wird durch den folgenden Absatz 6 
+ersetzt: 
+ 
+„(6) Der auf Grund eines
+Auskunftsverlangens nach Absatz 1 oder 2
+Verpflichtete hat die zur Auskunftserteilung
+erforderlichen Daten unverzüglich und vollständig 
+zu übermitteln. Ob und in welchem Umfang 
+hierfür Vorkehrungen zu treffen sind,
+bestimmt sich nach dem
+Telekommunikationsgesetz und der Telekommunikations-
+Überwachungsverordnung.“ 
+ 
+3. Nach § 25 wird der folgende § 25a eingefügt: 3. u n v e r ä n d e r t  
+„§ 25a 
+ 
+Sicherung von Verkehrsdaten  
+(1) Die Bundespolizei kann zum Zweck
+einer etwaigen Erhebung von Verkehrsdaten nach 
+§ 25 Absatz 1 anordnen, dass Verpflichtete nach 
+§ 25 Absatz 1 Verkehrsdaten von betroffenen
+Personen unverzüglich zu sichern haben, wenn die 
+betroffene Person in einem persönlichen oder 
+räumlichen Bezug zu der Gefahr oder zu
+verhütenden Straftat nach § 25 Absatz 1 steht und 
+ 
+1. tatsächliche Anhaltspunkte dafür vorliegen, 
+dass es sich um eine Person im Sinne des 
+§ 25 Absatzes 1 handelt und eine Erhebung 
+nach § 25 Absatz 1 gerechtfertigt sein 
+könnte, oder 
+ 
+2. tatsächliche Anhaltspunkte dafür vorliegen, 
+dass es sich um eine Person handelt, die mit 
+einer Person nach § 25 Absatz 1 Nummer 2 
+oder 3 in nicht nur flüchtigem oder
+zufälligem Kontakt und in einer Weise in
+Verbindung steht, welche die Annahme rechtfertigt, 
+dass nach Gewinnung weiterer Erkenntnisse 
+eine Erhebung nach § 25 Absatz 1
+gerechtfertigt sein könnte. 
+ 
+Die Daten müssen für die in § 25 Absatz 1 jeweils 
+genannten Zwecke von Bedeutung sein können. 
+ 
+(2) Die Anordnung nach Absatz 1 Satz 1 
+darf nur durch die Präsidentin oder den Präsiden-
+ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+ten des Bundespolizeipräsidiums oder einer
+Bundespolizeidirektion, ihrer oder seiner Vertretung 
+oder von der Leiterin oder dem Leiter einer
+Abteilung des Bundespolizeipräsidiums getroffen
+werden. Die Anordnung ergeht ohne Anhörung der 
+betroffenen Person. Die Anordnung wird mit
+Erlass wirksam. Sie ergeht schriftlich. In ihr sind
+anzugeben: 
+1. die Person, gegen die sich die Maßnahme 
+richtet, soweit möglich, mit Namen und
+Anschrift, 
+ 
+2. die Rufnummer oder eine andere Kennung 
+des betroffenen Anschlusses oder
+Endgerätes, sofern sich nicht aus bestimmten
+Tatsachen ergibt, dass diese zugleich einem
+anderen Endgerät zugeordnet ist, oder bei der
+Sicherung von Daten einer Funkzelle, sofern 
+andernfalls die Erreichung des Zwecks der 
+Maßnahme aussichtslos oder wesentlich
+erschwert wäre, eine räumlich und zeitlich
+hinreichende Bezeichnung der
+Telekommunikation, 
+ 
+3. Art, Umfang und Dauer der Maßnahme unter 
+Benennung des Endzeitpunktes, 
+ 
+4. Art der durch die Maßnahme zu erhebenden 
+Daten und ihre voraussichtliche Bedeutung 
+für den Zweck der Erhebung und 
+ 
+5. die wesentlichen Gründe.  
+Die Anordnung ist auf höchstens 3 Monate zu
+befristen. Eine Verlängerung um jeweils nicht mehr 
+als 3 weitere Monate durch das Gericht auf Antrag 
+der nach Satz 1 Anordnungsberechtigten ist
+zulässig, soweit die Voraussetzungen der Anordnung 
+unter Berücksichtigung der gewonnenen
+Erkenntnisse fortbestehen. Zuständig ist das Amtsgericht, 
+in dessen Bezirk die Behörde des
+Antragsberechtigten nach Satz 1 ihren Sitz hat. Für das
+Verfahren gelten die Vorschriften des Buches 1 des
+Gesetzes über das Verfahren in Familiensachen und 
+in den Angelegenheiten der freiwilligen
+Gerichtsbarkeit mit Ausnahme der § 23 Absatz 2, § 37
+Absatz 2 und § 41 entsprechend. Liegen die
+Voraussetzungen der Anordnung nicht mehr vor, sind die 
+auf Grund der Anordnung ergriffenen
+Maßnahmen unverzüglich zu beenden. 
+ 
+(3) Der auf Grund einer Anordnung nach 
+Absatz 1 Verpflichtete hat die von der Anordnung 
+erfassten Daten unverzüglich und vollständig zu 
+ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+sichern. § 25 Absatz 6 Satz 2 und Absatz 7 gilt 
+entsprechend.“ 
+Artikel 10 Artikel 10 
+Änderung des Vereinsgesetzes Änderung des Vereinsgesetzes 
+Das Vereinsgesetz vom 5. August 1964 (BGBl. I 
+S. 593), das zuletzt durch Artikel 5 des Gesetzes vom 
+30. November 2020 (BGBl. I S. 2600) geändert worden 
+ist, wird wie folgt geändert: 
+Das Vereinsgesetz vom 5. August 1964 (BGBl. I 
+S. 593), das zuletzt durch ... [Artikel 11 des Gesetzes 
+zur Reform des Nachrichtendienstrechts,
+Bundestagsdrucksache 21/7868, 21/9161 (neu)] geändert 
+worden ist, wird wie folgt geändert: 
+§ 4 Absatz 4 wird wie folgt geändert: u n v e r ä n d e r t  
+1. Satz 1 wird durch den folgenden Satz ersetzt:  
+„Für die Beschlagnahme von Gegenständen, die 
+als Beweismittel von Bedeutung sein können,
+gelten die §§ 94 bis 97, 98 Absatz 4 sowie die §§ 99, 
+100, 101 der Strafprozessordnung entsprechend.“ 
+ 
+2. Satz 4 wird durch den folgenden Satz ersetzt:  
+„Die §§ 104, 105 Absatz 2 und 3, die §§ 106 bis 
+110, 111c, 111n bis 111p der Strafprozessordnung 
+gelten entsprechend.“ 
+ 
+Artikel 11 Artikel 11 
+Änderung des Geldwäschegesetzes Änderung des Geldwäschegesetzes 
+Das Geldwäschegesetz vom 23. Juni 2017 
+(BGBl. I S. 1822), das zuletzt durch Artikel 53 des
+Gesetzes vom 4. Februar 2026 (BGBl. 2026 I Nr. 33)
+geändert worden ist, wird wie folgt geändert: 
+Das Geldwäschegesetz vom 23. Juni 2017 
+(BGBl. I S. 1822), das zuletzt durch ... [Artikel 18 des 
+Gesetzes zur Reform des Nachrichtendienstrechts, 
+Bundestagsdrucksachen 21/7868, 21/9161 (neu)]
+geändert worden ist, wird wie folgt geändert: 
+In § 29 Absatz 2a Satz 2 Nummer 2 wird die Angabe 
+„100k Absatz 1 Satz 2, den §§“ durch die Angabe 
+„100k,“ ersetzt. 
+u n v e r ä n d e r t  
+Artikel 12 Artikel 12 
+Einschränkung eines Grundrechts u n v e r ä n d e r t  
+Durch Artikel 1 Nummer 2 und 3, 
+Artikel 6 Nummer 2 sowie Artikel 9 Nummer 3 wird 
+ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Entwurf Beschlüsse des 6. Ausschusses 
+das Fernmeldegeheimnis (Artikel 10 Absatz 1 des 
+Grundgesetzes) eingeschränkt. 
+Artikel 13 Artikel 13 
+Inkrafttreten Inkrafttreten 
+Dieses Gesetz tritt am Tag nach der Verkündung 
+in Kraft.  
+Dieses Gesetz tritt am Tag nach der Verkündung 
+in Kraft. 
+EU-Rechtsakte: u n v e r ä n d e r t  
+Verordnung (EU) 2023/1543 des Europäischen Parlaments und 
+des Rates vom 12. Juli 2023 über Europäische
+Herausgabeanordnungen und Europäische Sicherungsanordnungen für
+elektronische Beweismittel in Strafverfahren und für die
+Vollstreckung von Freiheitsstrafen nach Strafverfahren (ABl. L 191 vom 
+28.7.2023, S. 118) 
+u n v e r ä n d e r t  
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Bericht der Abgeordneten Christian Moser, Fabian Jacobi, Carmen Wegge, Helge 
+Limburg und Luke Hoß 
+A. Allgemeiner Teil 
+I. Überweisung 
+Der Deutsche Bundestag hat die Vorlage auf Drucksache 21/6581 in seiner 85. Sitzung am 24. Juni 2026 beraten 
+und an den Ausschuss für Recht und Verbraucherschutz zur federführenden Beratung sowie an den
+Innenausschuss, den Haushaltsausschuss, den Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend und den
+Ausschuss für Digitales und Staatsmodernisierung zur Mitberatung überwiesen. 
+Die Vorlage auf Drucksache 21/7154 gilt nach § 77 Absatz 3 der Geschäftsordnung des Deutschen Bundestages 
+ebenfalls als an den Ausschuss für Recht und Verbraucherschutz zur federführenden Beratung sowie an den
+Innenausschuss, den Haushaltsausschuss, den Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend und 
+den Ausschuss für Digitales und Staatsmodernisierung zur Mitberatung überwiesen. 
+Der Haushaltsausschuss wurde nach § 96 der Geschäftsordnung des Deutschen Bundestages beteiligt. 
+II. Stellungnahmen der mitberatenden Ausschüsse und gutachtliche Stellungnahme des
+Parlamentarischen Beirats für nachhaltige Entwicklung und Zukunftsfragen 
+Der Innenausschuss hat die Vorlage auf Drucksachen 21/6581, 21/7154 in seiner 52. Sitzung am 16. Dezember 
+2026 beraten und empfiehlt mit den Stimmen der Fraktionen der CDU/CSU und SPD gegen die Stimmen der 
+Fraktionen AfD, BÜNDNIS 90/DIE GRÜNEN und Die Linke die Annahme des Gesetzentwurfs in der Fassung 
+des Änderungsantrags auf Ausschussdrucksache 21(6)153neu. Der Änderungsantrag der Fraktionen der 
+CDU/CSU und SPD auf Ausschussdrucksache 21(6)153neu wurde mit den Stimmen der Fraktionen der 
+CDU/CSU und SPD gegen die Stimmen der Fraktionen AfD und Die Linke bei Stimmenthaltung der Fraktion 
+BÜNDNIS 90/DIE GRÜNEN angenommen. Der Entschließungsantrag der Fraktionen der CDU/CSU und SPD 
+auf Ausschussdrucksache 21(6)154 wurde mit den Stimmen der Fraktionen der CDU/CSU und SPD gegen die 
+Stimmen der Fraktionen AfD, BÜNDNIS 90/DIE GRÜNEN und Die Linke angenommen. Der
+Entschließungsantrag der Fraktion Die Linke auf Ausschussdrucksache 21(6)157 wurde mit den Stimmen der Fraktionen der 
+CDU/CSU, AfD und SPD gegen die Stimmen der Fraktionen BÜNDNIS 90/DIE GRÜNEN und Die Linke
+abgelehnt.  
+Der Haushaltsausschuss hat die Vorlage auf Drucksachen 21/6581, 21/7154 in seiner 58. Sitzung am 16.
+Dezember beraten und empfiehlt mit den Stimmen der Fraktionen der CDU/CSU und SPD gegen die Stimmen der 
+Fraktionen AfD, BÜNDNIS 90/DIE GRÜNEN und Die Linke die Zustimmung zu dem Gesetzentwurf auf
+Drucksache 21/6581 in der durch Ausschussdrucksache 21(8)6004 geänderten Fassung. Darüber hinaus beschließt der 
+Ausschuss die Annahme der Entschließung auf Ausschussdrucksache 21(8)6005. 
+Der Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend hat die Vorlage auf Drucksachen 21/6581, 
+21/7154 in seiner 39. Sitzung am 16. Dezember 2026 beraten und empfiehlt mit den Stimmen der Fraktionen der 
+CDU/CSU und SPD gegen die Stimmen der Fraktionen AfD, BÜNDNIS 90/DIE GRÜNEN und Die Linke die 
+Annahme des Gesetzentwurfs mit Änderungen. Der Änderungsantrag der Fraktionen der CDU/CSU und SPD auf 
+Ausschussdrucksache 21(6)153neu wurde mit den Stimmen der Fraktionen der CDU/CSU und SPD gegen die 
+Stimmen der Fraktionen AfD und Die Linke bei Stimmenthaltung der Fraktion BÜNDNIS 90/DIE GRÜNEN 
+angenommen. Der Entschließungsantrag der Fraktionen der CDU/CSU und SPD auf Ausschussdrucksache 
+21(6)154 wurde mit den Stimmen der Fraktionen der CDU/CSU und SPD gegen die Stimmen der Fraktionen 
+AfD, BÜNDNIS 90/DIE GRÜNEN und Die Linke angenommen. Der Entschließungsantrag der Fraktion Die 
+Linke auf Ausschussdrucksache 21(6)157 wurde mit den Stimmen der Fraktionen der CDU/CSU, AfD und SPD 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+gegen die Stimmen der Fraktionen BÜNDNIS 90/DIE GRÜNEN und Die Linke abgelehnt. Zu der Vorlage auf 
+Drucksache 21/7154 empfiehlt der Ausschuss für Bildung, Familie, Senioren, Frauen und Jugend die
+Kenntnisnahme. 
+Der Ausschuss für Digitales und Staatsmodernisierung hat die Vorlage auf Drucksachen 21/6581, 21/7154 in 
+seiner 40. Sitzung am 16. Dezember 2026 beraten und empfiehlt mit den Stimmen der Fraktionen der CDU/CSU 
+und SPD gegen die Stimmen der Fraktionen der AfD, BÜNDNIS 90/DIE GRÜNEN und Die Linke die Annahme 
+des Gesetzentwurfs mit Änderungen. Der Änderungsantrag der Fraktionen der CDU/CSU und SPD auf
+Ausschussdrucksache 21(6)153neu wurde mit den Stimmen der Fraktionen der CDU/CSU und SPD gegen die
+Stimmen der Fraktionen AfD und Die Linke bei Stimmenthaltung der Fraktion BÜNDNIS 90/DIE GRÜNEN
+angenommen. Der Ausschuss beschließt mit den Stimmen der Fraktionen der CDU/CSU und SPD gegen die Stimmen 
+der Fraktionen AfD, BÜNDNIS 90/DIE GRÜNEN und Die Linke die Annahme des Entschließungsantrags der 
+Fraktionen der CDU/CSU und SPD auf Ausschussdrucksache (21(6)154. Der Ausschuss beschließt mit den
+Stimmen der Fraktionen der CDU/CSU, AfD und SPD gegen die Stimmen der Fraktionen BÜNDNIS 90/DIE GRÜ-
+NEN und Die Linke die Ablehnung des Entschließungsantrags der Fraktion Die Linke auf Ausschussdrucksache 
+21(6)157. 
+Der Parlamentarische Beirat für nachhaltige Entwicklung und Zukunftsfragen hat sich mit der Vorlage auf 
+Drucksache 21/6581 in seiner 18. Sitzung am 20. Mai 2026 befasst. Er stellt fest, dass die Bundesregierung die 
+Nachhaltigkeitsprüfungsbewertung im Rahmen der Gesetzesfolgenabschätzung durchgeführt habe, indem sie auf 
+das Nachhaltigkeitskriterium abstelle, welches durch den Gesetzentwurf gefördert werden solle:
+Nachhaltigkeitsziel 16. Darüber hinaus sollten mit dem Gesetzentwurf auch die folgenden Leitprinzipien einer nachhaltigen
+Entwicklung verfolgt werden:  
+a) „Nachhaltige Entwicklung als Leitprinzip konsequent in allen Bereichen und bei allen Entscheidungen 
+anwenden“,  
+b) „Global Verantwortung übernehmen“,  
+e) „Sozialen Zusammenhalt in einer offenen Gesellschaft wahren und verbessern“ 
+Daher seien die Ausführungen der Bundesregierung im Rahmen der Nachhaltigkeitsprüfung nicht zu beanstanden. 
+Eine Prüfbitte sei nicht erforderlich. 
+III. Beratungsverlauf und Beratungsergebnisse im federführenden Ausschuss 
+Der Ausschuss für Recht und Verbraucherschutz hat in seiner 47. Sitzung am 23. September 2026 beschlossen, 
+eine öffentliche Anhörung zu dem Gesetzentwurf auf Drucksachen 21/6581, 21/7154 durchzuführen. Er hat diese 
+Anhörung in seiner 53. Sitzung am 7. Oktober 2026 durchgeführt. Hieran haben folgende Sachverständigen
+teilgenommen: 
+ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Jürgen Bering Gesellschaft für Freiheitsrechte e.V. 
+ 
+Christoph Brill Medienbündnis aus ARD, BDZV, Deutschlandradio, DJV, dju,
+Deutscher Presserat, MVFP, Reporter ohne Grenzen, VAUNET und ZDF 
+ 
+Hadmut Danisch Freiberuflicher Informatiker 
+ 
+Prof. Niko Härting Deutscher Anwaltverein e.V. 
+Vorsitzender des Ausschusses Informationsrecht 
+ 
+Guido Limmer Bayerisches Landeskriminalamt 
+Polizeivizepräsident 
+ 
+Martina Link Bundeskriminalamt 
+Vizepräsidentin 
+ 
+Prof. Dr. Gerwin Moldenhauer Oberstaatsanwalt beim Bundesgerichtshof 
+Honorarprofessor an der Freien Universität Berlin 
+  
+Prof. Eike Richter Hochschule der Akademie der Polizei Hamburg 
+Professor für Öffentliches Recht 
+ 
+Hinsichtlich der Ergebnisse der öffentlichen Anhörung wird auf das Protokoll der 53. Sitzung vom 7.
+Oktober 2026 mit den anliegenden Stellungnahmen der Sachverständigen sowie auf die Aufzeichnung der Sitzung in 
+der Mediathek des Deutschen Bundestages verwiesen. 
+Der Ausschuss für Recht und Verbraucherschutz hat die Vorlage auf Drucksachen 21/6581, 21/7154 in seiner 
+64. Sitzung am 16. Dezember 2026 abschließend beraten. Der Ausschuss für Recht und Verbraucherschutz 
+empfiehlt mit den Stimmen der Fraktionen der CDU/CSU und SPD, gegen die Stimmen der Fraktionen AfD, 
+BÜNDNIS 90/DIE GRÜNEN und Die Linke die Annahme des Gesetzentwurfs auf Drucksachen 21/6581, 
+21/7154 in der aus der Beschlussempfehlung ersichtlichen Fassung. Die Änderungen beruhen auf einem
+Änderungsantrag, den die Fraktionen der CDU/CSU und SPD auf Ausschussdrucksache 21(6)153neu in den Ausschuss 
+für Recht und Verbraucherschutz eingebracht haben und der mit den Stimmen der Fraktionen der CDU/CSU und 
+SPD gegen die Stimmen der Fraktionen AfD und Die Linke bei Stimmenthaltung der Fraktion BÜNDNIS 90/DIE 
+GRÜNEN angenommen wurde. 
+Ferner empfiehlt der Ausschuss für Recht und Verbraucherschutz mit den Stimmen der Fraktionen CDU/CSU 
+und SPD gegen die Stimmen der Fraktionen AfD, BÜNDNIS 90/DIE GRÜNEN und Die Linke die Annahme 
+einer Entschließung auf Ausschussdrucksache 21(6)154. 
+Die Fraktion Die Linke hat zu dem Gesetzentwurf auf Drucksachen 21/6581, 21/7154 auf Ausschussdrucksache 
+21(6)157 folgenden Entschließungsantrag in den Ausschuss für Recht und Verbraucherschutz eingebracht: 
+„Der Bundestag wolle beschließen: 
+I. Der Deutsche Bundestag stellt fest: 
+Der vorliegende Gesetzentwurf stellt den dritten Anlauf dar, die stark umstrittene Vorratsdatenspeicherung (VDS) 
+in Deutschland gesetzlich zu verankern.  
+Dabei wurde das erste Gesetz 2010 vom Bundesverfassungsgericht kassiert und das zweite nach einer
+Vorabentscheidung des Europäischen Gerichtshofs im Jahr 2023 durch das Bundesverwaltungsgericht als
+unionsrechtswidrig eingestuft und ausgesetzt.  
+Dennoch soll nun unter anderem Titel ein neuer Versuch gestartet werden, eine anlasslose Massenüberwachung 
+der gesamten Bevölkerung mittels IP-Adressspeicherung durchzusetzen. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Die grundlegende Frage muss dabei sein, ob ein Staat überhaupt Instrumente nutzen darf, um die Bevölkerung 
+verdachtsunabhängig zur Kriminalitätsbekämpfung zu durchleuchten und in welchem Verhältnis dies zu den 
+grundgesetzlich garantierten Freiheitsrechten steht. Dabei geht es unter anderem um Videoüberwachung,
+biometrische Gesichtserkennung und die hier geplante anlasslose IP-Adressspeicherung. Denn mit dem immer
+weitergehenden Ausbau dieser Befugnisse wird der gläserne Mensch auf bedrohliche Weise immer mehr gesetzliche 
+Realität.  
+Insbesondere im Falle des Weiteren Erstarkens faschistischer Gruppierungen und rechtsextremer Parteien sind 
+diese Instrumente ein enormes Risiko. Um-fangreiche Datensätze mit Informationen zu in der großen Mehrzahl 
+unschuldigen Menschen können die Grundlage für rechtsextrem motivierte Diskriminierung und Verfolgung sein. 
+Neben der unbegründeten Überwachung können die Maßnahmen auch dazu führen, dass sich Menschen gegen 
+die Ausübung ihrer Freiheitsrechte entscheiden und ihr Verhalten an die von ihnen vermutete gesellschaftliche 
+Erwartung anpassen (Chilling Effect).  Das tritt schon ein, wenn nur die Möglichkeit besteht, dass eine
+Überwachung stattfindet. Dadurch könnten bestimmte Internet-seiten nicht mehr besucht werden oder es wird auf eine 
+aktive Beteiligung an Diskussionen im Netz verzichtet. Das Recht auf informationelle Selbstbestim-mung
+beinhaltet hingegen explizit den Schutz vor Verhaltensanpassung (Volks-zählungsurteil, 15. 12. 1983, BVerfGE 65, 1).  
+Die Forderung der Ausweitung wird in der Regel damit begründet, dass die Vorratsdatenspeicherung zur
+Bekämpfung schwerer Kriminalität im digitalen Raum unverzichtbar sei. Zahlreiche Studien belegen, dass diese 
+Annahme nicht haltbar ist. 
+So untersuchten bereits 2012 im Auftrag des Bundesjustizministeriums Forscher des Max-Planck-Instituts für 
+ausländisches und internationales Strafrecht die Aufklärungsquote von Straftaten in Phasen mit und ohne VDS 
+mit dem Ergebnis, dass der Wegfall nicht zu einem Absinken der Aufklärungsquote geführt hat 
+(https://www.zeit.de/digital/datenschutz/2012-01/vorratsdatenspeicherung-studie). Der wissenschaftliche Dienst 
+des EU-Parlaments verglich 2020 die Verbrechenszahlen in EU-Ländern mit und ohne VDS und kam zum
+Ergebnis, dass eine VDS nicht zu messbaren Ermittlungserfolgen beiträgt (https://digitalegesellschaft.de/2026/04/vor-
+ratsdatenspeicherung-pressemitteilung/). In einer Studie der Universität Hamburg aus dem Jahr 2026 wurde
+festgestellt, dass eine VDS Eigentumsdelikte um bis zu acht Prozent senken kann, bei Gewaltdelikten jedoch keinerlei 
+messbare Auswirkungen hat (https://www.uni-hamburg.de/newsroom/presse/2026/pm14.html). Grund für die
+Absenkung ist dabei im Wesentlichen die Abschreckung und nicht eine verbesserte Aufklärung. Bei Straftaten im 
+Internet ist jedoch auch erwartbar, dass gerade diejenigen, denen die Überwachung per IP-Adressspeicherung 
+bekannt ist, technische Umgehungsmöglichkeiten nutzen werden. 
+Neben der grundlegenden Kritik, wird im Entwurf zusätzlich mit der Formulierung von „Straftaten von auch im 
+Einzelfall erheblicher Bedeutung“ (§ 100g Abs. 1 Nr. 1 StPO-E) ein zu großer Spielraum eröffnet, der die
+Bestimmtheit des Zugriffs auf die Verkehrsdaten in zweifelhafter Weise vom Straftatenkatalog loslöst. Nach dem 
+Gebot der Normenklarheit und Bestimmtheit aus Artikel 103 Abs. 2 GG müssen intensive Grundrechtseingriffe 
+außerdem klar begrenzt und damit kontrollierbar bleiben, wozu die Bindung an eine Katalogtat erforderlich ist. 
+Außerdem wird auch Berufsgeheimnisträger*innen der Schutz durch Streichung des § 100g Abs. 4 StPO entzogen 
+werden soll, womit sie Gefahr laufen, sensible Daten ihrer Patient*innen, Mandant*innen oder Informant*innen 
+nicht mehr geschützt zu wissen. Der Schutz nach § 160a StPO bleibt zwar, ist aber insbe-sondere zum
+journalistischen Quellenschutz unzureichend, weil die Enttarnung einer journalistischen Quelle nach § 160a Abs. 2 StPO 
+nicht grundsätzlich verboten ist. 
+Der vorliegende Gesetzentwurf zielt auch darauf ab, neben der anlasslosen IP-Adressspeicherung die
+Möglichkeiten der anlassbezogenen Speicherung auszuweiten, indem die Sicherungsanordnung (Quick Freeze) geregelt 
+wird. Dabei wird im Kontext eines Ermittlungsverfahrens das Speichern von IP-Adressdaten ermöglicht, wodurch 
+jedenfalls kein Generalverdacht der gesamten Bevölkerung stattfindet. Anstatt aber allein den Einsatz dieses
+milderen Mittels mit entsprechenden Schranken zu ermöglichen, entscheidet sich der Gesetzentwurf ohne
+Rechtfertigung dafür, die anlasslose und anlassbezogene Speicherung zeitgleich einzuführen. Zusätzlich soll die
+anlassbezogene Speicherung, die auch den Zu-griff auf Verkehrs-, Nutzungs- und Bestandsdaten ermöglicht, bereits bei 
+einem Anfangsverdacht auf eine Straftat und auch noch ohne Richtervorbehalt möglich sein.  Dabei ist ein
+Richtervorbehalt auch bei der Sicherungsanordnung zentral, weil die bestehende Missbrauchsgefahr nur durch die 
+unabhängige Entscheidung eines Richters/ einer Richterin effektiv begrenzt und legitimiert wer-den kann.
+Daneben ist auch hier die Loslösung von einer Katalogtat abzulehnen. Quick Freeze kann damit nur eine verfassungs-
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+konforme Alternative sein, wenn das Verfahren unter entsprechend klaren rechtsstaatlichen Maßgaben eingeführt 
+wird.  
+Die derzeit zur Begründung der anlasslosen IP-Adressdatenspeicherung betonte Bekämpfung sexualisierter
+Gewalt an Kindern lässt sich auf anderen Wegen wirksamer und ohne die hier in Kauf genommenen
+Grundrechtseinschränkungen durchsetzen. Entscheidend sind dabei Präventionsmaßnahmen wie schulische Aufklärung, Ausbau 
+der Jugendhilfe speziell für diesen Bereich, angemessene Ausstattung der Jugendämter und der Sozialarbeit wie 
+auch digitalen Streetwork-Projekten, Ausbau von Medienkompetenz für alle Altersstufen, vertrauliche
+Ansprechpersonen, Meldemöglichkeiten und vertrauliche Anlauf-stellen für potenzielle Täter*innen. Daneben muss auch 
+eine Schwerpunktverlagerung der Polizeiarbeit erfolgen. Das Einrichten von passiven „Honeypots“ (Anlocken 
+von Tätern), Login-Fallen und Methoden der Open Source Intelligence (OSINT) sind Werkzeuge mit
+vergleichsweise geringer Eingriffstiefe für die Bevölkerung, die noch besser genutzt werden könnten.  
+II. Der Deutsche Bundestag fordert die Bundesregierung auf, 
+1. einen neuen Gesetzentwurf vorzulegen welcher  
+a) zur Kriminalitätsbekämpfung im digitalen Raum keine anlasslose IP-Adressenspeicherung vorsieht, 
+b) eine Sicherungsanordnung (Quick Freeze) unter folgenden Vorgaben zulässt:  
+aa) es findet ein Ermittlungsverfahren gegen die beschuldigte Person statt, 
+bb) der Straftatenkatalog des § 100g Abs. 2 StPO wird beibehalten und ist Voraussetzung für die Anordnung, 
+cc) die Anordnung steht unter Richtervorbehalt, 
+dd) der Schutz von Berufsgeheimnisträgern in § 100g Absatz 4 StPO wird beibehalten 
+2. zu prüfen welche digitalen Methoden mit geringerer Eingriffsintensität wie etwa die Login-Falle, das 
+passive Anlocken von Tätern durch sogenannte „Honeypots“ und die Open Source Intelligence weiter 
+ausgebaut und genutzt werden können,  
+3. präventive Maßnahmen zur Bekämpfung von Kriminalität im digitalen Raum umfassend zu verbessern 
+und dazu insbesondere 
+a) Beratungsstellen zum Schutz vor sexualisierter Gewalt auszubauen, 
+b) Bildungsprogramme für Schulen, Eltern und Fachkräfte auszubauen und dabei einen Fokus auf die
+Medienkompetenz zu setzen, 
+c) Meldemöglichkeiten und Anlaufstellen für potenzielle Täter zu erweitern und finanziell zu unterstützen, 
+d) die Infrastruktur der Kinder- und Jugendhilfe mit ihren Angeboten der Beratung, Jugendarbeit und
+Jugendsozialarbeit wie auch Familienarbeit- und Bildung auszubauen auch unter Berücksichtigung von 
+digitalen Angeboten sowie den erzieherischen Kinder- und Jugend-schutz vor Ort und inhaltlich zu
+stärken, 
+4. sich auf EU-Ebene in den Ratsarbeitsgremien und im Rat der Justiz- und Innenminister
+unmissverständlich gegen neue Versuche der EU-Kommission und aus den Mitgliedsstaaten zu positionieren, erneut eine 
+Richtlinie zur Vorratsdatenspeicherung in der EU zu verabschieden.“ 
+Der Ausschuss für Recht und Verbraucherschutz hat diesen Entschließungsantrag mit den Stimmen der
+Fraktionen der CDU/CSU, AfD und SPD gegen die Stimmen der Fraktionen BÜNDNIS 90/DIE GRÜNEN und Die 
+Linke abgelehnt. 
+Die Fraktion der SPD teilte mit, dass der Gesetzentwurf eng innerhalb der Vorgaben des EuGH bleibe. Man 
+habe Vorhaben der Bundesregierung im Bereich der Terrorismusbekämpfung umgesetzt und eine
+Länderöffnungsklausel für die Sicherungsanordnung aufgenommen. Ehrenamtlich tätige Personen und Organisationen im 
+Bereich des Freifunks seien erfreulicherweise aus dem Anwendungsbereich herausgenommen worden. Auch der 
+Berufsgeheimnisträgerschutz sei nochmals gestärkt worden als wichtige Maßnahme bei der neu eingeführten
+Sicherungsanordnung. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Die Fraktion der AfD führte aus, dass der Beweiswert dessen, was aus der technischen Überwachung des
+Internetverkehrs resultiere, die nun aufgebaut werden solle, nicht den Versprechungen der Gesetzesverfasser
+entspreche. In der öffentlichen Anhörung sei umfangreich dargelegt worden, wie unzuverlässig die Zuordnungen von 
+Datentransfers im Internet zu Einzelpersonen anhand der zur Speicherung vorgesehenen IP-Adressen tatsächlich 
+seien. Es bestehe die Gefahr einer faktischen Beweislastumkehr im Strafrecht in dem Sinne, dass der Beschuldigte 
+in einem Strafverfahren, der von einer solchen nur vermeintlich sicheren Zuordnung belastet werde, einen faktisch 
+unmöglichen Entlastungsbeweis führen müsse. Dies sei rechtsstaatlich höchst problematisch. Zudem stelle die 
+anlasslose Massenüberwachung einen schwerwiegenden Grundrechtseingriff dar, der aber wegen der fehlenden 
+Eignung der Maßnahme zur Erreichung der vorgeblichen Zwecke nicht verhältnismäßig und daher
+verfassungsrechtlich nicht gerechtfertigt sei. 
+Die Fraktion der CDU/CSU verwies auf eine bereits seit 20 Jahren bestehende Diskussion. Nun nutze man einen 
+vom EuGH eröffneten Spielraum, Internetzugangsdiensteanbieter zur Speicherung der IP-Adressen für drei
+Monate zu verpflichten. Angesichts der Verlagerung von Kriminalität ins Internet sei dies dringend notwendig.
+Sofern eine Zuordnung zu einem Anschlussinhaber fehlgehe, scheitere bei Straftaten im oder über das Internet
+bislang die weitere Aufklärung der Straftat. Mit der Sicherungsanordnung für Verkehrsdaten schaffe man ferner die 
+Möglichkeit, weitere Verkehrsdaten für bis zu sechs Monate zu speichern. Besonders hervorzuheben sei die
+Länderöffnungsklausel, wodurch die Länder zur Gefahrenabwehr nun entsprechende Befugnisse zur
+Sicherungsanordnung hätten. Allgemein beschränke sich die anlasslose Speicherung auf IP-Adresse, Zeitstempel und ggf.
+Portnummer. Nachrichtenverläufe, Standorte, Kontakte und Nutzungsverhalten würden hingegen nicht gespeichert.  
+Die Fraktion Die Linke lehnte den Gesetzentwurf als unverhältnismäßigen Eingriff in die informationelle
+Selbstbestimmung sowie weitere Grundrechte ab. Dieser sei weder erforderlich noch zielführend. Zahlreiche Studien 
+belegten, dass entsprechende Maßnahmen nicht zu mehr Erfolgen bei der Kriminalitätsbekämpfung führten.
+Zusätzlich werde bedauerlicherweise teilweise auch der Richtervorbehalt und die Anknüpfung an Katalogtaten
+abgeschafft. Die einzig sinnvolle Maßnahme könnten hingegen „Quick-Freeze“-Verfahren unter strengen
+Voraussetzungen sein. 
+Die Fraktion BÜNDNIS 90/DIE GRÜNEN führte aus, dass durch die IP-Vorratsdatenspeicherung
+selbstverständlich Rückschlüsse auf Kommunikationsinhalte möglich seien. Wie bei jeder anderen strafprozessualen
+Ermittlungsmaßnahme auch, gehe es um Erkenntnisse z.B. über Verhalten oder Pläne einer Person. Sofern bspw. 
+über die IP-Adressspeicherung das Aufrufen eines Artikels über den Ankauf von Steuerdaten-CDs und die
+unmittelbar darauf folgende Konsultation eines Rechtsanwalts für Steuerstrafrecht festgestellt werde, lasse dies
+entsprechende Rückschlüsse zu. Anstelle zielgerichteter Datenerhebung werde eine Massenüberwachung
+implementiert. Der mit dem Änderungsantrag berücksichtigte Schutz für Berufsgeheimnisträger sei zu begrüßen,
+wenngleich sich dieser auf die Erhebung der Kommunikation bei diesen selbst beschränke und damit nicht die
+entsprechende Kommunikation der Mandanten mit ihnen erfasse. Ferner blieben die erhobenen Daten auch dauerhaft 
+gespeichert mit der Gefahr des Zugriffs durch unberechtigte Stellen.  
+Bei den Beratungen des Gesetzentwurfs auf Drucksache 21/6581 lagen dem Ausschuss zwei Petitionen
+(Ausschussdrucksachen P-21(6)8 und P-21(6)13) vor. 
+B. Besonderer Teil 
+Im Folgenden werden nur die vom Ausschuss für Recht und Verbraucherschutz gegenüber der ursprünglichen 
+Fassung des Gesetzentwurfs empfohlenen Änderungen erläutert. Soweit der Ausschuss die unveränderte
+Annahme des Gesetzentwurfs empfiehlt, wird auf die jeweilige Begründung in Drucksache 21/6581 verwiesen. 
+A. Allgemeines 
+Ergänzend zu den unten im Einzelnen dargestellten Änderungsvorschlägen hat sich der Ausschuss auch mit der 
+sogenannten Login-Falle befasst. Der Gesetzentwurf führt auf Seite 43 aus, dass bereits nach geltender Rechtslage 
+auf Grundlage von § 100k der Strafprozessordnung (StPO) eine sogenannte Login-Falle geschaltet werden kann. 
+Die Begründung führt weiter aus, dass hierunter die Konstellation zu verstehen ist, dass die
+Strafverfolgungsbehörden einen Beschuldigten noch nicht identifizieren konnten, aber Grund zu der Annahme haben, dass er regel-
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+mäßig einen bestimmten digitalen Dienst nutzt. In der Begründung wird dargestellt, dass in diesem Fall die
+Strafverfolgungsbehörden, gestützt auf § 100k Absatz 1 oder 2 StPO, die bei einem frischen Login gespeicherte IP-
+Adresse und gegebenenfalls die verwendete Portnummer beim Erbringer des digitalen Dienstes erheben können. 
+Hervorzuheben ist, dass die Strafverfolgungsbehörden dabei auch die künftig anfallenden Daten erheben können 
+(vergleiche zur nicht notwendigen begrifflichen Differenzierung zwischen der Erhebung vorhandener und
+künftiger Daten sowie Echtzeitdaten Seite 37 des Gesetzentwurfs). Sie können also – bereits nach geltendem Recht 
+und auch nach dem Entwurf – Anbieter von Digitalen Diensten verpflichten, ihnen Auskunft für den Fall zu 
+erteilen, dass künftig eine Login-Aktivität zu dem gegenständlichen Nutzerkonto festzustellen ist. 
+B. Zu den Einzelnen Vorschriften 
+Zu Artikel 1 (Änderung der Strafprozessordnung) 
+Zu Nummer 2 (Änderung des § 100g StPO-E) 
+§ 100g StPO in der Entwurfsfassung (StPO-E) regelt die Erhebung von Verkehrsdaten bei
+Telekommunikationsdiensten. In § 100g Absatz 7 StPO-E des Gesetzentwurfs ist die Einführung einer Sicherungsanordnung
+vorgesehen, die den Strafverfolgungsbehörden ermöglicht, einen Telekommunikationsdienst zu verpflichten, Daten
+vorläufig zu sichern. Dies ist unter den im Tatbestand festgelegten Voraussetzungen bereits dann möglich, wenn die 
+Voraussetzungen der Erhebung noch nicht vorliegen. 
+Neu eingefügt wird § 100g Absatz 8 StPO-E. Dieser sieht in Satz 1 vor, dass Verkehrsdaten, die zuvor mit einer 
+Sicherungsanordnung gesichert worden sind, nicht erhoben werden dürfen, wenn sich die Erhebung gegen eine 
+in § 53 Absatz 1 Satz 1 Nummer 1 bis 5 StPO genannte Person richtet und die Erhebung voraussichtlich
+Erkenntnisse erbringen würde, über die diese das Zeugnis verweigern dürfte. Eingeführt wird damit ein absolutes
+Erhebungsverbot für sogenannte Berufsgeheimnisträger. 
+Absatz 8 orientiert sich am bislang geltenden § 100g Absatz 4 StPO, der ein solches absolutes Erhebungsverbot 
+für die Pflicht zur Vorratsdatenspeicherung von Verkehrs- und Standortdaten vorsah. Das Erhebungsverbot wird 
+in Bezug auf Berufsgeheimnisträger für das neue Instrument der Sicherungsanordnung eingeführt, da die
+Sicherungsanordnung im konkreten Einzelfall dazu führt, dass Daten bereits unterhalb der Schwelle der Erhebung
+gesichert werden und die Strafverfolgungsbehörden hierauf später gegebenenfalls – sofern im Einzelfall die
+Voraussetzungen der Erhebung vorliegen – auch zugreifen können. Damit kann für konkrete Strafverfahren die Löschung 
+von Daten verhindert und so die effektiv noch zur Verfügung stehenden Datenmengen vergrößert werden.
+Insoweit besteht eine strukturelle Parallele zur früheren Vorratsdatenspeicherung, wenngleich die
+Sicherungsanordnung eines Anlasses und eines persönlichen oder räumlichen Bezugs zu der Straftat bedarf. 
+Ebenfalls an den bisherigen § 100g Absatz 4 StPO angelehnt sind die weiteren Bestimmungen in Absatz 8: Satz 2 
+trifft ein Verwendungsverbot für Erkenntnisse, die entgegen Satz 1 erlangt worden sind. Satz 3 ordnet für solche 
+Daten die Löschung an. Satz 4 bestimmt, dass der Umstand der Erlangung und Löschung aktenkundig zu machen 
+sind. Satz 5 ordnet die entsprechende Geltung der Sätze 1 bis 4 an, wenn durch eine Ermittlungsmaßnahme, die 
+sich nicht gegen eine in § 53 Absatz 1 Satz 1 Nummer 1 bis 5 StPO genannte Person richtet, von dieser Person 
+Erkenntnisse erlangt werden, über die sie das Zeugnis verweigern dürfte. Dies sind Fälle, in denen ein
+Berufsgeheimnisträger nicht selbst Adressat der Maßnahme ist, er aber an Kommunikation eines anderen teilnimmt, gegen 
+den sich die Maßnahme richtet. Dies umfasst etwa die Verkehrsdaten zu einem Telefongespräch des Betroffenen 
+mit seinem Verteidiger oder einem Journalisten. Satz 6 schließlich ordnet die entsprechende Geltung von § 160a 
+Absatz 3 StPO an, wonach auch bei Berufsgeheimnisträgern mitwirkende Personen zur Verweigerung des
+Zeugnisses berechtigt sind (§ 53a StPO). Angeordnet wird ferner die entsprechende Geltung von § 160a Absatz 4 StPO, 
+der das Erhebungs- und Verwendungsverbot der Sätze 1 bis 5 entfallen lässt, sofern bestimmte Tatsachen den 
+Verdacht begründen, dass die zeugnisverweigerungsberechtigte Person an der Tat oder an einer Datenhehlerei, 
+Begünstigung, Strafvereitelung oder Hehlerei beteiligt ist (sogenannte Verstrickungsfälle). 
+Zu Nummer 5 (Änderung des § 101b StPO-E) 
+§ 101b StPO regelt die Anforderungen an die statistische Erfassung von Maßnahmen nach den §§ 100a ff. StPO 
+– also auch nach § 100g StPO und § 100k StPO – und die darauf aufbauenden Berichtspflichten der Länder und 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+des Generalbundesanwalts. Die in Artikel 1 Nummer 5 des Gesetzentwurfs vorgesehenen Änderungen des § 101b 
+StPO sind Folge der vorgesehenen Änderungen bei den Maßnahmen nach § 100g StPO und § 100k StPO. 
+Mit den nun vorgeschlagenen weiteren Änderungen sollen die Berichtspflichten darüber hinaus insgesamt auf die 
+wesentlichen Erhebungsmerkmale fokussiert werden. Die unter Einbeziehung der Justizverwaltungen der Länder 
+im laufenden Gesetzgebungsverfahren abgeschlossene Überprüfung der in § 101b StPO geregelten
+Berichtspflichten hat ergeben, dass einzelne Erhebungsmerkmale tatsächlich wenig Mehrwert für die öffentliche
+Diskussion über Art und Ausmaß der von § 101b StPO erfassten Maßnahmen sowie deren demokratische Kontrolle und 
+Überprüfung haben, aber gleichzeitig erhebliche personelle Ressourcen in den Justizverwaltungen und in den 
+ohnehin schon hochbelasteten Staatsanwaltschaften binden. Diese vorgeschlagenen Änderungen entlasten die
+Justizverwaltungen und Staatsanwaltschaften und reduzieren damit die weiteren Kosten, die ihnen bei ihrer dem 
+justiziellen Kernbereich zuzurechnenden Tätigkeit entstehen. Die vorgeschlagenen Änderungen setzen auch
+Beschluss II.4 der 96. Konferenz der Justizministerinnen und Justizminister von Juni 2025 um. 
+Zu Buchstabe a 
+Es handelt sich um eine redaktionelle Änderung, die bereits im Gesetzentwurf der Bundesregierung in Artikel 1 
+Nummer 5 vorgesehen ist. Die Angabe der Absatzbezeichnungen von § 100k StPO ist an dieser Stelle entbehrlich. 
+Die genaue Bezeichnung der in den Übersichten anzugebenden Maßnahmen erfolgt in Absatz 6. 
+Zu Buchstabe b 
+Buchstabe b in der neuen Fassung sieht vor, dass zukünftig nicht mehr zwischen Erst- und
+Verlängerungsanordnungen in den Übersichten über Maßnahmen nach § 100a StPO unterschieden wird. Hintergrund der Änderung 
+ist, dass die bisherige Unterscheidung zwischen Erst- und Verlängerungsanordnung bei der Maßnahme der
+Telekommunikationsüberwachung keine hinreichenden Rückschlüsse über den Umfang der Überwachung erlaubt. 
+Denn die Statistik lässt nicht erkennen, mit welchen Fristen die jeweilige Überwachungsmaßnahmen angeordnet 
+wurden. Weder spricht das Vorliegen von verhältnismäßig vielen Verlängerungsanordnungen für regelmäßig
+länger andauernde Überwachungszeiträume, noch umgekehrt das Vorliegen weniger Verlängerungsanordnungen für 
+kürzere Überwachungszeiträume. So kommt es in der Praxis auch vor, dass zunächst Beschlüsse mit kurzen
+Wochenfristen erlassen werden und eine Verlängerungsanordnung dann ergeht, wenn sich im Rahmen des zunächst 
+angeordneten kurzen Zeitraums Ermittlungsansätze ergeben. Wenn die Frist in der Erstanordnung indes bereits 
+länger ist, kann das Bedürfnis nach einer Verlängerungsanordnung entfallen. Zudem gibt es mittlerweile viele 
+Fälle, in denen Beschuldigte über eine Mehrzahl an Mobiltelefonen beziehungsweise SIM-Karten verfügen, was 
+oft zu vielen Erstanordnungen führt, aber nicht notwendigerweise auch zu Verlängerungsanordnungen.  
+Maßgeblich soll nach Buchstabe b zukünftig die Zählung der Erstanordnungen sein, da diese die überwachten 
+Anschlüsse und die Betroffenen bestimmen. 
+Bisher ist die Dauer der Anordnung beziehungsweise der Überwachung bei der
+Telekommunikationsüberwachung – anders als in § 101b Absatz 4 StPO bei der Wohnraumüberwachung – nicht als Erhebungsmerkmal
+vorgesehen. Dabei soll es auch bleiben. Bei der Wohnraumüberwachung handelt es sich jährlich bundesweit um 
+wenige Fälle. Die Erfassung dieses zusätzlichen Merkmals auch bei der Telekommunikationsüberwachung würde 
+angesichts Anzahl der jährlichen Maßnahmen jedoch zu einem unverhältnismäßigen Mehraufwand der
+Justizverwaltungen und der Staatsanwaltschaften führen. 
+Zu Buchstabe c 
+Buchstabe c in der neuen Fassung sieht für die Wohnraumüberwachung nunmehr vor, dass das
+Erhebungsmerkmal der Kosten der Maßnahmen nach § 101b Absatz 4 Nummer 12 StPO in der geltenden Fassung gestrichen 
+wird. Die Ermittlung der Kosten der Maßnahmen führt zu einem erheblichen und mit Rücksicht auf die
+beschränkte Aussagekraft dieses Erhebungsmerkmals zu einem unverhältnismäßigen zusätzlichen Arbeitsaufwand, 
+insbesondere mit Blick auf die auf die Maßnahme entfallenen Personal- und Sachkosten. Dies liegt daran, dass 
+Personal- und Sachkosten der Polizei bei einer Wohnraumüberwachung unter die laufenden Kosten fallen. Häufig 
+wird daher als Ergebnis nur mitgeteilt, dass die Kosten „nicht bezifferbar“ seien. Die Angabe der Kosten der 
+Maßnahme ist nicht geeignet, Transparenz zu gewährleisten, da sich für das Ausmaß der Überwachung hieraus 
+keine relevanten Aussagen herleiten lassen. Artikel 13 Absatz 6 des Grundgesetzes sieht zwar jährliche Berichte 
+der Bundesregierung an den Bundestag zu Maßnahmen nach § 100c StPO vor, eine Erhebung zu den Kosten der 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Maßnahmen ist aber nicht zwingend erforderlich, damit der Bundestag seine Kontrollfunktion verfassungsgemäß 
+ausüben kann. 
+Zu Buchstabe d 
+Buchstabe d sieht – wie bereits Buchstabe b des Gesetzentwurfs – eine Neufassung des § 101b Absatz 5 StPO 
+vor. Nunmehr werden vier Änderungen vorgenommen. 
+Wie auch nach dem Gesetzentwurf der Bundesregierung werden in § 101b Absatz 5 StPO-E fortan § 100g
+Absatz 1 bis 4 und 7 StPO-E einzeln aufgezählt. Damit geht einher, dass die Abfrage von Verkehrsdaten bei
+Straftaten von erheblicher Bedeutung (§ 100g Absatz 1 StPO-E), bei mittels Telekommunikation begangenen Straftaten 
+(§ 100g Absatz 2 StPO-E), von Standortdaten (§ 100g Absatz 3 StPO-E) und von Funkzellenabfragen (§ 100g 
+Absatz 4 StPO-E) getrennt erfasst werden. Dies gleicht die Gliederung der Angaben an jene zu § 100k StPO an, 
+denn dort sind Maßnahmen nach Absatz 1 (Straftaten von erheblicher Bedeutung) und Absatz 2 (mittels eines 
+Telemedien- beziehungsweise digitalen Dienstes begangene Straftaten) bereits nach geltendem Recht getrennt 
+darzustellen. Außerdem wird auch die Anordnung einer Sicherungsanordnung statistikpflichtig (§100g Absatz 7 
+StPO-E). Damit wird auch ohne Benachrichtigung von Betroffenen von Sicherungsanordnungen Transparenz 
+über diese Maßnahmen geschaffen (vergleiche die Begründung im Gesetzentwurf zu § 101a Absatz 4 Satz 1 
+StPO-E, Drucksache 21/6581, Seite 49). 
+Neu gegenüber dem Gesetzentwurf ist, dass – wie auch bei § 101b Absatz 2 StPO, siehe die Begründung zu 
+Buchstabe b – die bisherige Unterscheidung zwischen Erst- und Verlängerungsanordnungen abgeschafft wird. 
+Sowohl Erst- und Verlängerungsanordnungen sind fortan also insgesamt als Anordnungen zu zählen. Aus der 
+bisherigen Unterscheidung lassen sich wie auch bei der Telekommunikationsüberwachung keine weitergehenden 
+Aussagen über das tatsächliche Ausmaß der Maßnahme treffen. In der Praxis kommt es zudem vor, dass zwischen 
+Erst- und Verlängerungsanordnung nicht differenziert wird und Verlängerungsanordnungen teilweise als
+Erstanordnung behandelt werden. Dies vor dem Hintergrund, dass die abgerufenen Daten Gegenstand des Eingriffs sind 
+und bei einer Verlängerungsanordnung andere, gegenüber dem Datenbestand, auf den sich die Erstanordnung 
+bezog, zeitlich nachgelagerte Datenbestände abgerufen werden. 
+Des Weiteren wird die nach dem abgefragten Zeitraum differenzierende Darstellung abgeschafft. Dem
+Erhebungsmerkmal des abgefragten Zeitraums kam im Hinblick auf die im geltenden § 176 Absatz 1 des
+Telekommunikationsgesetzes (TKG) vorgesehenen – europarechtswidrigen und tatsächlich aber nicht durchgesetzten
+sowie durch den Gesetzentwurf zur Streichung vorgesehenen – Pflicht zur Vorratsdatenspeicherung von
+Verkehrsdaten besondere Bedeutung zu. Die vorgesehene Darstellung hatte das Ziel, eine Einschätzung zu ermöglichen, 
+in welchem Umfang die Strafverfolgungsbehörden mit Maßnahmen nach § 100g Absatz 2 StPO in der geltenden 
+Fassung auf diese vorsorglich gespeicherten Daten zugreifen. Das Bundesverwaltungsgericht hat am 14. August 
+2023 – Rechtssache 6 C 6.22 – nach einem von ihm angestrengten Vorlageverfahren (Europäischer Gerichtshof, 
+Urteil vom 20. September 2022 – C-793/19 und C-794/19, SpaceNet und andere) festgestellt, dass die deutschen 
+Regelungen zur Vorratsdatenspeicherung in den §§ 175 ff. TKG nicht mit europäischem Recht vereinbar sind. 
+Der Gesetzentwurf tilgt die unanwendbaren Regelungen und weitere hierauf bezogene Normen. Aus diesem 
+Grund kommt dem Erhebungsmerkmal keine Bedeutung mehr zu. Da Telekommunikationsdiensteanbieter
+künftig mit Ausnahme von IP-Adressen nicht zur vorsorglichen Datenspeicherung verpflichtet sind, werden die
+übrigen Verkehrsdaten nur so lange gespeichert, wie dies aus betrieblichen Gründen erforderlich ist. Die vorsorglich 
+gespeicherten IP-Adressen sind von der Erhebungsbefugnis des § 100g Absatz 1 StPO-E ausgenommen. 
+Zudem wird das Merkmal der teilweisen beziehungsweise vollständigen Ergebnislosigkeit der Abfrage
+abgeschafft. Die Erhebung zu diesem Merkmal führt in der Praxis zu einer hohen Mehrbelastung, der lediglich eine 
+sehr eingeschränkte Aussagekraft für die Frage des Umfangs der Maßnahme gegenübersteht. Eine sichere
+Beurteilung, ob die nach § 100g StPO-E abgefragten Daten vom verpflichteten Telekommunikationsdiensteanbieter 
+vollständig übermittelt wurden, kann nämlich nicht belastbar erfolgen. Die Verpflichteten beauskunften über die 
+gesicherte elektronische Schnittstelle im Sinne von § 174 Absatz 7 Satz 1 TKG ausschließlich Verkehrsdaten, 
+welche den Vorgaben aus den §§ 9, 12 des Gesetzes über den Datenschutz und den Schutz der Privatsphäre in der 
+Telekommunikation und bei digitalen Diensten zur Speicherung und Verarbeitung entsprechen und zum Zeitpunkt 
+der Beauskunftung vorliegen. Daraus kann jedoch nicht abgeleitet werden, ob für den abgefragten Zeitraum
+Verkehrsdaten vorlagen, die aber aufgrund kurzer Löschfristen zum Zeitpunkt der Beauskunftung nicht mehr
+vorhanden sind. Ebenso kann daraus nicht abgeleitet werden, ob Verkehrsdaten zum abgefragten Zeitraum erst verspätet 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+zur Verfügung stehen und daher noch nicht beauskunftet werden konnten. Aufgrund dessen ist es für einen Dritten 
+grundsätzlich nicht möglich, die Vollständigkeit der übermittelten Daten zu beurteilen. Daher müssen alle vom 
+Verpflichteten übermittelten Daten – sofern überhaupt irgendeine Übermittlung seitens des Verpflichteten erfolgt 
+– in der Kategorie „Teilweise ergebnislos“ erfasst werden. Letztlich wird daher nur noch unterschieden, ob
+überhaupt Daten vom Provider übermittelt wurden (dann: „teilweise ergebnislos“), keine Daten übermittelt wurden 
+(dann: „ergebnislos“) oder die Anfrage noch offen ist (dann: „noch offen“). 
+Zu Buchstabe e 
+Buchstabe e sieht neu gegenüber dem Gesetzentwurf der Bundesregierung auch für Maßnahmen nach § 100k 
+StPO-E vor, dass die Unterscheidung zwischen Erst- und Verlängerungsanordnung entfällt. Die Ausführungen zu 
+Buchstabe d geltend entsprechend. Sowohl Erst- als auch Verlängerungsanordnungen sind fortan also insgesamt 
+als Anordnungen zu zählen. Zudem wird auch hier das Merkmal der teilweisen beziehungsweise vollständigen 
+Ergebnislosigkeit der Abfrage abgeschafft. Die Ausführungen hierzu bei Buchstabe d gelten entsprechend. 
+Zu Nummer 6 (Änderung des § 160a Absatz 5 StPO-E) 
+Es handelt sich um eine redaktionelle Folgeänderung zur Einführung des absoluten Erhebungsschutzes nach 
+§ 100g Absatz 8 StPO-E für Berufsgeheimnisträger hinsichtlich Daten, die zuvor mit einer Sicherungsanordnung 
+gesichert worden sind. 
+Zu Artikel 2 (Änderung des § 12 des Einführungsgesetzes zur Strafprozessordnung) 
+Nach dem Gesetzentwurf der Bundesregierung ist vorgesehen, dass die nach § 101b StPO-E zu erstellenden
+Übersichten erstmals für das Jahr zu erstellen sind, das auf das Jahr des Inkrafttretens des Gesetzes folgt. Nunmehr 
+wird festgelegt, dass die Übersichten nach § 101b Absatz 2, 4, 5 und 6 in der ab dem Datum des Inkrafttretens 
+nach Artikel 13 geltenden Fassung erstmals für den Berichtszeitraum ab diesem Tage bis zum 31. Dezember 2027 
+zu erstellen sind. Für die vorangehenden Berichtsjahre und für den Zeitraum vom 1. Januar 2027 bis zum Tag vor 
+dem Inkrafttreten nach Artikel 13 ist § 101b Absatz 2, 4, 5 und 6 StPO in der bis zu diesem Tage geltenden 
+Fassung anzuwenden. Für das Jahr 2027 sind daher zwei Berichte zu fertigen. 
+Zu Artikel 4 (Änderung des Justizvergütungs- und -entschädigungsgesetzes) 
+Zu Nummer 2 (Änderung der Anlage 3 Absatz 2 der Allgemeinen Vorbemerkung) 
+Es handelt sich um eine notwendige redaktionelle Folgeänderung aufgrund einer Umstrukturierung der
+Zollverwaltung durch das Gesetz für mehr Gerechtigkeit durch die Stärkung der Zollverwaltung und die Bekämpfung 
+der Finanzkriminalität (Drucksache 21/8282). 
+Zu Artikel 6 (Änderung des Telekommunikationsgesetzes) 
+Zu Nummer 2 
+Zu § 175 Absatz 3 Nummer 2 TKG-E 
+Die Änderung betrifft § 175 TKG in der Entwurfsfassung (TKG-E), der erstmals die Befugnis zur Verarbeitung 
+von Verkehrsdaten zur Auskunftserteilung an Strafverfolgungs- und Sicherheitsbehörden ausdrücklich regelt. Mit 
+der Ersetzung wird bezweckt, die Rechtgüter, zu deren Schutz eine Übermittlung von Verkehrsdaten an die
+Gefahrenabwehrbehörden der Länder in Betracht kommt, konkreter zu benennen. § 175 Absatz 3 Nummer 2
+Buchstaben b bis h. TKG-E erfassen dabei die „konkretisierte Gefahr“, die den Vorgaben des
+Bundesverfassungsgerichts entsprechend beschrieben wird (Urteil vom 20. April 2016 – 1 BvR 966/09 und 1 BvR 1140/09 –,
+Randnummer 112). 
+Zu § 175 Absatz 3 Nummer 5 TKG-E 
+Es handelt sich um eine notwendige redaktionelle Folgeänderung zur Änderung der Kurzbezeichnung des
+Zollfahndungsdienstgesetzes in Zollkriminalitätsbekämpfungsgesetz durch Artikel 2 des Gesetzes für mehr
+Gerechtigkeit durch die Stärkung der Zollverwaltung und die Bekämpfung der Finanzkriminalität (Drucksache 21/8282). 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Zu § 175 Absatz 3 Nummer 6 TKG-E 
+Es handelt sich um eine notwendige Folgeänderung zur Neufassung des Bundesverfassungsschutzgesetzes durch 
+Artikel 1 des Gesetzes zur Reform des Nachrichtendienstrechts (Drucksache 21/7868). 
+Zu § 175 Absatz 3 Nummer 7 TKG-E 
+Es handelt sich um eine notwendige Folgeänderung zur Neufassung des Bundesverfassungsschutzgesetzes durch 
+Artikel 1 des Gesetzes zur Reform des Nachrichtendienstrechts (Drucksache 21/7868). 
+Zu § 175 Absatz 3 Nummer 9 TKG-E 
+Es handelt sich um eine notwendige Folgeänderung zur Neufassung des BND-Gesetzes durch Artikel 2 des
+Gesetzes zur Reform des Nachrichtendienstrechts (Drucksache 21/7868). 
+Zu § 176 Absatz 1 TKG-E 
+Die Änderung betrifft § 176 TKG-E, der eine Befugnis für Telekommunikationsanbieter zur Verarbeitung von 
+Verkehrsdaten zur Erfüllung von Sicherungsanordnungen einführt. 
+Die Einfügung von Nummer 4 reagiert auf die Einführung des Instruments der Sicherungsanordnung für die
+Generalzolldirektion in § 10a und § 77 Absatz 3 des Zollkriminalitätsbekämpfungsgesetzes (Drucksache 21/8282). 
+Mit der Ergänzung der Nummer 5 werden die Telekommunikationsdienste befugt, solche Daten auch zur
+Erfüllung einer Sicherungsanordnung der Gefahrenabwehrbehörden der Länder zu verarbeiten. § 176 Absatz 1 Satz 1 
+Nummer 4 Buchstaben b bis h TKG-E erfassen dabei die „konkretisierte Gefahr“, die den Vorgaben des
+Bundesverfassungsgerichts entsprechend beschrieben wird (Urteil vom 20. April 2016 – 1 BvR 966/09 und 1 BvR 
+1140/09 –, Randnummer 112). 
+Die neuen Nummern 6 und 7 berücksichtigen, dass durch das am 31. Dezember 2026 in Kraft tretende Gesetz zur 
+Reform des Nachrichtendienstrechts (Drucksache 21/7868) im Bundesverfassungsschutzgesetz und BND-Gesetz 
+ebenfalls Befugnisse zur Sicherungsanordnung aufgenommen werden. 
+Zu § 176 Absatz 2 Nummer 3 TKG-E 
+Die bisher enthaltene Angabe „soweit diese die Übermittlung unter Berufung auf eine gesetzliche Bestimmung 
+verlangt“ ist entbehrlich und wird daher gestrichen. Das Erfordernis der Angabe einer Rechtsgrundlage ergibt sich 
+bereits aus § 176 Absatz 1 Satz 2 Halbsatz 2 TKG-E in Verbindung mit § 175 Absatz 2 Satz 1 TKG-E; § 176 
+Absatz 2 TKG-E regelt hingegen die Art und Weise der Speicherung. 
+Zu § 177 Absatz 1 Satz 1 TKG-E 
+In Absatz 1 wird klargestellt, dass lediglich zwei Gruppen von Erbringern von Internetzugangsdiensten
+(vergleiche § 3 Nummer 23 TKG) von der Pflicht zur Speicherung und Befugnis zur Verwendung von Verkehrsdaten zur 
+Identifizierung von Anschlussinhabern erfasst sind: 
+Erfasst sind zum einen Anbieter, die Daten nach § 172 Absatz 1 TKG selbst oder durch einen Dritten (zum
+Beispiel einen Vordienstleister) für ein Auskunftsersuchen zu erheben und zu speichern haben. Dies sind jene, die 
+Internetzugangsdienste erbringen und dabei Rufnummern oder andere Anschlusskennungen vergeben oder
+Telekommunikationsanschlüsse für von anderen vergebene Rufnummern oder andere Anschlusskennungen
+bereitstellen. Anschlusskennung ist gemäß § 3 Nummer 3 TKG eine Rufnummer oder andere eindeutige und einmalige 
+Zeichenfolge, die einem bestimmten Anschlussinhaber dauerhaft zugewiesen ist und die Telekommunikation über 
+den jeweiligen Anschluss eindeutig und gleichbleibend kennzeichnet. 
+Zum anderen sind von der Speicherpflicht jene erfasst, die zwar der Pflicht nach § 172 Absatz 1 TKG nicht
+unterliegen, die aber selbst oder durch einen Dritten gleichwohl Bestandsdaten erheben und speichern. 
+Nur bei diesen beiden Gruppen von Internetzugangsdiensten kann ein Ersuchen um Auskunft über Bestandsdaten 
+erfolgreich sein. Nicht erfasst von der Speicherpflicht sind daher Dienste, die zwar einen Internetzugangsdienst 
+erbringen und gegebenenfalls eine öffentliche IP-Adresse zuweisen, dabei aber keine Bestandsdaten nach § 172 
+Absatz 1 TKG zu erheben und zu speichern haben und dies auch nicht ohne entsprechende Verpflichtung tun. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Damit sind solche Angebote von der Speicherpflicht ausgenommen, bei denen keine feste Anschlusskennung 
+vergeben wird, sodass keine Verpflichtung nach § 172 Absatz 1 TKG besteht, und auch sonst keine Bestandsdaten 
+gespeichert werden, der Internetzugang also ohne Anmeldung oder Registrierung erfolgt, sodass keine
+endnutzerbzw. anschlussinhaberbezogenen Daten erhoben und gespeichert werden. Dies ist regelmäßig bei den Angeboten 
+der Freifunkvereine, von Hotelnetzwerken und bei vergleichbaren Landes- oder kommunalen Diensten der Fall 
+(vergleiche auch die Begründung des Gesetzentwurfs, Drucksache 21/6581, Seite 56). 
+Zudem wird in Absatz 1 klargestellt, dass lediglich solche Erbringer von Internetzugangsdiensten von der Pflicht 
+zur Speicherung und Befugnis zur Verwendung von Verkehrsdaten zur Identifizierung von Anschlussinhabern 
+erfasst sind, die eine öffentliche IP-Adresse an einen Anschlussinhaber zuweisen. Nicht erfasst sind daher Dienste, 
+die zwar einen Internetzugangsdienst erbringen, dabei aber lediglich eine netzwerkinterne IP-Adresse zuweisen. 
+Ein solcher Dienst vermittelt den Internetzugang unter Inanspruchnahme eines anderen
+Internetzugangsdiensteanbieters, der wiederum nach § 177 Absatz 1 TKG-E verpflichtet ist. 
+Zu § 177 Absatz 3 TKG-E 
+§ 177 Absatz 3 TKG-E regelt bislang Vorgaben zum Umgang mit Daten, die aufgrund des § 177 Absatz 1 TKG-
+E, also durch die Anbieter von Internetzugangsdiensten, gespeichert werden. Die Vorgaben gelten jedoch auch in 
+den Fällen des Absatzes 2 Nummer 1, wenn also ein Anbieter nicht alle zu speichernden Daten selbst erzeugt oder 
+verarbeitet. Dies wird durch die Erweiterung des Verweises in § 177 Absatz 3 TKG-E klargestellt. 
+Zu § 177 Absatz 3 Nummer 2 TKG-E 
+Das Erfordernis der Speicherung durch eine abgesicherte und zuverlässige Datenverarbeitungseinrichtung
+berücksichtigt die Vorgabe des Europäischen Gerichtshofs aus seinem Urteil vom 30. April 2024 (Rechtssache 
+C‑470/21, Quadrature du Net II – Hadopi, Randnummer 87). Die sprachliche Anpassung dient der Angleichung 
+an die entsprechende Formulierung in § 176 Absatz 2 Nummer 2 TKG-E. 
+Zu Nummer 3 Buchstabe a Doppelbuchstabe cc (Änderung des § 228 Absatz 2 Nummer 56 bis 60 TKG-E) 
+Die Änderung von § 228 Absatz 2 Nummer 56 bis 60 TKG wird neu gefasst. Gegenüber dem Gesetzentwurf der 
+Bundesregierung ist folgende Änderung angezeigt: § 228 Absatz 2 Nummer 58 TKG-E der Entwurfsfassung der 
+Bundesregierung bewehrt die Sicherstellungspflicht nach § 176 Absatz 2 Nummer 1 TKG-E und § 177 Absatz 3 
+Nummer 1 TKG-E, dass Daten geschützt werden. Der dort ebenfalls eingestellte § 177 Absatz 2 Nummer 1 TKG-
+E regelt jedoch eine Sicherstellungspflicht hinsichtlich der Speicherung von Daten. Eine Bewehrung des § 177 
+Absatz 2 Nummer 1 TKG-E kann daher nicht in der Nummer 58 erfolgen und wird in den neuen § 228 Absatz 2 
+Nummer 60b TKG-E eingestellt. 
+Zu Nummer 4 (Änderung des § 230 Absatz 17 TKG-E) 
+Es handelt sich um eine redaktionelle Ergänzung. 
+Zu Artikel 7 (Änderung der Telekommunikations-Überwachungsverordnung) 
+Zu Nummer 1 (Änderung des § 2 Nummer 1, 3 und 15 der Telekommunikations-
+Überwachungsverordnung) 
+Es handelt sich um Folgeänderungen, die durch die Umbenennung des Zollfahndungsdienstgesetz in
+Zollkriminalitätsbekämpfungsgesetz durch Artikel 2 des Gesetzes für mehr Gerechtigkeit durch die Stärkung der
+Zollverwaltung und die Bekämpfung der Finanzkriminalität (Drucksache 21/8282) notwendig geworden sind. 
+Zu Artikel 8 (Änderung des § 13a des Telekommunikation-Digitale-Dienste-Datenschutz-Gesetzes) 
+Der Gesetzentwurf sieht vor, dem geltenden § 13a des Telekommunikation-Digitale-Dienste-Datenschutz-
+Gesetzes (TDDDG) einen neuen Absatz 2 anzufügen. Weitere Änderungen an § 13a TDDDG waren nicht intendiert. 
+Der Artikel 8 wird neu gefasst: Die dabei vorgenommenen sprachlichen Anpassungen beseitigen Abweichungen 
+des Gesetzentwurfs der Bundesregierung vom Bestandsrecht und stellen eine einheitliche Zitierweise der
+Verordnung (EU) 2023/1543 sicher. Ferner wird die Angabe in der Inhaltsübersicht an die Überschrift der Vorschrift 
+angepasst. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Berlin, den 16. Dezember 2026 
+Christian Moser 
+Berichterstatter 
+Fabian Jacobi 
+Berichterstatter 
+Carmen Wegge 
+Berichterstatterin 
+Helge Limburg 
+Berichterstatter 
+Luke Hoß 
+Berichterstatter 
+ 
+ 
+ 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
