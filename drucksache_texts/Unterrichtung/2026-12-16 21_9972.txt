@@ -1,0 +1,535 @@
+Deutscher Bundestag Drucksache 21/9972 
+21. Wahlperiode 17.12.2026
+Unterrichtung 
+durch die Bundesregierung 
+Bericht zur Evaluation des Gesetzes zum autonomen Fahren 
+Inhaltsverzeichnis 
+Seite 
+A. Einleitung ........................................................................................... 2 
+I. Gegenstand der Evaluierung ............................................................... 2 
+II. Methode und Konzeption der Evaluierung.......................................... 2 
+B. Analyse und Bewertung der zu evaluierenden Regelungen/
+Auswertung ........................................................................................ 3 
+I. Erprobungsgenehmigung .................................................................... 3 
+1. Zielsetzung und Gegenstand der Regelungen ..................................... 3 
+2. Ergebnisse und Bewertung .................................................................. 4 
+3. Schlussfolgerung ................................................................................. 4 
+II. Regelgenehmigung .............................................................................. 5 
+1. Zielsetzung und Gegenstand der Regelungen ..................................... 5 
+2. Ergebnisse und Bewertung .................................................................. 6 
+3. Schlussfolgerung ................................................................................. 8 
+III. Datenschutz & Datenzugang ............................................................... 8 
+1. Zielsetzung und Gegenstand der Regelungen ..................................... 8 
+2. Ergebnisse und Bewertung .................................................................. 9 
+3. Schlussfolgerung ................................................................................. 9 
+IV. Sonstiges ............................................................................................. 9 
+1. Anpassungsbedarf weiterer nationaler Vorschriften ............................ 9 
+2. Europäisches Recht und UNECE ........................................................ 10 
+C. Gesamtergebnis ................................................................................. 10 
+Zugeleitet mit Schreiben des Bundesministeriums für Verkehr vom 14. Dezember 2026 gemäß § 1l des
+Straßenverkehrsgesetzes. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+A.  Einleitung 
+Am 28. Juli 2021 ist das Gesetz zur Änderung des Straßenverkehrsgesetzes und des Pflichtversicherungsgesetzes 
+– Gesetz zum autonomen Fahren1 (Gesetz zum autonomen Fahren) in Kraft getreten. Die anhaltend hohe
+Innovationsdynamik im Bereich des automatisierten, autonomen und vernetzten Fahrens hat bereits vor fünf Jahren die 
+Notwendigkeit eines nationalen Rechtsrahmens aufgezeigt, der über die bloße Erprobung hinaus den geregelten 
+Einsatz autonomer Fahrzeuge im öffentlichen Straßenverkehr ermöglicht. Aufbauend auf den früheren
+gesetzlichen Grundlagen sollte damit ein Übergangsregime geschaffen werden, das klare technische und organisatorische 
+Anforderungen definiert, den Regelbetrieb autonomer Systeme in festgelegten Betriebsbereichen zulässt und
+zugleich die fehlende europäische Harmonisierung überbrückt. 
+Darauffolgend trat die das Gesetz konkretisierende Verordnung zur Genehmigung und zum Betrieb von
+Kraftfahrzeugen mit autonomer Fahrfunktion in festgelegten Betriebsbereichen (Autonome-Fahrzeuge-
+Genehmigungs-und-Betriebs-Verordnung – AFGBV)2 am 1. Juli 2022 in Kraft. Aufbauend auf dem Gesetz zum autonomen 
+Fahren von 2021 sollte die ergänzende Verordnung die notwendigen Verfahrensregelungen für
+Betriebserlaubnisse, Genehmigungen von Betriebsbereichen und die Zulassung autonomer Fahrzeuge bereitstellen, um den 
+Übergang vom Erprobungs- zum Regelbetrieb rechtssicher zu gestalten. Die AFGBV regelt dabei die
+Anforderungen an Hersteller, Halter, technische Aufsicht, Behörden, Fahrfunktionen sowie die Datenspeicherung.
+Darüber hinaus legt sie die Voraussetzungen für die Erteilung von Betriebserlaubnissen, die Festlegung von
+Betriebsbereichen durch die zuständigen Behörden sowie die Erprobung autonomer Fahrzeuge fest.  
+Seitdem ist sowohl der Erprobungsbetrieb als auch der Regelbetrieb autonomer Fahrzeuge im öffentlichen
+Straßenraum in Deutschland zulässig. Deutschland ist damit weltweit das erste Land, das einen rechtlich abgesicherten 
+Rahmen für den kommerziellen Regelbetrieb autonomer Fahrzeuge geschaffen hat, und nahm damit im
+internationalen Vergleich weiterhin eine Vorreiterrolle ein.  
+Gemäß § 1l StVG soll nach Ablauf des Jahres 2023 das Gesetz zum autonomen Fahren insbesondere im Hinblick 
+auf die Auswirkungen auf die Entwicklung des autonomen Fahrens, die Vereinbarkeit mit
+Datenschutzvorschriften sowie die aufgrund von Erprobungsgenehmigungen im Sinne des § 1i Absatz 2 gewonnenen Erkenntnisse auf 
+wissenschaftlicher Grundlage in nicht personenbezogener Form evaluiert werden. Die Ergebnisse dieser
+Evaluation sind dem Deutschen Bundestag vorzulegen. 
+I.  Gegenstand der Evaluierung 
+Gegenstand der Evaluierung ist das Gesetz zum autonomen Fahren in Verbindung mit der dieses
+konkretisierenden AFGBV.  
+Es wird geprüft, welchen Einfluss diese Vorschriften auf die Entwicklung des autonomen Fahrens hatten, wobei 
+die insbesondere aus den Erprobungsgenehmigungen gewonnenen Erkenntnisse Berücksichtigung finden. Es wird 
+explizit gemäß dem Auftrag aus § 1l StVG nur der Bereich des autonomen Fahrens berücksichtigt. Die
+Entwicklung des automatisierten Fahrens ist nicht Gegenstand der durchgeführten Evaluation.3 
+II.  Methode und Konzeption der Evaluierung 
+Als Datengrundlage für die Evaluierung des Vorhabens dienen die Genehmigungszahlen des Kraftfahrt-
+Bundesamts (KBA). Für die Evaluierung wurde ein Betrachtungszeitraum seit dem Inkrafttreten der AFGBV am 1. Juli 
+2022 bis zum 5. Oktober 2026 gewählt. Im maßgeblichen Betrachtungszeitraum hat das KBA insgesamt 104
+Erprobungsgenehmigungen für autonome Fahrzeuge erteilt. Es erfolgte bisher keine Regelbetriebsgenehmigung.  
+Aufgrund des bislang fehlenden Regelbetriebs autonomer Kraftfahrzeuge kann die Evaluation daher nicht auf 
+Erfahrungen aus einem flächendeckenden Einsatz gestützt werden. Der vorliegende Evaluierungsbericht stützt 
+sich daher auf Erkenntnisse aus Erprobungsbetrieben, Pilotprojekten, Wissenschaft sowie Stakeholder-
+Einschätzungen. 
+Als wissenschaftliche Grundlage dient eine im Auftrag von der Bundesanstalt für Straßen- und Verkehrswesen 
+(BASt) durchgeführte Bestands- und Erfahrungsanalyse, die sich mangels Regelbetriebs auf die Erfahrungen aus 
+dem Erprobungsbetrieb stützt. Dabei wurden der aktuelle Entwicklungsstand autonomer Mobilität sowie
+praktische Erfahrungen aus Genehmigungs- und Entwicklungsprozessen untersucht. Auf Basis von Recherchen, 
+ 
+1 BGBl. I 2021, S. 3108. 
+2 BGBl. I 2022, S. 986. 
+3  Vergleiche Bericht über die Ergebnisse der Evaluation der Regelungen zum automatisierten Fahren, Bundestagsdrucksache 19/28800 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Deutscher Bundestag – 21. Wahlperiode – 3 –  Drucksache 21/[…] 
+Gesprächen und Befragungen wurde versucht, fördernde und hemmende Faktoren zu identifizieren, um die
+Rahmenbedingungen für den Hochlauf autonomer Mobilität in Deutschland zu bewerten. 
+B.  Analyse und Bewertung der zu evaluierenden Regelungen/ Auswertung 
+I.  Erprobungsgenehmigung  
+1.  Zielsetzung und Gegenstand der Regelungen 
+Mit § 1i StVG und der hierzu konkretisierenden Vorschrift des § 16 AFGBV hat der Gesetzgeber erstmals ein 
+bundesweit einheitliches Genehmigungsverfahren für die Erprobung von Kraftfahrzeugen mit autonomen
+Fahrfunktionen geschaffen. Ziel der Regelung ist es, die bisherigen, auf allgemeinen straßenverkehrsrechtlichen
+Vorschriften beruhenden Einzelfallgenehmigungen durch die Landesbehörden abzulösen und stattdessen ein speziell 
+auf autonome Fahrzeuge zugeschnittenes Verfahren einzuführen, wobei das KBA als Genehmigungsbehörde
+festgelegt wurde. Dadurch sollten Rechtssicherheit, Transparenz und einheitliche Rahmenbedingungen für Hersteller, 
+Entwickler und weitere Beteiligte geschaffen sowie den besonderen Anforderungen dieser innovativen
+Technologien Rechnung getragen werden. 
+§ 1i StVG bildet dabei die gesetzliche Grundlage für die Erteilung von Erprobungsgenehmigungen durch das 
+KBA. § 16 AFGBV konkretisiert die materiellen und verfahrensrechtlichen Anforderungen an diese
+Genehmigungen. Die Regelung verfolgt dabei das Ziel, die Entwicklung und Erprobung automatisierter und autonomer 
+Fahrfunktionen im öffentlichen Straßenverkehr zu ermöglichen, ohne die Verkehrssicherheit zu beeinträchtigen. 
+Ein wesentlicher Regelungsgegenstand des § 16 AFGBV ist die Befristung von Erprobungsgenehmigungen auf 
+grundsätzlich bis zu vier Jahre mit der Möglichkeit einer Verlängerung um weitere zwei Jahre. Damit soll
+einerseits der Charakter der Erprobung als zeitlich begrenzte Versuchstätigkeit gewahrt und andererseits eine
+ausreichende Planungs- und Investitionssicherheit für Hersteller und Betreiber geschaffen werden. 
+Darüber hinaus legt § 16 AFGBV die Voraussetzungen für die Erteilung einer Erprobungsgenehmigung fest. 
+Hierzu gehören insbesondere erhöhte Anforderungen an die Technische Aufsicht und die Überwachung der
+Fahrzeuge. Die Technische Aufsicht vor Ort gemäß § 1i Absatz 1 Nummer 4 Buchstabe b StVG muss im Rahmen der 
+Erprobungsgenehmigung in der Lage sein, die autonome Fahrfunktion nicht nur zu deaktivieren, sondern das 
+Fahrzeug vor Ort zu übersteuern. Die Genehmigungsfähigkeit wird durch das KBA auf Grundlage der vorgelegten 
+Sicherheits- und Erprobungskonzepte geprüft. 
+Zudem sieht die Regelung eine systematische Datenerhebung während der Erprobung vor. Die gewonnenen
+Erkenntnisse dienen der Bewertung von Verkehrssicherheit und technischem Fortschritt sowie der
+Weiterentwicklung des regulatorischen Rahmens für automatisierte und autonome Fahrfunktionen. 
+Ergänzend enthält § 16 AFGBV Vorgaben zur behördlichen Kontrolle und Nachvollziehbarkeit der Erprobung. 
+Dazu zählen insbesondere Dokumentations- und Nachweispflichten sowie die Kennzeichnung der
+Erprobungsgenehmigung in der Zulassungsbescheinigung Teil I. 
+Im Zusammenhang mit der Erteilung von Erprobungsgenehmigungen nach § 16 AFGBV stellte sich früh die 
+Frage, ob und unter welchen Voraussetzungen eine Beförderung von Personen im Rahmen von
+Erprobungsvorhaben zulässig ist. Da die Erprobungsgenehmigung primär der technischen Erprobung von Fahrzeugen,
+Fahrzeugsystemen oder Fahrfunktionen dient und nicht der Entwicklung oder Erprobung kommerzieller Geschäftsmodelle, 
+ist eine regelmäßige Personenbeförderung daher vom Zweck der Erprobungsgenehmigung grundsätzlich nicht 
+umfasst, was auch eine wirtschaftliche Tätigkeit im Rahmen der Erprobung unterbindet. 
+Gleichwohl kann eine Personenbeförderung im Einzelfall zugelassen werden, sofern sie für die technische
+Entwicklung des Fahrzeugs oder der autonomen Fahrfunktion erforderlich ist. Hierfür ist im Rahmen des
+Entwicklungs- bzw. Erprobungskonzepts nachvollziehbar darzulegen, inwieweit die Beförderung von Fahrgästen für die 
+technische Erprobung notwendig ist. Zudem muss das Vorhandensein von Passagieren im Sicherheitskonzept
+angemessen berücksichtigt werden. Zur Konkretisierung hat das KBA früh entsprechende Vorgaben veröffentlicht4. 
+In der Verwaltungspraxis wird damit deutlich zwischen der technischen Erprobung autonomer Fahrfunktionen 
+und einem kommerziellen Personenbeförderungsangebot unterschieden. Die Möglichkeit einer
+Personenbeförderung wird lediglich als ausnahmsweise zulässiger Bestandteil der technischen Erprobung verstanden, soweit diese 
+für die Gewinnung entwicklungsrelevanter Erkenntnisse erforderlich ist. Dies verdeutlicht, dass der Gesetzgeber 
+ 
+4 Vergleiche unter https://www.kba.de/DE/Themen/Typgenehmigung/Autonomes_automatisiertes_Fahren/Erprobungsgenehmigung/er-
+probungsgenehmigung_node.html 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+und die Vollzugsbehörden die Erprobungsgenehmigung als Instrument zur Technologieentwicklung und nicht als 
+Vorstufe eines regulären wirtschaftlichen Betriebs verstehen. 
+Insgesamt schaffen somit § 1i StVG und § 16 AFGBV einen speziellen Rechtsrahmen für die Erprobung
+automatisierter und autonomer Fahrzeuge im öffentlichen Straßenverkehr. Die Regelungen sollten einerseits
+Innovationen und technologische Entwicklungen fördern, andererseits durch klare Genehmigungsvoraussetzungen,
+behördliche Kontrolle und Datenerhebung ein hohes Maß an Verkehrssicherheit gewährleisten. Ziel war es, eine zentrale 
+Grundlage für die Weiterentwicklung und spätere Markteinführung autonomer Fahrfunktionen in Deutschland zu 
+bilden. 
+2.  Ergebnisse und Bewertung 
+Für die Evaluierung wurde der Zeitraum vom 1. Juli2022 bis 5. Oktober 2026 betrachtet. In diesem Zeitraum hat 
+das KBA insgesamt 104 Erprobungsgenehmigungen für autonome Fahrzeuge erteilt. Die Zahl der
+Genehmigungen verdeutlicht das anhaltende Interesse von Herstellern und Entwicklern an der Erprobung autonomer
+Fahrfunktionen sowie die praktische Nutzung des geschaffenen Rechtsrahmens. 
+Die im Evaluierungszeitraum gewonnenen Erfahrungen deuten darauf hin, dass sich das Verfahren zur Erteilung 
+von Erprobungsgenehmigungen grundsätzlich bewährt hat. Die Zahl erteilter Erprobungsgenehmigungen sowie 
+die kontinuierliche Weiterentwicklung der Verwaltungspraxis zeigen, dass die gesetzlichen Regelungen in der 
+Praxis angewendet und von Herstellern aktiv genutzt werden können. 
+Hervorzuheben ist, dass im Zuge der Genehmigungspraxis verschiedene Auslegungs- und Anwendungsfragen 
+konkretisiert werden konnten. Ein Beispiel hierfür ist der Umgang mit der Personenbeförderung im Rahmen von 
+Erprobungsvorhaben. Die gesammelten Erfahrungen haben dazu beigetragen, Anforderungen an Entwicklungs- 
+und Sicherheitskonzepte weiter zu konkretisieren und einheitliche Bewertungsmaßstäbe zu entwickeln. Damit 
+erfüllt das Erprobungsverfahren seine gesetzgeberische Zielsetzung, Erkenntnisse für die sichere Einführung
+autonomer Fahrfunktionen zu gewinnen und gleichzeitig die Weiterentwicklung des regulatorischen Rahmens zu 
+unterstützen. 
+Auch wenn bislang aus der Erprobung heraus keine Regelgenehmigungen erteilt wurden und daher eine
+Bewertung des Regelbetriebs noch nicht möglich ist, kann festgestellt werden, dass durch die Erprobungsverfahren 
+wertvolle technische und organisatorische Erfahrungen gesammelt wurden. Diese bilden eine wichtige Grundlage 
+für die weitere Ausgestaltung des Rechtsrahmens und zukünftige Genehmigungsverfahren. 
+Gleichzeitig zeigt sich jedoch, dass die mit § 1i StVG und § 16 AFGBV verfolgte Zielsetzung, den Übergang vom 
+Erprobungs- in den kommerziellen Regelbetrieb zu ermöglichen, bislang nicht erreicht wurde. Auch vier Jahre 
+nach Inkrafttreten der Verordnung konnten in Deutschland noch keine regulären Betriebsangebote autonomer 
+Fahrzeuge etabliert werden. 
+Aus den vorliegenden Erkenntnissen lässt sich ableiten, dass die regulatorischen Voraussetzungen für den Betrieb 
+autonomer Fahrzeuge grundsätzlich vorhanden sind und die gesetzlichen Regelungen die Erprobung wirksam 
+ermöglichen. Die bislang ausbleibende Etablierung von Regelbetrieben deutet darauf hin, dass die wesentlichen 
+Hemmnisse derzeit weniger beim rechtlichen Rahmen als vielmehr bei technischen, wirtschaftlichen und
+organisatorischen Herausforderungen auf Seiten der Hersteller und Betreiber liegen. Insgesamt können § 1i StVG und 
+§ 16 AFGBV somit als notwendige und funktionierende Grundlage für die Erprobung autonomer Fahrzeuge
+bewertet werden. Die angestrebte Überführung in einen dauerhaften Regelbetrieb ließ sich mit ihnen allerdings
+bislang nicht realisieren. 
+3.  Schlussfolgerung 
+Insgesamt zeigen die Erfahrungen der vergangenen Jahre, dass sich das Instrument der Erprobungsgenehmigung 
+als funktionsfähige Grundlage für die technologische Entwicklung autonomer Fahrzeuge etabliert hat. Das
+Ausbleiben von Regelgenehmigungen deutet jedoch darauf hin, dass zwischen Technologieerprobung und
+Regelbetrieb eine weitere Entwicklungsstufe besteht, die bei einer Weiterentwicklung des regulatorischen Rahmens
+berücksichtigt werden sollte. 
+Das bisherige Recht unterstellt einen unmittelbaren Übergang von der Erprobung in den Regelbetrieb. Die
+praktische Entwicklung zeigt jedoch, dass zwischen beiden Zuständen eine bislang nicht normativ abgebildete Phase 
+liegt. Zwar bestehen zahlreiche Erprobungsprojekte, die technischen, organisatorischen und wirtschaftlichen
+Voraussetzungen für einen flächendeckenden Regelbetrieb stehen jedoch noch aus. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Deutscher Bundestag – 21. Wahlperiode – 5 –  Drucksache 21/[…] 
+Mit Hilfe der im Evaluierungszeitraum erteilten Erprobungsgenehmigungen konnten zwar Erfahrungen mit der 
+Entwicklung, Absicherung und dem Betrieb autonomer Fahrfunktionen gesammelt, technische Konzepte unter 
+realen Verkehrsbedingungen getestet und Erkenntnisse für die Weiterentwicklung von Fahrzeugen,
+Genehmigungsprozessen und der behördlichen Praxis gewonnen werden. Allerdings hat sich gleichzeitig gezeigt, dass der 
+Schritt von einzelnen Erprobungsfahrzeugen hin zu wirtschaftlich tragfähigen und skalierbaren Mobilitäts- oder 
+Logistikangeboten deutlich komplexer ist als ursprünglich angenommen. 
+Die wesentlichen Herausforderungen liegen dabei weniger in der technischen Erprobung einzelner Fahrzeuge als 
+vielmehr in der Wirtschaftlichkeit der Systeme, der Typgenehmigung serienfähiger Fahrzeuge, der Organisation 
+großflächiger Betriebsprozesse, der Ausgestaltung von Betriebsbereichen, sowie die Etablierung entsprechender 
+Geschäftsmodelle. Die vorliegenden Erkenntnisse legen nahe, dass die bisherige Zweiteilung in
+Erprobungsbetrieb und Regelbetrieb die tatsächlichen Entwicklungsschritte nur bedingt widerspiegelt. 
+Vor diesem Hintergrund scheint die Einführung eines Zwischenschritts zwischen Erprobung und Regelbetrieb 
+sinnvoll. Ein solcher könnte dazu dienen, autonome Fahrfunktionen bereits unter weitgehend realen
+Betriebsbedingungen und mit erweiterten Nutzungsmöglichkeiten zu validieren, ohne bereits sämtliche Anforderungen eines 
+Regelbetriebs erfüllen zu müssen. Auf diese Weise könnten zusätzlich gewonnene Erkenntnisse den
+Markthochlauf autonomer Fahrzeugsysteme fördern. Die bisherigen Erfahrungen deuten nämlich darauf hin, dass die Gruppe 
+potenzieller Anwender autonomer Fahrzeuge heterogen ist. Während ein Teil der Hersteller die bestehenden
+Erprobungsmöglichkeiten weiterhin für die technologische Weiterentwicklung der Fahrzeuge und Fahrfunktionen 
+nutzt, verfügen andere Akteure bereits über Systeme, die aus technischer Sicht weitgehend ausentwickelt sind und 
+deren weiterer Erkenntnisgewinn nicht mehr primär in der Fahrzeugentwicklung liegt. Für diese Akteure besteht 
+das zentrale Ziel vielmehr darin, den Übergang in den Regelbetrieb vorzubereiten, die Beförderung von
+Fahrgästen oder die Durchführung logistischer Dienstleistungen eingeschlossen. Erst hierdurch können belastbare
+Erkenntnisse zu Nachfrage, Betriebsabläufen, Wirtschaftlichkeit und Nutzerakzeptanz gewonnen werden. 
+Da die derzeitige Ausgestaltung der Erprobungsgenehmigung nach § 1i StVG und § 16 AFGBV bewusst auf die 
+technische Erprobung von Fahrzeugen und Fahrfunktionen ausgerichtet ist und nicht auf die Entwicklung oder 
+Validierung kommerzieller Betriebsmodelle, entsteht für bereits technisch weit entwickelte Systeme eine
+Regelungslücke zwischen der klassischen Erprobung und dem vollumfänglichen Regelbetrieb. Es erscheint daher
+prüfwürdig, ob zwischen dem Erprobungs- und dem Regelbetrieb die Möglichkeit einer zusätzlichen Phase geschaffen 
+werden sollte, ohne dabei die hohen Sicherheitsanforderungen des autonomen Fahrens abzusenken. Eine solche 
+könnte die Durchführung wirtschaftlicher Tätigkeiten einschließlich der Personen- oder Güterbeförderung unter 
+definierten Rahmenbedingungen ermöglichen und damit den Übergang in den Regelbetrieb erleichtern. 
+II.  Regelgenehmigung 
+1.  Zielsetzung und Gegenstand der Regelungen 
+Mit §§ 1d ff. StVG wurden die grundlegenden Vorschriften für den Regelbetrieb autonomer Kraftfahrzeuge
+geschaffen. Insgesamt schaffen die §§ 1d ff. StVG in Verbindung mit der AFGBV die Voraussetzungen für den 
+sicheren Einsatz autonomer Fahrzeuge, indem sie die zentralen Begriffe definieren, den zulässigen Einsatzraum 
+festlegen und die organisatorischen sowie sicherheitsrelevanten Anforderungen an den Betrieb konkretisieren. 
+Dadurch wurde ein Rechtsrahmen geschaffen, der sowohl die Verkehrssicherheit gewährleistet als auch die
+Einführung autonomer Mobilitäts- und Logistikangebote ermöglicht. 
+a)  autonome Fahrzeuge 
+Zentraler Regelungsgegenstand ist zunächst die Definition des Kraftfahrzeugs mit autonomer Fahrfunktion (§ 1d 
+Absatz 1 StVG). Dabei handelt es sich um Fahrzeuge, die innerhalb eines festgelegten Betriebsbereichs
+(Operational Design Domain, ODD) selbstständig Fahraufgaben wahrnehmen können und die hierfür bestimmte
+technische Anforderungen erfüllen müssen.  
+b)  Betriebsbereiche 
+Ein weiterer zentraler Regelungsgegenstand im Rahmen des Regelbetriebs ist der festgelegte Betriebsbereich 
+(§ 1d Absatz 2 StVG). Da autonome Fahrzeuge nicht uneingeschränkt im öffentlichen Straßenverkehr eingesetzt 
+werden dürfen, ist ihr Betrieb auf einen örtlich und räumlich definierten öffentlichen Verkehrsraum beschränkt. 
+Der Halter legt dabei den vorgesehenen Betriebsbereich fest, der anschließend von der zuständigen Behörde
+genehmigt werden muss. Die §§ 7 bis 9 AFGBV konkretisieren hierbei die Anforderungen an den Antrag, die 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Beschreibung des Betriebsbereichs sowie die von den Behörden vorzunehmende Eignungsprüfung. Ziel ist es, 
+sicherzustellen, dass die infrastrukturellen, verkehrlichen und betrieblichen Voraussetzungen für einen sicheren 
+autonomen Betrieb vorliegen. Die Regelungen sollen dabei eine Vielzahl unterschiedlicher Einsatzgebiete
+ermöglichen und gleichzeitig den örtlichen Gegebenheiten Rechnung tragen. 
+Mit der Veröffentlichung eines Begutachtungsleitfadens für Betriebsbereiche im Jahr 20245 wurde ein
+wesentliches Instrument zur Konkretisierung der Anforderungen an die zu genehmigende Betriebsbereiche geschaffen. 
+Der Leitfaden enthält einheitliche Anforderungen und Bewertungskriterien für die Genehmigung von
+Betriebsbereichen und soll eine möglichst harmonisierte Genehmigungspraxis der zuständigen Behörden gewährleisten. 
+Durch die Bereitstellung eines Musterantrags sowie eines Bewertungskatalogs für die Beurteilung der
+Fahraufgabe unterstützt der Leitfaden sowohl Genehmigungsbehörden als auch Antragsteller bei der praktischen
+Umsetzung der gesetzlichen Vorgaben.  
+c)  Technische Aufsicht 
+Darüber hinaus definiert § 1d Absatz 3 StVG die Technische Aufsicht als zentrales Sicherheitselement des
+autonomen Fahrzeugbetriebs. Da während der autonomen Fahrt keine fahrzeugführende Person erforderlich ist,
+übernimmt eine natürliche Person die Verantwortung, bei Bedarf auf das Fahrzeug einzuwirken. Sie muss insbesondere 
+in der Lage sein, die autonome Fahrfunktion zu deaktivieren oder bestimmte Fahrmanöver freizugeben. Die
+Technische Aufsicht muss die Fahrzeuge nicht dauerhaft überwachen, jedoch jederzeit erreichbar und handlungsfähig 
+sein. Grundsätzlich kann eine Technische Aufsicht mehrere Fahrzeuge betreuen, soweit die ordnungsgemäße 
+Wahrnehmung ihrer Aufgaben gewährleistet bleibt. 
+Ergänzend definiert § 1d Absatz 4 StVG den risikominimalen Zustand. Dieser beschreibt den Zustand, in den das 
+Fahrzeug bei technischen Störungen, der Erreichung von Systemgrenzen oder sonstigen kritischen Situationen 
+übergehen muss, um die Verkehrssicherheit bestmöglich zu gewährleisten. Dabei soll das Fahrzeug
+situationsangemessen reagieren und beispielsweise selbstständig eine sichere Haltemöglichkeit ansteuern. 
+2.  Ergebnisse und Bewertung 
+a)  Genehmigung autonomer Fahrzeuge 
+Zum Zeitpunkt der Beurteilung lag in Deutschland noch keine vom KBA erteilte Regelgenehmigung für ein
+Kraftfahrzeug mit autonomer Fahrfunktion vor. Eine Bewertung der Vorschriften für den Regelbetrieb auf Grundlage 
+praktischer Betriebserfahrungen konnte daher nicht vorgenommen werden. Gleichwohl können Erkenntnisse aus 
+den bislang durchgeführten Erprobungsvorhaben herangezogen werden, um die Praxistauglichkeit des
+geschaffenen Rechtsrahmens zu bewerten. 
+Die Zahl erteilter Erprobungsgenehmigungen zeigt, dass die gesetzlichen Regelungen grundsätzlich angewendet 
+und von Herstellern wie Betreibern zur Entwicklung und Erprobung autonomer Fahrfunktionen genutzt werden. 
+Eine Bewertung der Passgenauigkeit der Vorschriften für den kommerziellen Regelbetrieb kann jedoch erst
+erfolgen, wenn entsprechende Regelgenehmigungen vorliegen und, auf Grundlage dieser, praktische
+Betriebserfahrungen gesammelt wurden. Das Fehlen von Regelgenehmigungen ist dabei nicht zwangsläufig als Hinweis auf 
+regulatorische Defizite zu verstehen. Vielmehr sprechen die bisher erteilten Erprobungsgenehmigungen dafür, 
+dass die gesetzlichen Grundlagen tatsächlich Anwendung finden, während die Ursachen für die bislang
+ausbleibenden Regelgenehmigungen überwiegend außerhalb des regulatorischen Rahmens liegen dürften. 
+b)  Betriebsbereiche 
+Die Betriebsbereichsgenehmigung wird grundsätzlich als sachgerechtes und notwendiges Instrument für den
+sicheren Betrieb autonomer Fahrzeuge bewertet. Durch die Beschränkung des autonomen Betriebs auf einen
+konkret festgelegten und behördlich geprüften Betriebsbereich ermöglicht sie eine risikoorientierte Einführung
+autonomer Fahrfunktionen und schafft gleichzeitig Rechtssicherheit für Betreiber und Behörden. 
+Eine Bewertung des Genehmigungsverfahrens ist bislang nur eingeschränkt möglich, da aufgrund fehlender
+Fahrzeugtypen mit entsprechender Regelgenehmigung bislang keine Betriebsbereichsgenehmigung für den
+Regelbetrieb erteilt wurde. Die Beurteilung stützt sich daher überwiegend auf vorbereitende Verfahren, theoretische 
+ 
+5 Verkehrsblatt 03/2024, S. 66 ff. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Deutscher Bundestag – 21. Wahlperiode – 7 –  Drucksache 21/[…] 
+Prozessdurchläufe sowie die Erfahrungen aus Erprobungsbetrieben, im Rahmen derer zum Teil sogenannte
+Erprobungsbereiche im Rahmen einer Nebenbestimmung festgelegt werden.  
+Im Rahmen der Erprobungsphase haben sich Hinweise auf Verbesserungspotenzial bei der Verfahrensgestaltung 
+ergeben. Zum Beispiel wird eine stärkere Verzahnung von Fahrzeuggenehmigungs- und
+Betriebsbereichsgenehmigungsverfahren als sinnvoll erachtet, da für beide Verfahren teilweise identische Informationen und Nachweise 
+des Herstellers erforderlich sind. Eine bessere Abstimmung könnte den administrativen Aufwand reduzieren und 
+Genehmigungsprozesse beschleunigen. Ferner könnten bei zukünftigen Genehmigungen gewonnene Erfahrungen 
+leichter systematisch ausgewertet und für die Weiterentwicklung des Verfahrens nutzbar gemacht werden. Ebenso 
+wurden eine stärkere Standardisierung der Verfahrensabläufe, die Nutzung beziehungsweise Weiterentwicklung 
+bestehender Leitfäden sowie eine Überprüfung einzelner Begriffsdefinitionen und Sicherheitsanforderungen als 
+mögliche Optimierungspotenziale benannt. 
+Mit der Veröffentlichung des Begutachtungsleitfadens zur Betriebsbereichsgenehmigung wurde eine wichtige 
+Grundlage für die Konkretisierung der gesetzlichen Anforderungen an die Genehmigung festgelegter
+Betriebsbereiche geschaffen. Der Leitfaden enthält einheitliche Anforderungen und Bewertungskriterien und unterstützt 
+dadurch sowohl Genehmigungsbehörden als auch Antragsteller bei der praktischen Umsetzung der gesetzlichen 
+Vorgaben. Aufgrund der bislang fehlenden Betriebsbereichsgenehmigungen für den Regelbetrieb kann allerdings 
+die Praxistauglichkeit des Leitfadens derzeit nur bedingt bewertet werden. Gleichwohl zeigen die im Rahmen der 
+Evaluierung gewonnenen Erkenntnisse, dass der Leitfaden einen wichtigen Beitrag zur Vereinheitlichung und 
+Nachvollziehbarkeit von Genehmigungsverfahren leistet. Seine künftig verpflichtende Anwendung könnte für 
+eine nahezu einheitliche Genehmigungspraxis der zuständigen Behörden sorgen. Im Rahmen der weiteren
+Entwicklung des Rechtsrahmens sollte gleichwohl untersucht werden, ob die Verfahren zur Genehmigung von
+Betriebsbereichen weiter harmonisiert werden können. Ziel wäre es, Antragstellern bei gleichbleibend hohen
+Sicherheitsstandards bundesweit möglichst vergleichbare Anforderungen und Verfahrensabläufe zu bieten. Hieraus
+resultierende Änderungsbedarfe wären gegebenenfalls im bestehenden Rechtsrahmen zu berücksichtigen. 
+Insgesamt zeigt sich, dass die Betriebsbereichsgenehmigung als grundlegendes Element des deutschen
+Regelungskonzepts breite Akzeptanz erfährt. Aufgrund der bislang fehlenden praktischen Anwendung im Regelbetrieb 
+ist eine abschließende Bewertung der Praxistauglichkeit von Betriebsbereichen nicht möglich. Die bisherigen 
+Erkenntnisse deuten darauf hin, dass weniger die grundsätzliche Ausgestaltung des Instruments als vielmehr die 
+Schnittstellen zwischen Betriebsbereichsgenehmigung und Typgenehmigung im Fokus künftiger
+Weiterentwicklungen stehen sollten. 
+c)  Technische Aufsicht 
+Die Technische Aufsicht stellt ein zentrales Sicherheitsinstrument des deutschen Rechtsrahmens für autonome 
+Fahrzeuge dar. Sie ermöglicht den Betrieb fahrerloser Fahrzeuge, indem sie als verantwortliche natürliche Person 
+in besonderen Situationen eingreifen und insbesondere Fahrmanöver freigeben oder die autonome Fahrfunktion 
+deaktivieren kann und dadurch eine unverzichtbare Kontroll- und Verantwortungsebene gewährleistet, die nicht 
+entfallen sollte. Die Erfahrungen aus dem Erprobungsbetrieb deuten darauf hin, dass das Instrument grundsätzlich 
+geeignet ist, ein hohes Sicherheitsniveau während des Betriebs fahrerloser Fahrzeuge sicherzustellen. Da bislang 
+keine Regelgenehmigungen für autonome Fahrzeuge erteilt wurden, kann die Eignung des Konzepts für den
+Regelbetrieb nicht abschließend bewertet werden. Die bisherigen Erprobungen legen jedoch nahe, dass die
+Technische Aufsicht ihre Funktion als Sicherheits- und Übergangsinstrument grundsätzlich erfüllt.  
+Positiv hervorgehoben wird insbesondere die technologieoffene Ausgestaltung der gesetzlichen Regelungen, die 
+Herstellern und Betreibern Gestaltungsspielräume bei der Entwicklung geeigneter organisatorischer und
+technischer Konzepte eröffnet. Dadurch wird die Entwicklung praxisnaher und innovativer Lösungen für den Betrieb 
+autonomer Fahrzeuge unterstützt. 
+Gleichzeitig zeigen die gewonnenen Erkenntnisse, dass hinsichtlich der konkreten Ausgestaltung und praktischen 
+Umsetzung der Technischen Aufsicht Bedarf zur Optimierung besteht. So werden Unsicherheiten bei der
+organisatorischen Ausgestaltung der Technischen Aufsicht gesehen. Kritisiert wird auch, dass juristische Personen nicht 
+als Technische Aufsicht fungieren können. 
+Darüber hinaus wird die Notwendigkeit einer stärkeren Konkretisierung von Sicherheitsanforderungen und
+Sicherheitsniveaus hervorgehoben. Im Zusammenspiel zwischen Fahrzeug, Technischer Aufsicht und
+Betriebsprozessen könnte sich ferner ein Bedarf an einheitlichen Standards und klaren Bewertungskriterien ergeben, sobald 
+Regelbetriebe etabliert werden. Dies betrifft auch die Frage, wie herstellerübergreifend vergleichbare Lösungen 
+geschaffen werden können, um eine spätere Standardisierung zu ermöglichen. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Teilweise wird zudem darauf hingewiesen, dass einzelne Anforderungen der aktuellen Regelungen, insbesondere 
+im Zusammenhang mit der Ausübung der Technischen Aufsicht während der Erprobung, mit erheblichem
+organisatorischem Aufwand verbunden sind. Vor diesem Hintergrund wird angeregt, die bestehenden Vorgaben bei 
+Vorliegen weiterer Praxiserfahrungen zu überprüfen und gegebenenfalls anzupassen. 
+Aus technologischer Sicht wird die Bedeutung einer zuverlässigen Kommunikation zwischen Fahrzeug und
+Technischer Aufsicht besonders hervorgehoben. Hierfür werden insbesondere leistungsfähige Mobilfunknetze, robuste 
+Datenübertragungen sowie geeignete Mensch-Maschine-Schnittstellen als wesentliche Voraussetzungen
+angesehen. Gleichzeitig wird weiterer Forschungs- und Entwicklungsbedarf hinsichtlich der optimalen Ausgestaltung 
+von Leitständen, Arbeitsplätzen der Technischen Aufsicht und der hierfür erforderlichen Datenbasis gesehen. 
+Insgesamt lässt sich festhalten, dass das Instrument der Technischen Aufsicht als grundlegender
+Sicherheitsbaustein breite Akzeptanz erfährt und einen wesentlichen Beitrag zur Ermöglichung des autonomen Fahrzeugbetriebs 
+leistet, sodass ihr Fortbestand auch künftig von zentraler Bedeutung für die Gewährleistung eines sicheren und 
+verantwortbaren autonomen Fahrzeugbetriebs ist. Gleichzeitig bestehen offene Fragen hinsichtlich der
+praktischen Ausgestaltung, Standardisierung und Skalierbarkeit der Technischen Aufsicht. Eine abschließende
+Bewertung für einen flächendeckenden Regelbetrieb erscheint aber erst auf Grundlage entsprechender Erfahrungen im 
+Regelbetrieb möglich. 
+Mittel- bis langfristig wird zu beobachten sein, ob die bestehenden Anforderungen einem skalierbaren
+Regelbetrieb autonomer Mobilitätsangebote genügen. 
+3.  Schlussfolgerung 
+Gegenwärtig können keine Aussagen über die Bewährung autonomer Fahrzeuge im Regelbetrieb getroffen
+werden, da ein solcher national bislang nicht existiert. Somit kann die Praxistauglichkeit der Vorschriften für den 
+regulären Dauerbetrieb noch nicht abschließend bewertet werden. 
+Die bisherigen Erfahrungen zeigen jedoch, dass der deutsche Rechtsrahmen für autonome Fahrzeuge
+grundsätzlich funktionsfähig ist und bereits erfolgreich für Erprobungsvorhaben genutzt wird. Die Erkenntnisse aus
+Fahrzeugerprobungen deuten jedoch darauf hin, dass nicht primär regulatorische Hemmnisse, sondern technische, 
+organisatorische und wirtschaftliche Herausforderungen einen Übergang in den Regelbetrieb behindern. Vor
+diesem Hintergrund erscheint die Schaffung einer regulatorischen Zwischenstufe zwischen Erprobungs- und
+Regelbetrieb sachgerecht, um die Einführung autonomer Systeme im Regelbetrieb zu unterstützen.  
+Die Betriebsbereichsgenehmigung und die Technische Aufsicht werden als zentrale und grundsätzlich geeignete 
+Elemente zur Gewährleistung von Sicherheit und Rechtssicherheit angesehen. Gleichzeitig bestehen
+Optimierungspotenziale, insbesondere bei der Verzahnung von Genehmigungsverfahren, der Standardisierung von
+Prozessen sowie der Konkretisierung technischer und organisatorischer Anforderungen sowie der Prüfung von
+Cybersicherheits- und KI-Sicherheitsfragen. Insgesamt deuten die Ergebnisse darauf hin, dass zukünftige
+Weiterentwicklungen weniger die Grundstruktur des Regelwerks betreffen sollten als vielmehr dessen praktische
+Umsetzbarkeit, Effizienz und Skalierbarkeit für einen flächendeckenden Regelbetrieb autonomer Fahrzeuge. 
+III.  Datenschutz & Datenzugang 
+1.  Zielsetzung und Gegenstand der Regelungen 
+Mit § 1g StVG sowie den diesen konkretisierende Regelungen des § 15 AFGBV nebst Anlage 2 zur AFGBV 
+wurden Regelungen für die Verarbeitung, insbesondere die Speicherung von Daten beim Betrieb autonomer
+Fahrzeuge geschaffen. Ziel der Vorschriften ist es, die Sicherheit, Nachvollziehbarkeit und behördliche
+Überprüfbarkeit autonomer Fahrfunktionen sicherzustellen und gleichzeitig die datenschutzrechtlichen Interessen der
+Betroffenen zu berücksichtigen.  
+Der Datenspeicherung kommt eine zentrale Rolle zu, da bei autonomen Fahrzeugen kein Fahrzeugführer
+vorhanden ist, dessen Wahrnehmungen und Handlungen zur Rekonstruktion von Ereignissen herangezogen werden 
+könnten. Die aufgezeichneten Daten sollen daher insbesondere dazu dienen, Unfälle und Gefahrensituationen 
+aufzuklären, Verantwortlichkeiten nachvollziehen zu können, behördliche Überwachungsaufgaben zu
+ermöglichen und Erkenntnisse für die Weiterentwicklung autonomer Fahrfunktionen zu gewinnen. Zu diesem Zweck 
+verpflichtet § 1g StVG den Halter, eine Vielzahl fahrzeug- und betriebsbezogener Daten zu speichern. Hierzu 
+zählen unter anderem Positionsdaten, Aktivierungs- und Deaktivierungszeiten der autonomen Fahrfunktion,
+Eingriffe der Technischen Aufsicht, Software- und Systemdaten, Geschwindigkeits- und Beschleunigungswerte
+sowie Informationen zu Umgebungsbedingungen und übertragenen Befehlen. Die Datenspeicherung erfolgt bei 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Deutscher Bundestag – 21. Wahlperiode – 9 –  Drucksache 21/[…] 
+sicherheitsrelevanten Ereignissen wie Eingriffen der Technischen Aufsicht, Konfliktsituationen, ungewöhnlichen 
+Fahrmanövern oder Betriebsstörungen.  
+Gleichzeitig soll die Datenerhebung auf das für die Erreichung dieser Zwecke erforderliche Maß beschränkt
+werden. Daher enthält § 1g StVG auch datenschutzrechtliche Schutzmechanismen. Hersteller müssen Fahrzeughalter 
+transparent über die Datenverarbeitung informieren und technische Möglichkeiten bereitstellen, mit denen
+Einstellungen zur Speicherung und Übermittlung der Daten vorgenommen werden können. Dadurch soll ein
+Ausgleich zwischen den Anforderungen an Sicherheit und Nachweisbarkeit einerseits sowie dem Schutz
+personenbezogener Daten andererseits geschaffen werden.  
+§ 15 AFGBV, zusammen mit Anlage 2 AFGBV, konkretisiert diese gesetzlichen Vorgaben. Dort sind die
+technischen Anforderungen an die Datenspeicherung geregelt, für die zu speichernden Daten werden Beispiele für
+entsprechende Datenformate genannt und es wird abschließend spezifiziert, welche Behörden die gespeicherten
+Daten für welche Zwecke erheben, speichern und verwenden dürfen.  
+2.  Ergebnisse und Bewertung 
+Die datenschutzrechtlichen Vorgaben des § 1g StVG sowie des § 15 AFGBV nebst Anlage 2 zur AFGBV
+verfolgen das Ziel, die für die Aufklärung von Ereignissen, die behördliche Überwachung sowie die Weiterentwicklung 
+autonomer Fahrfunktionen erforderliche Datengrundlage bereitzustellen und gleichzeitig den Schutz
+personenbezogener Daten sicherzustellen. 
+Aufgrund der bislang fehlenden Regelgenehmigungen und des ausbleibenden Regelbetriebs kann eine Bewertung 
+der Praxistauglichkeit der Vorschriften derzeit nicht erfolgen. Aussagen zur tatsächlichen Eignung der Regelungen 
+beschränken sich auf Erkenntnisse aus Erprobungsvorhaben sowie auf die Einschätzungen der im Rahmen der 
+Evaluierung befragten Akteure. 
+Es zeigt sich bisher, dass Daten- und Cybersicherheit für die Akteure von hoher Bedeutung sind. Gleichzeitig 
+werden datenschutzrechtliche Anforderungen teilweise als Herausforderung für die Entwicklung, die Validierung 
+und den Betrieb autonomer Fahrfunktionen wahrgenommen. Insbesondere im Zusammenhang mit KI-basierten 
+Systemen wird auf den Bedarf großer Datenmengen für Trainings-, Validierungs- und Sicherheitsnachweise
+hingewiesen. Aktuell zeichnen sich jedoch keine Hinweise darauf ab, dass die bestehenden Datenschutzvorschriften 
+die Entwicklung autonomer Fahrzeuge grundsätzlich behindern oder ihr gar entgegenstehen. Neben der mit 
+§ 1g StVG und Anlage 2 AFGBV erreichten Konkretisierung von Zwecken und Umfang der Datenverarbeitungen 
+könnte zur weiteren Verringerung verbleibender Rechtsunsicherheiten geprüft werden, inwieweit
+datenschutzrechtliche Anforderungen im Rahmen bestehender Genehmigungs- und Prüfverfahren stärker berücksichtigt
+werden können. Etwaiger Anpassungsbedarf hinsichtlich der institutionellen oder verfahrensrechtlichen
+Ausgestaltung bedarf jedoch einer gesonderten Bewertung. Ob die Vorschriften mittel- bis langfristig den Anforderungen 
+eines Regelbetriebs genügen, oder ob Anpassungen erforderlich werden, bleibt abzuwarten. 
+Die Praxistauglichkeit und Passgenauigkeit der Datenschutzregelungen sollte daher Gegenstand einer erneuten 
+Bewertung sein, sobald erste Regelgenehmigungen vorliegen und Erfahrungen aus dem Regelbetrieb gesammelt 
+werden konnten. 
+3.  Schlussfolgerung 
+Eine umfassende Bewertung der Datenschutzregelungen ist aufgrund des bislang fehlenden Regelbetriebs nicht 
+möglich. Die bisherigen Erkenntnisse zeigen jedoch, dass Daten- und Cybersicherheit als zentrale
+Voraussetzungen für autonomes Fahren angesehen werden. Zugleich werden datenschutzrechtliche Anforderungen,
+insbesondere bei KI-basierten Systemen, teilweise als Herausforderung wahrgenommen. Hinweise darauf, dass die
+bestehenden Vorschriften die Entwicklung autonomer Fahrzeuge grundsätzlich behindern, liegen derzeit nicht vor. Eine 
+erneute Bewertung sollte mit Vorliegen von Erfahrungen aus dem Regelbetrieb erfolgen. 
+IV.  Sonstiges  
+1.  Anpassungsbedarf weiterer nationaler Vorschriften 
+Neben dem eigentlichen, im StVG und in der AFGBV enthaltenen Rechtsrahmen für das autonome Fahren gibt 
+es weitere Vorschriften, die für den praktischen Einsatz autonomer Fahrzeuge von Bedeutung sind. Auch insoweit 
+werden Anpassungsbedarfe kommuniziert. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Häufig wird auf das Straßenverkehrsrecht, insbesondere die Straßenverkehrs-Ordnung, verwiesen. Einzelne
+Verkehrsregeln setzen das Vorhandensein eines Fahrzeugführers voraus und sind nur eingeschränkt auf fahrerlose 
+Fahrzeuge übertragbar. Als Beispiel wird wiederholt die Pflicht zur Aufstellung eines Warndreiecks genannt, die 
+bei einem fahrerlosen Fahrzeug praktisch nicht erfüllt werden kann. Hier besteht mittel- bis langfristig
+Anpassungsbedarf, um Widersprüche zwischen den Anforderungen an autonome Fahrzeuge und bestehenden
+Verhaltensvorschriften zu vermeiden.  
+Ebenso werden Anpassungsbedarfe im Personenbeförderungs- und Güterkraftverkehrsrecht kommuniziert. Die 
+bestehenden Regelungen werden für Verkehre mit menschlichen Fahrzeugführern entwickelt und berücksichtigen 
+fahrerlose Betriebsformen bislang nur eingeschränkt. Mit zunehmender Reife autonomer Mobilitäts- und
+Logistikangebote stellt sich daher die Frage, inwieweit bestehende Anforderungen an Betriebsorganisation,
+Verantwortlichkeiten, Genehmigungs- und Nachweisverfahren sowie den Einsatz von Betriebspersonal auf autonome
+Fahrzeuge übertragen werden können. 
+Im Haftungsrecht besteht für die derzeit zulässigen Einsatzszenarien hingegen kein Reformbedarf. Erst wenn der 
+Fahrzeugbetrieb künftig weiter von menschlicher Aufsicht und Eingriffsmöglichkeit (Technische Aufsicht etc.) 
+entkoppelt würde, wäre eine erneute Überprüfung der u.a. haftungsrechtlichen Rahmenbedingungen angezeigt. 
+Dabei ist auch zu berücksichtigen, dass das am 9. Dezember 2026 in Kraft tretende neue Produkthaftungsgesetz 
+die Hersteller autonomer Fahrzeuge umfassend in die Haftung einbezieht (vergleiche Bundesgesetzblatt Teil I 
+vom 27. Oktober 2026). 
+2. Europäisches Recht und UNECE 
+Mit der Durchführungsverordnung (EU) 2022/1426 wurde erstmals ein europaweit einheitliches
+Typgenehmigungsverfahren für Fahrzeuge mit einem Automatisierten Fahrsystem (ADS) geschaffen. Allerdings gilt dieses 
+Verfahren bislang nur für autonome Fahrzeuge in Kleinserie. 
+Dadurch können Hersteller zwar eine EU-Typgenehmigung erhalten und Fahrzeuge in mehreren Mitgliedstaaten 
+einsetzen, die Zahl der zugelassenen Fahrzeuge ist jedoch begrenzt. Ein wirtschaftlicher Betrieb von autonomer 
+Shuttle-, Robotaxi- oder Logistikdienste wird somit erschwert. Die regulatorische Hürde liegt deshalb hier bei der 
+fehlenden Möglichkeit, autonome Fahrzeuge in größeren Stückzahlen auf den Markt zu bringen. 
+Für Deutschland bedeutet dies, dass zwar ein Rechtsrahmen für den Regelbetrieb existiert, die hierfür
+erforderlichen fahrzeugseitigen Genehmigungen auf europäischer Ebene bislang allerdings nur eingeschränkt verfügbar 
+sind. Dies wird vielfach als einer der Gründe angesehen, weshalb trotz vorhandener nationaler Regelungen noch 
+kein flächendeckender Regelbetrieb autonomer Fahrzeuge entstanden ist, wodurch der Markthochlauf autonomer 
+Fahrzeuge begrenzt wird. Während der deutsche Rechtsrahmen bereits den Regelbetrieb autonomer Fahrzeuge 
+ermöglicht, fehlen auf europäischer Ebene derzeit noch Regelungen für eine Typgenehmigung von Großserien.  
+Mit der 2026 neu verabschiedeten internationalen „UN Regulation on Automated Driving Systems (ADS)“
+zeichnet sich jedoch auch eine Weiterentwicklung des europäischen Genehmigungsrahmens ab. Ihre Umsetzung könnte 
+zeitnah die Voraussetzungen für die Zulassung autonomer Fahrzeuge in größeren Stückzahlen schaffen und damit 
+einen wichtigen Beitrag zur Etablierung von Fahrzeugen mit autonomer Fahrfunktionen im Regelbetrieb leisten. 
+C.  Gesamtergebnis 
+Der bestehende Rechtsrahmen zum autonomen Fahren in Deutschland stellt die wesentlichen regulatorischen
+Voraussetzungen für den Betrieb autonomer Fahrzeuge bereit.  
+Die Evaluierung zeigt, dass dieser Rahmen für autonome Fahrzeuge die wesentlichen regulatorischen
+Voraussetzungen für deren Einsatz bereitstellt und international als fortschrittlich gilt. Seine größte Herausforderung liegt 
+darin, die bestehenden Regeln für das autonome Fahren im Regelbetrieb praxistauglich, skalierbar und europäisch 
+anschlussfähig zu gestalten.  
+Anpassungsbedarf kann insofern mit Blick auf ein hinreichend entwickeltes technisches und organisatorisches 
+Ökosystem für die flächendeckende Anwendung der Regelungen abgeleitet werden, wobei eine abschließende 
+Bewertung der Praxistauglichkeit des deutschen Rechtsrahmens noch nicht möglich, da in Deutschland noch kein 
+Regelbetrieb mit autonomen Fahrzeugen stattfindet.  
+Die Erkenntnisse aus den bisherigen Erprobungen deuten darauf hin, dass der Übergang in den Regelbetrieb
+weniger durch regulatorische Hemmnisse als vielmehr durch technische, organisatorische und wirtschaftliche
+Herausforderungen begrenzt wird. Dabei bestätigen die Ergebnisse die zentrale Bedeutung von Betriebssicherheit 
+(safety), Cybersicherheit (security), KI-Sicherheit (AI-security) und Datenschutz sowie der Technischen Aufsicht, 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Deutscher Bundestag – 21. Wahlperiode – 11 –  Drucksache 21/[…] 
+während gleichzeitig Optimierungsbedarf bei der Standardisierung, Skalierbarkeit und Verzahnung von
+Genehmigungsprozessen sowie in angrenzenden Rechtsgebieten sichtbar wird.  
+Zudem spricht vieles dafür, dass die bisherige Zweiteilung in Erprobungs- und Regelbetrieb den
+Technologieentwicklungsprozess nicht vollständig abbildet, da zwischen beiden Stufen ein Bedarf für eine regulatorische
+Übergangsphase besteht. Vor diesem Hintergrund erscheint die Schaffung einer solchen Zwischenstufe sachgerecht, 
+um den Markthochlauf autonomer Systeme zu unterstützen, praktische Erfahrungen für die weitere Ausgestaltung 
+des Rechtsrahmens zu gewinnen und weiterhin die Betriebs- und Cybersicherheit zu gewährleisten.  
+Eine erneute Evaluation gemäß § 1l Satz 2 StVG sollte erfolgen, sobald ausreichende Erkenntnisse aus
+fortgeschrittenen Anwendungs- und Regelbetriebsszenarien vorliegen.  
+Die vorliegende Evaluation bezieht sich auf den bestehenden Rechtsrahmen, der für den Regelbetrieb autonomer 
+Fahrzeuge zwingend eine Technische Aufsicht und festgelegte Betriebsbereiche vorsieht. Falls sich bei einer
+etwaigen zukünftigen Weiterentwicklung des Rechtsrahmens über die derzeit vorgesehenen Anwendungsfälle
+hinaus Folgewirkungen für andere Rechtsgebiete ergeben (z. B. Haftungsrecht), müssten diese nochmal gesondert 
+betrachtet werden. 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
