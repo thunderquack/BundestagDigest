@@ -1,0 +1,215 @@
+Deutscher Bundestag Drucksache 21/9968 
+21. Wahlperiode 17.12.2026 
+Antrag 
+der Abgeordneten Adam Balten, Nicole Höchst, Dr. Michael Kaufmann, 
+Dr. Christoph Birghan, Dr. Ingo Hahn, Andreas Mayer, Stefan Schröder, Sergej 
+Minich, Robin Jünger, Martin Reichardt, Dr. Paul Schmidt, René Bochmann, Sven 
+Wendorf, Maximilian Kneller, Dr. Michael Blos, Erhard Brucker, Tobias Ebenberger, 
+Boris Gamanov, Stefan Henze, Karsten Hilse, Steffen Janich, Kurt Kleinschmidt, 
+Heinrich Koch, Achim Köhler, Knuth Meyer-Soltau, Denis Pauli, Dr. Rainer Rothfuß, 
+Manfred Schiller, Bernd Schuhmann, Martina Uhr, Claudia Weiss, Dr. Daniel Zerbin, 
+Jörg Zirwes und der Fraktion der AfD 
+Verfassungskonformität der Programme zur Analyse von Massendaten 
+gewährleisten 
+Der Bundestag wolle beschließen: 
+I. Der Deutsche Bundestag stellt fest: 
+Der zunehmende Einsatz der Analyseplattform „Gotham“ des US-
+amerikanischen Unternehmens Palantir Technologies durch deutsche 
+Sicherheitsbehörden, die unter Bezeichnungen wie „hessenDATA“, „DAR“ 
+(Datenbankübergreifende Analyse und Recherche) oder „VeRA“ 
+(Verfahrensübergreifende Recherche und Analyse) operiert, wird als ein zentrales 
+Beispiel für die wachsende Abhängigkeit von ausländischen proprietären 
+Systemen im sicherheitskritischen Bereich diskutiert.1 Während der Einsatz 
+dieser Software als technologische Modernisierung der Sicherheitsbehörden 
+dient, wird die Entwicklung aus Sicht der Kritiker als Indikator für eine 
+verringerte digitale Souveränität Deutschlands betrachtet.2 Für sie bedeutet die 
+Nutzung solcher Systeme, dass der deutsche Staat zunehmend die inhaltliche und 
+technische Hoheit über seine sicherheitsrelevante Software-Infrastruktur an einen 
+externen, nichtstaatlichen Anbieter abgibt.3 Zugleich fehlt bislang eine 
+systematische, unabhängige wissenschaftliche Begleitforschung zur tatsächlichen 
+Wirksamkeit, Fehleranfälligkeit und Grundrechtsverträglichkeit dieser Systeme. 
+Diese technologische Abhängigkeit führt zu einer systematischen Untergrabung 
+rechtsstaatlicher Datenschutzprinzipien, da die Architektur der Plattform inhärent 
+im Widerspruch zu den Grundsätzen der Zweckbindung, Verhältnismäßigkeit und 
+Transparenz steht.4 Die automatisierte Zusammenführung personenbezogener 
+ 
+1 www.tagesschau.de/investigativ/br-recherche/polizei-analyse-software-palantir-101.html 
+2 https://www.ndr.de/fernsehen/sendungen/panorama/archiv/2025/polizeisoftware-palantir-fluch-oder-
+segen,palantir-108.html 
+3 https://www.deutschlandfunk.de/palantir-deutschland-polizei-software-datenschutz-100.html 
+4 https://doi.org/10.1177/20539517241255108 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Daten aus disparaten Quellen, von Strafakten bis hin zum 
+Ausländerzentralregister, durchbricht den ursprünglichen Erhebungszweck, um 
+algorithmische Verdachtsmomente zu generieren.5 Die Praxis in Bayern und 
+anderen Bundesländern belegt zudem eine massive Ausweitung der Nutzung auf 
+gewöhnliche Eigentumsdelikte, was den Grundsatz der Verhältnismäßigkeit 
+konterkariert.6 Eine belastbare empirische Gesamtevaluation dieser Einsatzpraxis 
+auf Bundesebene liegt bislang nicht vor. Da der Quellcode als 
+Geschäftsgeheimnis unter Verschluss gehalten wird, bleibt die Software eine 
+„Blackbox“, die sich jeder effektiven parlamentarischen und gerichtlichen 
+Kontrolle entzieht.7 Dies erschwert insbesondere eine unabhängige technische 
+Auditierung durch staatliche oder wissenschaftliche Prüfinstitutionen. 
+Besonders relevant ist die geostrategische Dimension dieser Entscheidung. Die 
+Übertragung von Kernfunktionen der inneren Sicherheit an ein US-
+amerikanisches Unternehmen, das historische und personelle Verbindungen zu 
+US-Nachrichtendiensten wie der CIA aufweist, wird kritisch gesehen.8 Aus 
+forschungspolitischer Perspektive stellt sich zusätzlich die Frage, inwiefern 
+nationale oder europäische Innovationskapazitäten im Bereich datengetriebener 
+Analyseverfahren unzureichend gefördert wurden. Dies weckt Bedenken 
+hinsichtlich der technologischen Selbstbestimmung Deutschlands und dem 
+potenziellen Risiko einer einseitigen Abhängigkeit der Sicherheitsbehörden.9 
+Obwohl Sicherheitsexperten ausdrücklich dazu aufriefen, den europäischen 
+Fokus zu schärfen und das Potenzial heimischer Industrien zu nutzen, wurde die 
+Förderung souveräner, europäischer Alternativen zur Marktreife versäumt.10 
+Diese Entwicklung wird ergänzt durch die Erosion demokratischer 
+Kontrollmechanismen. Die zuständigen Datenschutzbehörden zeigten sich in 
+ihrer Aufsichtsfunktion teilweise als weitgehend passiv. Gleichzeitig wird die 
+parlamentarische Kontrolle durch die Intransparenz von Vertragsgrundlagen und 
+Algorithmen erschwert, was die Grundlage für eine wirksame und sachkundige 
+Überwachung der Exekutive entzieht.11 Ein signifikanter rechtlicher Hinweis 
+erfolgte durch das Urteil des Bundesverfassungsgerichts vom 16. Februar 202312, 
+dass die Verfassungswidrigkeit der bestehenden gesetzlichen Regelungen zur 
+Nutzung vergleichbarer Analyse-Software feststellte. Trotz dieser 
+höchstrichterlichen Entscheidung blieben die notwendigen legislativen 
+Anpassungen und eine grundlegende Kurskorrektur in der Nutzungspraxis aus. 
+Der Bundestag stellt daher fest, dass der gegenwärtige Einsatz dieser Software zu 
+Konflikten mit dem Recht auf informationelle Selbstbestimmung führt und 
+grundlegende Fragen zur Integrität der rechtsstaatlichen Kontrollstrukturen 
+aufwirft.
+5 Ibid. 
+6 https://www.ndr.de/fernsehen/sendungen/panorama/archiv/2025/polizeisoftware-palantir-fluch-oder-
+segen,palantir-108.html 
+7https://www.heise.de/news/Verfassungsschutzpraesident-Selen-will-EU-Alternativen-zu-Palantir-
+11107523.html 
+8 https://doi.org/10.1177/20539517241255108 
+9https://www.heise.de/news/Verfassungsschutzpraesident-Selen-will-EU-Alternativen-zu-Palantir-
+11107523.html 
+10 Ibid. 
+11 https://www.deutschlandfunk.de/palantir-deutschland-polizei-software-datenschutz-100.html 
+12https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2023/02/rs20230216_1bvr1
+54719.html 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+II. Der Deutsche Bundestag fordert die Bundesregierung auf, 
+1. eine nationale Strategie zur Erlangung der digitalen Souveränität im 
+Bereich der Sicherheitsarchitektur vorzulegen. Dies beinhaltet die 
+gezielte Förderung und Finanzierung souveräner europäischer 
+Softwarelösungen als Alternativen zu proprietären, nicht-europäischen 
+Analyseplattformen wie Palantir „Gotham“, um die technologische 
+Abhängigkeit von geopolitisch verflochtenen Akteuren zu beenden 
+2. eine Marktrecherche unter europäischen Anbietern einer 
+Massenanalysesoftware vorzunehmen, um als geeignet erscheinende 
+Unternehmen einer Leistungsprüfung im Vergleich zu den 
+Möglichkeiten der Analysesoftware „Gotham“ des Konzerns Palantir zu 
+unterziehen und diese bei einer gegebenenfalls folgenden Ausschreibung 
+mit zu berücksichtigen 
+3. zur vollständigen Offenlegung der Vertragsgrundlagen und 
+Lizenzbedingungen zwischen Bund, Ländern und Palantir Technologies 
+gegenüber dem Bundestag und den zuständigen Kontrollgremien zu 
+gewährleisten, dass unabhängige wissenschaftliche Evaluationsstellen 
+Zugang zu den relevanten technischen Dokumentationen erhalten sollen. 
+Zukünftige Verträge so zu gestalten, dass die inhaltliche und technische 
+Hoheit über die Software-Infrastruktur und die Datenverarbeitung beim 
+Staat verbleibt 
+4. einen wissenschaftlich fundierten Modellrahmen für den 
+grundrechtskonformen Einsatz datengetriebener Analyseverfahren zu 
+entwickeln, der dem Gesetzgeber als Grundlage zukünftiger Regelungen 
+dient. Dies erfordert: 
+a. Die wissenschaftliche Ausarbeitung methodischer Kriterien zur 
+Sicherstellung des Grundsatzes der Zweckbindung, 
+insbesondere zur Bewertung der Zusammenführung und 
+algorithmischen Analyse heterogener Datenbestände im 
+Hinblick auf Transparenz, Nachvollziehbarkeit und rechtliche 
+Abgrenzbarkeit 
+b. die Entwicklung differenzierter Prüfmaßstäbe zur 
+Verhältnismäßigkeitsbewertung datengetriebener 
+Analyseverfahren, einschließlich risikobasierter 
+Anwendungsstufen und Evaluationsindikatoren, die eine 
+sachgerechte gesetzgeberische Begrenzung ermöglichen 
+5. sicherzustellen, dass die zur Anwendung kommenden Algorithmen und 
+Teile des Programm-Codes einer unabhängigen staatlichen Stelle zur 
+Auditierung und Überprüfung zugänglich gemacht werden, um die 
+Funktionsweise der Software transparent zu machen und das 
+„Blackbox“-Problem zu verringern 
+6. Vorkehrungen zu treffen, die eine effektive Datentrennung (Separate 
+Data Silos) zwischen unterschiedlichen Datenquellen gewährleisten, um 
+die unkontrollierte Generierung von Verdachtsmomenten und die 
+Verletzung des Rechts auf informationelle Selbstbestimmung der Bürger 
+zu verhindern 
+7. eine klare gesetzliche Pflicht zur Löschung der in der Analyse-Software 
+aggregierten Daten zu schaffen, sobald diese für den ursprünglichen 
+Verwendungszweck nicht mehr erforderlich sind. Hierfür ist eine 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+verbindliche und eng gefasste zeitliche Höchstspeicherdauer festzulegen, 
+um die permanente und anlasslose Vorhaltung von Bürgerdaten zu 
+verhindern. Als geeignete Kontrollinstanz ist die Bundesbeauftragte für 
+den Datenschutz und die Informationsfreiheit (BfDI) zu benennen. 
+Berlin, den 17. Dezember 2026 
+Dr. Alice Weidel, Tino Chrupalla und Fraktion 
+Begründung 
+Ein besonders prägnantes Beispiel für die technologische Abhängigkeit Deutschlands ist der zunehmende Einsatz 
+der Analyseplattform Gotham des US-amerikanischen Unternehmens Palantir Technologies durch deutsche 
+Sicherheitsbehörden, insbesondere durch die Polizei in Hessen, Nordrhein-Westfalen und Bayern.13 Die Software, 
+ursprünglich für die datenlastige Finanz- und Versicherungsbranche entwickelt und dann für 
+nachrichtendienstliche Zwecke optimiert, ermöglicht die automatisierte Zusammenführung und Analyse 
+strukturierter wie unstrukturierter Daten aus unterschiedlichen Quellen; etwa aus Strafakten, 
+Telekommunikationsüberwachung, sozialen Netzwerken und kriminalpolizeilichen Vorgangsverwaltungen. 
+Diese sogenannte Plattformisierung staatlicher Sicherheitsarchitektur verspricht laut ihren Befürwortern 
+schnellere Entscheidungsprozesse, vernetzte Gefahreneinschätzung und eine effizientere Bekämpfung 
+organisierter Kriminalität und terroristischer Bedrohungen. 
+Zugleich aber belegt eine empirische Fallstudie14 zur Nutzung der Plattform hessenDATA in Hessen, dass 
+derartige Systeme grundlegende demokratische Kontrollmechanismen herausfordern und datenschutzrechtlich 
+problematisch sind. Die Untersuchung zeigt, dass Palantirs Plattformcharakter durch Datenifizierung, Modularität 
+und Multilateralität gekennzeichnet ist; Eigenschaften, die erhebliche Regulierungsdefizite im öffentlichen Sektor 
+offenbaren. So wird etwa das Prinzip der Zweckbindung von Daten verletzt, wenn personenbezogene 
+Informationen aus verschiedenartigen Quellen zusammengeführt und algorithmisch verknüpft werden, um neue 
+Muster und Verdachtsmomente zu generieren. Besonders brisant ist, dass die Plattform durch modulare 
+Erweiterungen wie Gesichtserkennung, soziale Netzwerküberwachung und KI-gestützte Prognoseverfahren stetig 
+ausgebaut werden kann, ohne dass eine systematische öffentliche oder parlamentarische Kontrolle gewährleistet 
+ist. 
+Die Studie von „In Palantir we trust?“ von Ulbricht, L., & Egbert, S. (2024) dokumentiert zudem massive 
+Transparenzprobleme: Weder die vertraglichen Grundlagen zwischen Polizei und Palantir noch die konkreten 
+Nutzungspraktiken sind der Öffentlichkeit oder der parlamentarischen Opposition vollständig zugänglich gemacht 
+worden. Die Rolle der Datenschutzaufsichtsbehörden bleibt weitgehend passiv, sodass sich eine gefährliche 
+Verantwortungsdiffusion zwischen Staat und Unternehmen ergibt. Dabei operiert Palantir, anders als klassische 
+Behörden, als nicht rechenschaftspflichtiger intermediär, dem bislang keine eigenständige regulatorische 
+Verantwortung auferlegt wurde. Experten fordern daher eine Neubewertung: Solche Plattformen müssten 
+spezifische Berichtspflichten, Aufsichtsstrukturen und Sanktionsmechanismen unterliegen, insbesondere wenn sie 
+im sicherheitsbehördlichen Kontext eingesetzt werden. 
+Vor diesem Hintergrund offenbart die Nutzung von Palantir-Systemen nicht nur eine digitale Souveränitätslücke, 
+sondern auch einen eklatanten Mangel an demokratischer Rechenschaft bei hoheitlicher Datenverarbeitung. Der 
+Staat verliert zunehmend die inhaltliche und technische Kontrolle über sicherheitsrelevante Software-
+Infrastrukturen und macht sich abhängig von privatwirtschaftlichen Akteuren mit eigenen geopolitischen 
+ 
+13 www.tagesschau.de/investigativ/br-recherche/polizei-analyse-software-palantir-101.html 
+14 https://doi.org/10.1177/20539517241255108 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
+Verflechtungen. In der Summe bedeutet dies nicht weniger als eine fundamentale Herausforderung für die 
+freiheitlich-demokratische Grundordnung. 
+Recherchen von NDR, WDR und Süddeutscher Zeitung vom 19.06.2515  legen offen, dass die Nutzung der 
+Palantir-Software in der Praxis deutlich über den ursprünglich kommunizierten Zweck der Terrorabwehr 
+hinausgeht. In Bayern wurde die abgespeckte Version VeRA innerhalb von nur acht Monaten fast hundertmal 
+eingesetzt, darunter vielfach in Fällen gewöhnlicher Eigentumsdelikte wie Fahrraddiebstahl oder 
+Geldautomatensprengungen. Diese Praxis widerspricht dem Grundsatz der Verhältnismäßigkeit und verdeutlicht, 
+dass hochsensible und ursprünglich zur Abwehr extremer Gefahren eingerichtete Analyseinfrastrukturen 
+zunehmend für alltägliche Ermittlungen verwendet werden. Besonders problematisch ist dabei die Möglichkeit, 
+zweckgebunden erhobene Daten aus externen Registern wie dem Kraftfahrtbundesamt oder dem 
+Ausländerzentralregister in VeRA zu integrieren, ein Vorgehen, das den rechtsstaatlich garantierten Datenschutz 
+und die informationelle Selbstbestimmung der Bürger massiv untergräbt. Diese Entwicklungen belegen 
+eindrücklich, wie schnell sich der Ausnahmecharakter solcher Systeme in eine Normalität des Datenzugriffs und 
+der algorithmischen Überwachung verwandeln kann, ohne dass eine transparente parlamentarische Kontrolle 
+gewährleistet wäre.
+ 
+ 
+15 www.tagesschau.de/investigativ/ndr-wdr/palantir-einsatz-deutschland-100.html 
+V
+orabfassung – w
+ird durch die lektorierte Fassung ersetzt.
